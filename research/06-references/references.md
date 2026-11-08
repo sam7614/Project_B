@@ -55,6 +55,16 @@ Tiukhova, E., Meller, G., Van Landuyt, D., De Laet, T., Baesens, B., & Snoeck, M
 ### 연구대상 공식자료(학술논문 비율 산정 제외)
 
 동명대학교. (n.d.). *2026학년도 동명대학교 모듈 가이드북*. Retrieved October 25, 2026, from https://www.tu.ac.kr/web/module-guidebook.html
+
+
+중앙대학교. (n.d.). CAU e-Advisor 시스템 소개. Retrieved November 8, 2026, from https://eadvisor.cau.ac.kr/main/popup/introducePop.do
+
+한양대학교 한양YK인터칼리지. (n.d.). 라이프디자인센터. Retrieved November 8, 2026, from https://intercollege.hanyang.ac.kr/01_intro/intro10.html
+
+Carnegie Mellon University. (n.d.). Stellic frequently asked questions. Retrieved November 8, 2026, from https://www.cmu.edu/es/stellic/faqs.html
+
+The Open University. (n.d.). OU Analyse. Retrieved November 8, 2026, from https://research.stem.open.ac.uk/ouanalyse/
+
 <!-- report-body:end -->
 
 ## 작업 메모

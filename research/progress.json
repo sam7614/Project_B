@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-10-29T21:58:05+09:00",
+  "reviewedAt": "2026-11-08T21:33:46+09:00",
   "report": {
-    "version": "v0.11",
+    "version": "v0.12",
     "status": "in_progress",
-    "note": "v0.11·37쪽. T07 정상/예외2개 계획을 생성CSV 핸들러 실행·응답 재생으로 격리 검증했습니다. 실제 운영 API/시트 E2E·실증/참여자 평가는 아니며 실제 참여자0명입니다.",
+    "note": "v0.12·38쪽. 네 팀 자문을 반영한 서론5쪽을 통합했습니다. 실제 조사·평가·최종보고서 완성/제출은 미완료이며 실제 참여자0명입니다.",
     "url": "https://docs.google.com/document/d/1ZjuZ8Q0NYilpkVLrZ7O6QH_tPksNyfGVHbljOeBgviI/edit",
-    "snapshot": "research/versions/v0.11-report.md"
+    "snapshot": "research/versions/v0.12-report.md"
   },
   "dailyReportUrl": "https://docs.google.com/document/d/1fQxe3mrd1y8zqTBfkfNYT5fTjDLT4ZmIHZlxj2pWdLI/edit",
   "scope": "공유 상태는 연구 기록·증빙을 대조한 뒤 Git으로 발행합니다. 실제 조사와 합성 개발 검증, 초안 작성과 최종 완료를 구분합니다.",
@@ -63,11 +63,15 @@
     {
       "title": "최종 연구보고서 누적 집필",
       "status": "in_progress",
-      "note": "v0.11·37쪽 집필 중. T07 격리 검증을 추가했으나 실제 조사·평가와 최종 제출은 미완료입니다.",
+      "note": "v0.12·38쪽·서론5쪽 통합. 전체 원고 집필 중이며 실제 조사·평가·최종 제출은 미완료입니다.",
       "evidence": [
         {
-          "label": "근거 문서",
-          "url": "research/01-overview/report-versions.md"
+          "label": "현재 전체 원고",
+          "url": "research/versions/v0.12-report.md"
+        },
+        {
+          "label": "변경대조·검증",
+          "url": "research/01-overview/report-v0.12-changes.md"
         }
       ]
     },
@@ -317,11 +321,11 @@
     },
     "e3": {
       "status": "in_progress",
-      "note": "v0.11 누적 원고는 있으나 실제 결과·평가·논의를 포함한 전체 초안 완성은 아닙니다.",
+      "note": "v0.12 누적 원고에 서론5쪽을 통합했으나 실제 결과·평가·논의를 포함한 전체 초안 완성은 아닙니다.",
       "evidence": [
         {
           "label": "현재 원고",
-          "url": "research/versions/v0.11-report.md"
+          "url": "research/versions/v0.12-report.md"
         }
       ]
     },

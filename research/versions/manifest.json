@@ -1,7 +1,7 @@
 {
-  "currentVersion": "v0.11",
-  "baselineVersion": "v0.10",
-  "baselineGitCommit": "a86eae6",
+  "currentVersion": "v0.12",
+  "baselineVersion": "v0.11",
+  "baselineGitCommit": "3bf6d8eaee4917cab7f3d521dfee3e547d3f4dc8",
   "scope": "Named completed work versions; not per-keystroke tracking or automatic synchronization of all manual edits.",
   "snapshots": [
     {
@@ -125,6 +125,25 @@
       "capturedAt": "2026-10-29T21:53:42+09:00",
       "documentId": "1ZjuZ8Q0NYilpkVLrZ7O6QH_tPksNyfGVHbljOeBgviI",
       "note": "Isolated actual-handler/generated-CSV and response-replay browser verification of SC-05-P/N; not live Sheet/API E2E or participant evaluation, actual0.",
+      "figures": [
+        {
+          "path": "research/figures/lf-development-fixture.svg",
+          "sha256": "eb448b06e5b6b0fd23898333fcff97ec8a1d496859c106f69d3d6093a75ab638"
+        },
+        {
+          "path": "research/figures/lf-development-fixture.png",
+          "sha256": "4064f7b224b8715d807635d983d2984bf95005fb1a2d456966c36a79f69d3ddc"
+        }
+      ]
+    },
+    {
+      "version": "v0.12",
+      "path": "research/versions/v0.12-report.md",
+      "sha256": "4186d63cb6a0f741717f521235103a9ace2120576d9da00c2878f76d2a763c4b",
+      "capturedAt": "2026-11-08T21:33:46+09:00",
+      "documentId": "1ZjuZ8Q0NYilpkVLrZ7O6QH_tPksNyfGVHbljOeBgviI",
+      "revisionId": "AHj4eMS5_FMZXq25KKys-uXBYrKJYAK4N_mqbarX-QdhwjoG7FXBKz4JVq3pd5fsxCA3QZOZcFm51vhCilyUbMFOeWmvXZb9WPLxIVCcL-k",
+      "note": "Approved five-page introduction integrated; full report38 pages, intro2–6, references36–38. Other section text,2native tables and LF image preserved. Actual participants0; not final submission.",
       "figures": [
         {
           "path": "research/figures/lf-development-fixture.svg",
