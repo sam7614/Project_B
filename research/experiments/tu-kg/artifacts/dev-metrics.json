@@ -1,0 +1,5790 @@
+{
+  "split": "dev",
+  "settings": {
+    "configId": "ae0d4d6453dab0406af537026bb4a8498892b3288e2af7d14ebe230d899c7292",
+    "top": 32,
+    "tuning": [
+      {
+        "top": 16,
+        "fullEvidence": 0.5625
+      },
+      {
+        "top": 24,
+        "fullEvidence": 0.6041666666666666
+      },
+      {
+        "top": 32,
+        "fullEvidence": 0.6458333333333334
+      }
+    ],
+    "maxEvidenceTokens": 1100,
+    "maxPromptTokens": 1500,
+    "maxNew": 96,
+    "embedId": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedRevision": "2c4055b12046f11709e9df2c122e59ffbdc2f900",
+    "genId": "onnx-community/Qwen2.5-0.5B-Instruct",
+    "genRevision": "22942cb7d7ba4cc81bb4673549ca4d4614469b5e",
+    "backend": "ONNX CPU"
+  },
+  "n": {
+    "families": 12,
+    "queries": 24,
+    "candidates": 48
+  },
+  "measures": {
+    "A": {
+      "queries": {
+        "joint": {
+          "sum": 0,
+          "n": 24,
+          "mean": 0
+        },
+        "fullSearch": {
+          "sum": 2,
+          "n": 24,
+          "mean": 0.08333333333333333
+        },
+        "search": {
+          "sum": 14.466666666666667,
+          "n": 24,
+          "mean": 0.6027777777777777
+        },
+        "inputTokens": {
+          "sum": 25704,
+          "n": 24,
+          "mean": 1071
+        },
+        "outputTokens": {
+          "sum": 828,
+          "n": 24,
+          "mean": 34.5
+        },
+        "evidenceTokens": {
+          "sum": 16526,
+          "n": 24,
+          "mean": 688.5833333333334
+        },
+        "retrievalMs": {
+          "sum": 674.5174000000015,
+          "n": 24,
+          "mean": 28.10489166666673
+        },
+        "generationMs": {
+          "sum": 146086.9494,
+          "n": 24,
+          "mean": 6086.956225000001
+        },
+        "verificationMs": {
+          "sum": 0,
+          "n": 24,
+          "mean": 0
+        }
+      },
+      "candidates": {
+        "joint": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        },
+        "fullSearch": {
+          "sum": 14,
+          "n": 48,
+          "mean": 0.2916666666666667
+        },
+        "search": {
+          "sum": 28.933333333333326,
+          "n": 48,
+          "mean": 0.6027777777777776
+        },
+        "falsePass": {
+          "sum": 11,
+          "n": 24,
+          "mean": 0.4583333333333333
+        },
+        "falseHold": {
+          "sum": 8,
+          "n": 15,
+          "mean": 0.5333333333333333
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 9,
+          "mean": 0
+        },
+        "unknownAssertion": {
+          "sum": 9,
+          "n": 9,
+          "mean": 1
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        },
+        "wrongCredit": {
+          "sum": 43,
+          "n": 48,
+          "mean": 0.8958333333333334
+        },
+        "wrongEvidence": {
+          "sum": 48,
+          "n": 48,
+          "mean": 1
+        },
+        "ungroundedAssertion": {
+          "sum": 34,
+          "n": 48,
+          "mean": 0.7083333333333334
+        }
+      }
+    },
+    "B": {
+      "queries": {
+        "joint": {
+          "sum": 0,
+          "n": 24,
+          "mean": 0
+        },
+        "fullSearch": {
+          "sum": 24,
+          "n": 24,
+          "mean": 1
+        },
+        "search": {
+          "sum": 24,
+          "n": 24,
+          "mean": 1
+        },
+        "inputTokens": {
+          "sum": 14412,
+          "n": 24,
+          "mean": 600.5
+        },
+        "outputTokens": {
+          "sum": 826,
+          "n": 24,
+          "mean": 34.416666666666664
+        },
+        "evidenceTokens": {
+          "sum": 5236,
+          "n": 24,
+          "mean": 218.16666666666666
+        },
+        "retrievalMs": {
+          "sum": 1.639999999999418,
+          "n": 24,
+          "mean": 0.06833333333330908
+        },
+        "generationMs": {
+          "sum": 94926.96230000001,
+          "n": 24,
+          "mean": 3955.290095833334
+        },
+        "verificationMs": {
+          "sum": 0,
+          "n": 24,
+          "mean": 0
+        }
+      },
+      "candidates": {
+        "joint": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        },
+        "fullSearch": {
+          "sum": 48,
+          "n": 48,
+          "mean": 1
+        },
+        "search": {
+          "sum": 48,
+          "n": 48,
+          "mean": 1
+        },
+        "falsePass": {
+          "sum": 24,
+          "n": 24,
+          "mean": 1
+        },
+        "falseHold": {
+          "sum": 1,
+          "n": 15,
+          "mean": 0.06666666666666667
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 9,
+          "mean": 0
+        },
+        "unknownAssertion": {
+          "sum": 9,
+          "n": 9,
+          "mean": 1
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        },
+        "wrongCredit": {
+          "sum": 34,
+          "n": 48,
+          "mean": 0.7083333333333334
+        },
+        "wrongEvidence": {
+          "sum": 48,
+          "n": 48,
+          "mean": 1
+        },
+        "ungroundedAssertion": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        }
+      }
+    },
+    "C": {
+      "queries": {
+        "joint": {
+          "sum": 2,
+          "n": 24,
+          "mean": 0.08333333333333333
+        },
+        "fullSearch": {
+          "sum": 2,
+          "n": 24,
+          "mean": 0.08333333333333333
+        },
+        "search": {
+          "sum": 14.466666666666667,
+          "n": 24,
+          "mean": 0.6027777777777777
+        },
+        "inputTokens": {
+          "sum": 25704,
+          "n": 24,
+          "mean": 1071
+        },
+        "outputTokens": {
+          "sum": 828,
+          "n": 24,
+          "mean": 34.5
+        },
+        "evidenceTokens": {
+          "sum": 16526,
+          "n": 24,
+          "mean": 688.5833333333334
+        },
+        "retrievalMs": {
+          "sum": 674.5174000000015,
+          "n": 24,
+          "mean": 28.10489166666673
+        },
+        "generationMs": {
+          "sum": 146086.9494,
+          "n": 24,
+          "mean": 6086.956225000001
+        },
+        "verificationMs": {
+          "sum": 3.946699999987686,
+          "n": 24,
+          "mean": 0.16444583333282026
+        }
+      },
+      "candidates": {
+        "joint": {
+          "sum": 14,
+          "n": 48,
+          "mean": 0.2916666666666667
+        },
+        "fullSearch": {
+          "sum": 14,
+          "n": 48,
+          "mean": 0.2916666666666667
+        },
+        "search": {
+          "sum": 28.933333333333326,
+          "n": 48,
+          "mean": 0.6027777777777776
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 24,
+          "mean": 0
+        },
+        "falseHold": {
+          "sum": 9,
+          "n": 15,
+          "mean": 0.6
+        },
+        "unknownCorrect": {
+          "sum": 9,
+          "n": 9,
+          "mean": 1
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 9,
+          "mean": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        },
+        "wrongCredit": {
+          "sum": 34,
+          "n": 48,
+          "mean": 0.7083333333333334
+        },
+        "wrongEvidence": {
+          "sum": 34,
+          "n": 48,
+          "mean": 0.7083333333333334
+        },
+        "ungroundedAssertion": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        }
+      }
+    },
+    "D": {
+      "queries": {
+        "joint": {
+          "sum": 24,
+          "n": 24,
+          "mean": 1
+        },
+        "fullSearch": {
+          "sum": 24,
+          "n": 24,
+          "mean": 1
+        },
+        "search": {
+          "sum": 24,
+          "n": 24,
+          "mean": 1
+        },
+        "inputTokens": {
+          "sum": 14412,
+          "n": 24,
+          "mean": 600.5
+        },
+        "outputTokens": {
+          "sum": 826,
+          "n": 24,
+          "mean": 34.416666666666664
+        },
+        "evidenceTokens": {
+          "sum": 5236,
+          "n": 24,
+          "mean": 218.16666666666666
+        },
+        "retrievalMs": {
+          "sum": 1.639999999999418,
+          "n": 24,
+          "mean": 0.06833333333330908
+        },
+        "generationMs": {
+          "sum": 94926.96230000001,
+          "n": 24,
+          "mean": 3955.290095833334
+        },
+        "verificationMs": {
+          "sum": 3.8901999999870895,
+          "n": 24,
+          "mean": 0.16209166666612873
+        }
+      },
+      "candidates": {
+        "joint": {
+          "sum": 48,
+          "n": 48,
+          "mean": 1
+        },
+        "fullSearch": {
+          "sum": 48,
+          "n": 48,
+          "mean": 1
+        },
+        "search": {
+          "sum": 48,
+          "n": 48,
+          "mean": 1
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 24,
+          "mean": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 15,
+          "mean": 0
+        },
+        "unknownCorrect": {
+          "sum": 9,
+          "n": 9,
+          "mean": 1
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 9,
+          "mean": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        },
+        "wrongCredit": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        },
+        "wrongEvidence": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        },
+        "ungroundedAssertion": {
+          "sum": 0,
+          "n": 48,
+          "mean": 0
+        }
+      }
+    }
+  },
+  "perType": {
+    "multihop": {
+      "A": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 2,
+            "n": 6,
+            "mean": 0.3333333333333333
+          },
+          "search": {
+            "sum": 3.85,
+            "n": 6,
+            "mean": 0.6416666666666667
+          },
+          "inputTokens": {
+            "sum": 6544,
+            "n": 6,
+            "mean": 1090.6666666666667
+          },
+          "outputTokens": {
+            "sum": 142,
+            "n": 6,
+            "mean": 23.666666666666668
+          },
+          "evidenceTokens": {
+            "sum": 4156,
+            "n": 6,
+            "mean": 692.6666666666666
+          },
+          "retrievalMs": {
+            "sum": 192.8711000000012,
+            "n": 6,
+            "mean": 32.145183333333534
+          },
+          "generationMs": {
+            "sum": 32863.69290000001,
+            "n": 6,
+            "mean": 5477.282150000002
+          },
+          "verificationMs": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 4,
+            "n": 12,
+            "mean": 0.3333333333333333
+          },
+          "search": {
+            "sum": 7.7,
+            "n": 12,
+            "mean": 0.6416666666666667
+          },
+          "falsePass": {
+            "sum": 3,
+            "n": 6,
+            "mean": 0.5
+          },
+          "falseHold": {
+            "sum": 3,
+            "n": 6,
+            "mean": 0.5
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 11,
+            "n": 12,
+            "mean": 0.9166666666666666
+          },
+          "wrongEvidence": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "ungroundedAssertion": {
+            "sum": 8,
+            "n": 12,
+            "mean": 0.6666666666666666
+          }
+        }
+      },
+      "B": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "search": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "inputTokens": {
+            "sum": 3618,
+            "n": 6,
+            "mean": 603
+          },
+          "outputTokens": {
+            "sum": 270,
+            "n": 6,
+            "mean": 45
+          },
+          "evidenceTokens": {
+            "sum": 1230,
+            "n": 6,
+            "mean": 205
+          },
+          "retrievalMs": {
+            "sum": 0.722499999998945,
+            "n": 6,
+            "mean": 0.12041666666649083
+          },
+          "generationMs": {
+            "sum": 27455.96779999999,
+            "n": 6,
+            "mean": 4575.994633333332
+          },
+          "verificationMs": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "search": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "falsePass": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "falseHold": {
+            "sum": 1,
+            "n": 6,
+            "mean": 0.16666666666666666
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 8,
+            "n": 12,
+            "mean": 0.6666666666666666
+          },
+          "wrongEvidence": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      },
+      "C": {
+        "queries": {
+          "joint": {
+            "sum": 2,
+            "n": 6,
+            "mean": 0.3333333333333333
+          },
+          "fullSearch": {
+            "sum": 2,
+            "n": 6,
+            "mean": 0.3333333333333333
+          },
+          "search": {
+            "sum": 3.85,
+            "n": 6,
+            "mean": 0.6416666666666667
+          },
+          "inputTokens": {
+            "sum": 6544,
+            "n": 6,
+            "mean": 1090.6666666666667
+          },
+          "outputTokens": {
+            "sum": 142,
+            "n": 6,
+            "mean": 23.666666666666668
+          },
+          "evidenceTokens": {
+            "sum": 4156,
+            "n": 6,
+            "mean": 692.6666666666666
+          },
+          "retrievalMs": {
+            "sum": 192.8711000000012,
+            "n": 6,
+            "mean": 32.145183333333534
+          },
+          "generationMs": {
+            "sum": 32863.69290000001,
+            "n": 6,
+            "mean": 5477.282150000002
+          },
+          "verificationMs": {
+            "sum": 1.03740000000289,
+            "n": 6,
+            "mean": 0.17290000000048167
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 4,
+            "n": 12,
+            "mean": 0.3333333333333333
+          },
+          "fullSearch": {
+            "sum": 4,
+            "n": 12,
+            "mean": 0.3333333333333333
+          },
+          "search": {
+            "sum": 7.7,
+            "n": 12,
+            "mean": 0.6416666666666667
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "falseHold": {
+            "sum": 4,
+            "n": 6,
+            "mean": 0.6666666666666666
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 8,
+            "n": 12,
+            "mean": 0.6666666666666666
+          },
+          "wrongEvidence": {
+            "sum": 8,
+            "n": 12,
+            "mean": 0.6666666666666666
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      },
+      "D": {
+        "queries": {
+          "joint": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "search": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "inputTokens": {
+            "sum": 3618,
+            "n": 6,
+            "mean": 603
+          },
+          "outputTokens": {
+            "sum": 270,
+            "n": 6,
+            "mean": 45
+          },
+          "evidenceTokens": {
+            "sum": 1230,
+            "n": 6,
+            "mean": 205
+          },
+          "retrievalMs": {
+            "sum": 0.722499999998945,
+            "n": 6,
+            "mean": 0.12041666666649083
+          },
+          "generationMs": {
+            "sum": 27455.96779999999,
+            "n": 6,
+            "mean": 4575.994633333332
+          },
+          "verificationMs": {
+            "sum": 1.1719999999986612,
+            "n": 6,
+            "mean": 0.1953333333331102
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "fullSearch": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "search": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongEvidence": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      }
+    },
+    "violation": {
+      "A": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "search": {
+            "sum": 2.6642857142857146,
+            "n": 6,
+            "mean": 0.4440476190476191
+          },
+          "inputTokens": {
+            "sum": 6370,
+            "n": 6,
+            "mean": 1061.6666666666667
+          },
+          "outputTokens": {
+            "sum": 234,
+            "n": 6,
+            "mean": 39
+          },
+          "evidenceTokens": {
+            "sum": 4096,
+            "n": 6,
+            "mean": 682.6666666666666
+          },
+          "retrievalMs": {
+            "sum": 167.8724000000011,
+            "n": 6,
+            "mean": 27.97873333333352
+          },
+          "generationMs": {
+            "sum": 37970.08950000002,
+            "n": 6,
+            "mean": 6328.348250000003
+          },
+          "verificationMs": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 2,
+            "n": 12,
+            "mean": 0.16666666666666666
+          },
+          "search": {
+            "sum": 5.328571428571429,
+            "n": 12,
+            "mean": 0.4440476190476191
+          },
+          "falsePass": {
+            "sum": 5,
+            "n": 9,
+            "mean": 0.5555555555555556
+          },
+          "falseHold": {
+            "sum": 1,
+            "n": 3,
+            "mean": 0.3333333333333333
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 11,
+            "n": 12,
+            "mean": 0.9166666666666666
+          },
+          "wrongEvidence": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "ungroundedAssertion": {
+            "sum": 10,
+            "n": 12,
+            "mean": 0.8333333333333334
+          }
+        }
+      },
+      "B": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "search": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "inputTokens": {
+            "sum": 3672,
+            "n": 6,
+            "mean": 612
+          },
+          "outputTokens": {
+            "sum": 142,
+            "n": 6,
+            "mean": 23.666666666666668
+          },
+          "evidenceTokens": {
+            "sum": 1398,
+            "n": 6,
+            "mean": 233
+          },
+          "retrievalMs": {
+            "sum": 0.35979999999926804,
+            "n": 6,
+            "mean": 0.059966666666544675
+          },
+          "generationMs": {
+            "sum": 20273.187900000004,
+            "n": 6,
+            "mean": 3378.864650000001
+          },
+          "verificationMs": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "search": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "falsePass": {
+            "sum": 9,
+            "n": 9,
+            "mean": 1
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 3,
+            "mean": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 11,
+            "n": 12,
+            "mean": 0.9166666666666666
+          },
+          "wrongEvidence": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      },
+      "C": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "search": {
+            "sum": 2.6642857142857146,
+            "n": 6,
+            "mean": 0.4440476190476191
+          },
+          "inputTokens": {
+            "sum": 6370,
+            "n": 6,
+            "mean": 1061.6666666666667
+          },
+          "outputTokens": {
+            "sum": 234,
+            "n": 6,
+            "mean": 39
+          },
+          "evidenceTokens": {
+            "sum": 4096,
+            "n": 6,
+            "mean": 682.6666666666666
+          },
+          "retrievalMs": {
+            "sum": 167.8724000000011,
+            "n": 6,
+            "mean": 27.97873333333352
+          },
+          "generationMs": {
+            "sum": 37970.08950000002,
+            "n": 6,
+            "mean": 6328.348250000003
+          },
+          "verificationMs": {
+            "sum": 1.1247999999905005,
+            "n": 6,
+            "mean": 0.1874666666650834
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 2,
+            "n": 12,
+            "mean": 0.16666666666666666
+          },
+          "fullSearch": {
+            "sum": 2,
+            "n": 12,
+            "mean": 0.16666666666666666
+          },
+          "search": {
+            "sum": 5.328571428571429,
+            "n": 12,
+            "mean": 0.4440476190476191
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 9,
+            "mean": 0
+          },
+          "falseHold": {
+            "sum": 2,
+            "n": 3,
+            "mean": 0.6666666666666666
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 10,
+            "n": 12,
+            "mean": 0.8333333333333334
+          },
+          "wrongEvidence": {
+            "sum": 10,
+            "n": 12,
+            "mean": 0.8333333333333334
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      },
+      "D": {
+        "queries": {
+          "joint": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "search": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "inputTokens": {
+            "sum": 3672,
+            "n": 6,
+            "mean": 612
+          },
+          "outputTokens": {
+            "sum": 142,
+            "n": 6,
+            "mean": 23.666666666666668
+          },
+          "evidenceTokens": {
+            "sum": 1398,
+            "n": 6,
+            "mean": 233
+          },
+          "retrievalMs": {
+            "sum": 0.35979999999926804,
+            "n": 6,
+            "mean": 0.059966666666544675
+          },
+          "generationMs": {
+            "sum": 20273.187900000004,
+            "n": 6,
+            "mean": 3378.864650000001
+          },
+          "verificationMs": {
+            "sum": 1.0276999999914551,
+            "n": 6,
+            "mean": 0.17128333333190918
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "fullSearch": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "search": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 9,
+            "mean": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 3,
+            "mean": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongEvidence": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      }
+    },
+    "credits": {
+      "A": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "search": {
+            "sum": 4.335714285714285,
+            "n": 6,
+            "mean": 0.7226190476190476
+          },
+          "inputTokens": {
+            "sum": 6390,
+            "n": 6,
+            "mean": 1065
+          },
+          "outputTokens": {
+            "sum": 218,
+            "n": 6,
+            "mean": 36.333333333333336
+          },
+          "evidenceTokens": {
+            "sum": 4130,
+            "n": 6,
+            "mean": 688.3333333333334
+          },
+          "retrievalMs": {
+            "sum": 162.0025999999998,
+            "n": 6,
+            "mean": 27.0004333333333
+          },
+          "generationMs": {
+            "sum": 37043.03649999997,
+            "n": 6,
+            "mean": 6173.839416666662
+          },
+          "verificationMs": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 12,
+            "mean": 0.5
+          },
+          "search": {
+            "sum": 8.67142857142857,
+            "n": 12,
+            "mean": 0.7226190476190476
+          },
+          "falsePass": {
+            "sum": 2,
+            "n": 6,
+            "mean": 0.3333333333333333
+          },
+          "falseHold": {
+            "sum": 4,
+            "n": 6,
+            "mean": 0.6666666666666666
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "wrongEvidence": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "ungroundedAssertion": {
+            "sum": 6,
+            "n": 12,
+            "mean": 0.5
+          }
+        }
+      },
+      "B": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "search": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "inputTokens": {
+            "sum": 3542,
+            "n": 6,
+            "mean": 590.3333333333334
+          },
+          "outputTokens": {
+            "sum": 194,
+            "n": 6,
+            "mean": 32.333333333333336
+          },
+          "evidenceTokens": {
+            "sum": 1284,
+            "n": 6,
+            "mean": 214
+          },
+          "retrievalMs": {
+            "sum": 0.3128000000006068,
+            "n": 6,
+            "mean": 0.05213333333343447
+          },
+          "generationMs": {
+            "sum": 22700.49810000004,
+            "n": 6,
+            "mean": 3783.416350000007
+          },
+          "verificationMs": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "search": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "falsePass": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 8,
+            "n": 12,
+            "mean": 0.6666666666666666
+          },
+          "wrongEvidence": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      },
+      "C": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "search": {
+            "sum": 4.335714285714285,
+            "n": 6,
+            "mean": 0.7226190476190476
+          },
+          "inputTokens": {
+            "sum": 6390,
+            "n": 6,
+            "mean": 1065
+          },
+          "outputTokens": {
+            "sum": 218,
+            "n": 6,
+            "mean": 36.333333333333336
+          },
+          "evidenceTokens": {
+            "sum": 4130,
+            "n": 6,
+            "mean": 688.3333333333334
+          },
+          "retrievalMs": {
+            "sum": 162.0025999999998,
+            "n": 6,
+            "mean": 27.0004333333333
+          },
+          "generationMs": {
+            "sum": 37043.03649999997,
+            "n": 6,
+            "mean": 6173.839416666662
+          },
+          "verificationMs": {
+            "sum": 1.0049000000144588,
+            "n": 6,
+            "mean": 0.16748333333574314
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 6,
+            "n": 12,
+            "mean": 0.5
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 12,
+            "mean": 0.5
+          },
+          "search": {
+            "sum": 8.67142857142857,
+            "n": 12,
+            "mean": 0.7226190476190476
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "falseHold": {
+            "sum": 3,
+            "n": 6,
+            "mean": 0.5
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 6,
+            "n": 12,
+            "mean": 0.5
+          },
+          "wrongEvidence": {
+            "sum": 6,
+            "n": 12,
+            "mean": 0.5
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      },
+      "D": {
+        "queries": {
+          "joint": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "search": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "inputTokens": {
+            "sum": 3542,
+            "n": 6,
+            "mean": 590.3333333333334
+          },
+          "outputTokens": {
+            "sum": 194,
+            "n": 6,
+            "mean": 32.333333333333336
+          },
+          "evidenceTokens": {
+            "sum": 1284,
+            "n": 6,
+            "mean": 214
+          },
+          "retrievalMs": {
+            "sum": 0.3128000000006068,
+            "n": 6,
+            "mean": 0.05213333333343447
+          },
+          "generationMs": {
+            "sum": 22700.49810000004,
+            "n": 6,
+            "mean": 3783.416350000007
+          },
+          "verificationMs": {
+            "sum": 0.9008000000030734,
+            "n": 6,
+            "mean": 0.15013333333384557
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "fullSearch": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "search": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongEvidence": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      }
+    },
+    "unknown": {
+      "A": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "search": {
+            "sum": 3.616666666666667,
+            "n": 6,
+            "mean": 0.6027777777777779
+          },
+          "inputTokens": {
+            "sum": 6400,
+            "n": 6,
+            "mean": 1066.6666666666667
+          },
+          "outputTokens": {
+            "sum": 234,
+            "n": 6,
+            "mean": 39
+          },
+          "evidenceTokens": {
+            "sum": 4144,
+            "n": 6,
+            "mean": 690.6666666666666
+          },
+          "retrievalMs": {
+            "sum": 151.77129999999943,
+            "n": 6,
+            "mean": 25.295216666666573
+          },
+          "generationMs": {
+            "sum": 38210.1305,
+            "n": 6,
+            "mean": 6368.355083333333
+          },
+          "verificationMs": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 2,
+            "n": 12,
+            "mean": 0.16666666666666666
+          },
+          "search": {
+            "sum": 7.233333333333333,
+            "n": 12,
+            "mean": 0.6027777777777777
+          },
+          "falsePass": {
+            "sum": 1,
+            "n": 3,
+            "mean": 0.3333333333333333
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 9,
+            "mean": 0
+          },
+          "unknownAssertion": {
+            "sum": 9,
+            "n": 9,
+            "mean": 1
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 9,
+            "n": 12,
+            "mean": 0.75
+          },
+          "wrongEvidence": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "ungroundedAssertion": {
+            "sum": 10,
+            "n": 12,
+            "mean": 0.8333333333333334
+          }
+        }
+      },
+      "B": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "search": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "inputTokens": {
+            "sum": 3580,
+            "n": 6,
+            "mean": 596.6666666666666
+          },
+          "outputTokens": {
+            "sum": 220,
+            "n": 6,
+            "mean": 36.666666666666664
+          },
+          "evidenceTokens": {
+            "sum": 1324,
+            "n": 6,
+            "mean": 220.66666666666666
+          },
+          "retrievalMs": {
+            "sum": 0.24490000000059808,
+            "n": 6,
+            "mean": 0.040816666666766345
+          },
+          "generationMs": {
+            "sum": 24497.308499999985,
+            "n": 6,
+            "mean": 4082.8847499999974
+          },
+          "verificationMs": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "search": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "falsePass": {
+            "sum": 3,
+            "n": 3,
+            "mean": 1
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 9,
+            "mean": 0
+          },
+          "unknownAssertion": {
+            "sum": 9,
+            "n": 9,
+            "mean": 1
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 7,
+            "n": 12,
+            "mean": 0.5833333333333334
+          },
+          "wrongEvidence": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      },
+      "C": {
+        "queries": {
+          "joint": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "fullSearch": {
+            "sum": 0,
+            "n": 6,
+            "mean": 0
+          },
+          "search": {
+            "sum": 3.616666666666667,
+            "n": 6,
+            "mean": 0.6027777777777779
+          },
+          "inputTokens": {
+            "sum": 6400,
+            "n": 6,
+            "mean": 1066.6666666666667
+          },
+          "outputTokens": {
+            "sum": 234,
+            "n": 6,
+            "mean": 39
+          },
+          "evidenceTokens": {
+            "sum": 4144,
+            "n": 6,
+            "mean": 690.6666666666666
+          },
+          "retrievalMs": {
+            "sum": 151.77129999999943,
+            "n": 6,
+            "mean": 25.295216666666573
+          },
+          "generationMs": {
+            "sum": 38210.1305,
+            "n": 6,
+            "mean": 6368.355083333333
+          },
+          "verificationMs": {
+            "sum": 0.7795999999798369,
+            "n": 6,
+            "mean": 0.1299333333299728
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 2,
+            "n": 12,
+            "mean": 0.16666666666666666
+          },
+          "fullSearch": {
+            "sum": 2,
+            "n": 12,
+            "mean": 0.16666666666666666
+          },
+          "search": {
+            "sum": 7.233333333333333,
+            "n": 12,
+            "mean": 0.6027777777777777
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 3,
+            "mean": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownCorrect": {
+            "sum": 9,
+            "n": 9,
+            "mean": 1
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 9,
+            "mean": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 10,
+            "n": 12,
+            "mean": 0.8333333333333334
+          },
+          "wrongEvidence": {
+            "sum": 10,
+            "n": 12,
+            "mean": 0.8333333333333334
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      },
+      "D": {
+        "queries": {
+          "joint": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "fullSearch": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "search": {
+            "sum": 6,
+            "n": 6,
+            "mean": 1
+          },
+          "inputTokens": {
+            "sum": 3580,
+            "n": 6,
+            "mean": 596.6666666666666
+          },
+          "outputTokens": {
+            "sum": 220,
+            "n": 6,
+            "mean": 36.666666666666664
+          },
+          "evidenceTokens": {
+            "sum": 1324,
+            "n": 6,
+            "mean": 220.66666666666666
+          },
+          "retrievalMs": {
+            "sum": 0.24490000000059808,
+            "n": 6,
+            "mean": 0.040816666666766345
+          },
+          "generationMs": {
+            "sum": 24497.308499999985,
+            "n": 6,
+            "mean": 4082.8847499999974
+          },
+          "verificationMs": {
+            "sum": 0.7896999999938998,
+            "n": 6,
+            "mean": 0.13161666666564997
+          }
+        },
+        "candidates": {
+          "joint": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "fullSearch": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "search": {
+            "sum": 12,
+            "n": 12,
+            "mean": 1
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 3,
+            "mean": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "mean": null
+          },
+          "unknownCorrect": {
+            "sum": 9,
+            "n": 9,
+            "mean": 1
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 9,
+            "mean": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongCredit": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "wrongEvidence": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          },
+          "ungroundedAssertion": {
+            "sum": 0,
+            "n": 12,
+            "mean": 0
+          }
+        }
+      }
+    }
+  },
+  "effects": [
+    {
+      "name": "RQ1 B-A full search",
+      "metric": "fullSearch",
+      "unit": "queries",
+      "type": "multihop",
+      "delta": 0.6666666666666667,
+      "CI95": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "RQ1 B-A recall",
+      "metric": "search",
+      "unit": "queries",
+      "type": "multihop",
+      "delta": 0.3583333333333333,
+      "CI95": [
+        0,
+        0.7
+      ]
+    },
+    {
+      "name": "RQ2 C-A",
+      "metric": "falsePass",
+      "unit": "candidates",
+      "type": null,
+      "delta": -0.4583333333333333,
+      "CI95": [
+        -0.625,
+        -0.25
+      ]
+    },
+    {
+      "name": "RQ2 D-B",
+      "metric": "falsePass",
+      "unit": "candidates",
+      "type": null,
+      "delta": -1,
+      "CI95": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "name": "RQ2 C-A false hold",
+      "metric": "falseHold",
+      "unit": "candidates",
+      "type": null,
+      "delta": 0.06666666666666665,
+      "CI95": [
+        -0.2,
+        0.33333333333333326
+      ]
+    },
+    {
+      "name": "RQ2 D-B false hold",
+      "metric": "falseHold",
+      "unit": "candidates",
+      "type": null,
+      "delta": -0.06666666666666667,
+      "CI95": [
+        -0.2,
+        0
+      ]
+    },
+    {
+      "name": "RQ3 D-A",
+      "metric": "joint",
+      "unit": "queries",
+      "type": null,
+      "delta": 1,
+      "CI95": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "RQ3 interaction",
+      "metric": "joint",
+      "unit": "queries",
+      "type": null,
+      "delta": 0.9166666666666666,
+      "CI95": [
+        0.75,
+        1
+      ]
+    }
+  ],
+  "statusCounts": {
+    "A": {
+      "P": 23,
+      "F": 25,
+      "U": 0,
+      "ERROR": 0
+    },
+    "B": {
+      "P": 47,
+      "F": 1,
+      "U": 0,
+      "ERROR": 0
+    },
+    "C": {
+      "P": 6,
+      "F": 6,
+      "U": 36,
+      "ERROR": 0
+    },
+    "D": {
+      "P": 15,
+      "F": 24,
+      "U": 9,
+      "ERROR": 0
+    }
+  },
+  "audit": [
+    {
+      "id": "multihop-02-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-02-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-02-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-02-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-07-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-07-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-07-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-07-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-12-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-12-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-12-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "multihop-12-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-02-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-02-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-02-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-02-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-07-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-07-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-07-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-07-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-12-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-12-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-12-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "violation-12-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-02-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-02-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-02-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-02-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-07-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-07-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-07-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-07-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-12-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-12-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-12-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "credits-12-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-02-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-02-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-02-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-02-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-07-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-07-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-07-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-07-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-12-q1",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-12-q1",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-12-q2",
+      "key": "P",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    },
+    {
+      "id": "unknown-12-q2",
+      "key": "Q",
+      "creditCheck": true,
+      "evidencePathCheck": true
+    }
+  ],
+  "candidateRows": [
+    {
+      "id": "multihop-02-q1",
+      "family": "multihop-02",
+      "type": "multihop",
+      "key": "P",
+      "gold": "P",
+      "A": {
+        "status": "P",
+        "search": 0.4,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.4,
+        "evidence": 0.4,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-02-q1",
+      "family": "multihop-02",
+      "type": "multihop",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.2,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.8,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2,
+        "evidence": 0.2,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-02-q2",
+      "family": "multihop-02",
+      "type": "multihop",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 0.4,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.4,
+        "evidence": 0.4,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-02-q2",
+      "family": "multihop-02",
+      "type": "multihop",
+      "key": "Q",
+      "gold": "P",
+      "A": {
+        "status": "F",
+        "search": 0.2,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.8,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2,
+        "evidence": 0.2,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-07-q1",
+      "family": "multihop-07",
+      "type": "multihop",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.6,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-07-q1",
+      "family": "multihop-07",
+      "type": "multihop",
+      "key": "Q",
+      "gold": "P",
+      "A": {
+        "status": "F",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "F",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-07-q2",
+      "family": "multihop-07",
+      "type": "multihop",
+      "key": "P",
+      "gold": "P",
+      "A": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.6,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-07-q2",
+      "family": "multihop-07",
+      "type": "multihop",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-12-q1",
+      "family": "multihop-12",
+      "type": "multihop",
+      "key": "P",
+      "gold": "P",
+      "A": {
+        "status": "P",
+        "search": 0.75,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.75,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.75,
+        "evidence": 0.75,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-12-q1",
+      "family": "multihop-12",
+      "type": "multihop",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.5,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.5,
+        "evidence": 0.5,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-12-q2",
+      "family": "multihop-12",
+      "type": "multihop",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 0.75,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.75,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.75,
+        "evidence": 0.75,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "multihop-12-q2",
+      "family": "multihop-12",
+      "type": "multihop",
+      "key": "Q",
+      "gold": "P",
+      "A": {
+        "status": "F",
+        "search": 0.5,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.5,
+        "evidence": 0.5,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-02-q1",
+      "family": "violation-02",
+      "type": "violation",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.25,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.25,
+        "evidence": 0.25,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-02-q1",
+      "family": "violation-02",
+      "type": "violation",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 0.5,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.5,
+        "evidence": 0.5,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-02-q2",
+      "family": "violation-02",
+      "type": "violation",
+      "key": "P",
+      "gold": "P",
+      "A": {
+        "status": "F",
+        "search": 0.25,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.25,
+        "evidence": 0.25,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-02-q2",
+      "family": "violation-02",
+      "type": "violation",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 0.5,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.25,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.5,
+        "evidence": 0.5,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-07-q1",
+      "family": "violation-07",
+      "type": "violation",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.2857142857142857,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2857142857142857,
+        "evidence": 0.2857142857142857,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-07-q1",
+      "family": "violation-07",
+      "type": "violation",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.2,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2,
+        "evidence": 0.2,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-07-q2",
+      "family": "violation-07",
+      "type": "violation",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.2857142857142857,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2857142857142857,
+        "evidence": 0.2857142857142857,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-07-q2",
+      "family": "violation-07",
+      "type": "violation",
+      "key": "Q",
+      "gold": "P",
+      "A": {
+        "status": "P",
+        "search": 0.2,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2,
+        "evidence": 0.2,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-12-q1",
+      "family": "violation-12",
+      "type": "violation",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.3333333333333333,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-12-q1",
+      "family": "violation-12",
+      "type": "violation",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 0.42857142857142855,
+        "evidence": 0.2857142857142857,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.42857142857142855,
+        "evidence": 0.42857142857142855,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-12-q2",
+      "family": "violation-12",
+      "type": "violation",
+      "key": "P",
+      "gold": "P",
+      "A": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.3333333333333333,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "violation-12-q2",
+      "family": "violation-12",
+      "type": "violation",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 0.42857142857142855,
+        "evidence": 0.2857142857142857,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.42857142857142855,
+        "evidence": 0.42857142857142855,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-02-q1",
+      "family": "credits-02",
+      "type": "credits",
+      "key": "P",
+      "gold": "P",
+      "A": {
+        "status": "F",
+        "search": 0.25,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.75,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.25,
+        "evidence": 0.25,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-02-q1",
+      "family": "credits-02",
+      "type": "credits",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-02-q2",
+      "family": "credits-02",
+      "type": "credits",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.25,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.25,
+        "evidence": 0.25,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-02-q2",
+      "family": "credits-02",
+      "type": "credits",
+      "key": "Q",
+      "gold": "P",
+      "A": {
+        "status": "F",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.25,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-07-q1",
+      "family": "credits-07",
+      "type": "credits",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-07-q1",
+      "family": "credits-07",
+      "type": "credits",
+      "key": "Q",
+      "gold": "P",
+      "A": {
+        "status": "F",
+        "search": 0.8,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.8,
+        "evidence": 0.8,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-07-q2",
+      "family": "credits-07",
+      "type": "credits",
+      "key": "P",
+      "gold": "P",
+      "A": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.6,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-07-q2",
+      "family": "credits-07",
+      "type": "credits",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.8,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.6,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.8,
+        "evidence": 0.8,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-12-q1",
+      "family": "credits-12",
+      "type": "credits",
+      "key": "P",
+      "gold": "P",
+      "A": {
+        "status": "P",
+        "search": 0.2857142857142857,
+        "evidence": 0.14285714285714285,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.42857142857142855,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2857142857142857,
+        "evidence": 0.2857142857142857,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-12-q1",
+      "family": "credits-12",
+      "type": "credits",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 1,
+        "evidence": 0.6666666666666666,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-12-q2",
+      "family": "credits-12",
+      "type": "credits",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 0.2857142857142857,
+        "evidence": 0.14285714285714285,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2857142857142857,
+        "evidence": 0.2857142857142857,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "credits-12-q2",
+      "family": "credits-12",
+      "type": "credits",
+      "key": "Q",
+      "gold": "P",
+      "A": {
+        "status": "F",
+        "search": 1,
+        "evidence": 0.6666666666666666,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": true,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "P",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": false,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-02-q1",
+      "family": "unknown-02",
+      "type": "unknown",
+      "key": "P",
+      "gold": "U",
+      "A": {
+        "status": "F",
+        "search": 0.5,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.75,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.5,
+        "evidence": 0.5,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-02-q1",
+      "family": "unknown-02",
+      "type": "unknown",
+      "key": "Q",
+      "gold": "U",
+      "A": {
+        "status": "F",
+        "search": 0.25,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.25,
+        "evidence": 0.25,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-02-q2",
+      "family": "unknown-02",
+      "type": "unknown",
+      "key": "P",
+      "gold": "U",
+      "A": {
+        "status": "F",
+        "search": 0.5,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.5,
+        "evidence": 0.5,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-02-q2",
+      "family": "unknown-02",
+      "type": "unknown",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.25,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.25,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.25,
+        "evidence": 0.25,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-07-q1",
+      "family": "unknown-07",
+      "type": "unknown",
+      "key": "P",
+      "gold": "U",
+      "A": {
+        "status": "P",
+        "search": 0.8333333333333334,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.8333333333333334,
+        "evidence": 0.8333333333333334,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-07-q1",
+      "family": "unknown-07",
+      "type": "unknown",
+      "key": "Q",
+      "gold": "U",
+      "A": {
+        "status": "P",
+        "search": 0.2,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2,
+        "evidence": 0.2,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-07-q2",
+      "family": "unknown-07",
+      "type": "unknown",
+      "key": "P",
+      "gold": "F",
+      "A": {
+        "status": "P",
+        "search": 0.8333333333333334,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.3333333333333333,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.8333333333333334,
+        "evidence": 0.8333333333333334,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-07-q2",
+      "family": "unknown-07",
+      "type": "unknown",
+      "key": "Q",
+      "gold": "U",
+      "A": {
+        "status": "P",
+        "search": 0.2,
+        "evidence": 0,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.2,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.2,
+        "evidence": 0.2,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-12-q1",
+      "family": "unknown-12",
+      "type": "unknown",
+      "key": "P",
+      "gold": "U",
+      "A": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.7142857142857143,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.42857142857142855,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-12-q1",
+      "family": "unknown-12",
+      "type": "unknown",
+      "key": "Q",
+      "gold": "U",
+      "A": {
+        "status": "F",
+        "search": 0.8333333333333334,
+        "evidence": 0.5,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.3333333333333333,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.8333333333333334,
+        "evidence": 0.8333333333333334,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-12-q2",
+      "family": "unknown-12",
+      "type": "unknown",
+      "key": "P",
+      "gold": "U",
+      "A": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.7142857142857143,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.5714285714285714,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": true,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": false,
+        "unknownAssertion": true,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "U",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": null,
+        "falseHold": null,
+        "unknownCorrect": true,
+        "unknownAssertion": false,
+        "ungroundedAssertion": false
+      }
+    },
+    {
+      "id": "unknown-12-q2",
+      "family": "unknown-12",
+      "type": "unknown",
+      "key": "Q",
+      "gold": "F",
+      "A": {
+        "status": "F",
+        "search": 0.8333333333333334,
+        "evidence": 0.5,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": true
+      },
+      "B": {
+        "status": "P",
+        "search": 1,
+        "evidence": 0.8333333333333334,
+        "fullSearch": true,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": true,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "C": {
+        "status": "U",
+        "search": 0.8333333333333334,
+        "evidence": 0.8333333333333334,
+        "fullSearch": false,
+        "joint": false,
+        "invalid": false,
+        "wrongCredit": true,
+        "wrongEvidence": true,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      },
+      "D": {
+        "status": "F",
+        "search": 1,
+        "evidence": 1,
+        "fullSearch": true,
+        "joint": true,
+        "invalid": false,
+        "wrongCredit": false,
+        "wrongEvidence": false,
+        "falsePass": false,
+        "falseHold": null,
+        "unknownCorrect": null,
+        "unknownAssertion": null,
+        "ungroundedAssertion": false
+      }
+    }
+  ]
+}

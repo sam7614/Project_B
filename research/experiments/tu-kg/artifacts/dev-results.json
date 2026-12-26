@@ -1,0 +1,7822 @@
+[
+  {
+    "id": "multihop-02-q1",
+    "family": "multihop-02",
+    "type": "multihop",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M040-R04",
+          "M034",
+          "M040-R01",
+          "M035",
+          "M010-R01",
+          "M396",
+          "M034-R01",
+          "M010",
+          "M040-R02",
+          "M044",
+          "M011",
+          "M326-R02",
+          "M335",
+          "M004",
+          "M326",
+          "M101",
+          "M008",
+          "multihop-02-q1-P-history",
+          "M046",
+          "M094",
+          "M033",
+          "M006",
+          "M329-R06",
+          "M010-R04",
+          "M046-R03",
+          "M476-R02",
+          "M041",
+          "M396-R01",
+          "M010-R05",
+          "M331",
+          "M003",
+          "M047-R03"
+        ],
+        "inputTokens": 1170,
+        "evidenceTokens": 772,
+        "outputTokens": 29,
+        "retrievalMs": 36.24250000000029,
+        "generationMs": 6229.692599999999,
+        "raw": "P PASS 1 0 0 1,2,3\nQ FAIL 0 2 1 4,5,6",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 1,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M040-R04",
+              "M034",
+              "M040-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": "offering",
+            "evidence": [
+              "M035",
+              "M010-R01",
+              "M396"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M040-R04",
+          "M034",
+          "M040-R01",
+          "M035",
+          "M010-R01",
+          "M396",
+          "M034-R01",
+          "M010",
+          "M040-R02",
+          "M044",
+          "M011",
+          "M326-R02",
+          "M335",
+          "M004",
+          "M326",
+          "M101",
+          "M008",
+          "multihop-02-q1-P-history",
+          "M046",
+          "M094",
+          "M033",
+          "M006",
+          "M329-R06",
+          "M010-R04",
+          "M046-R03",
+          "M476-R02",
+          "M041",
+          "M396-R01",
+          "M010-R05",
+          "M331",
+          "M003",
+          "M047-R03"
+        ],
+        "inputTokens": 1170,
+        "evidenceTokens": 772,
+        "outputTokens": 29,
+        "retrievalMs": 36.24250000000029,
+        "generationMs": 6229.692599999999,
+        "verificationMs": 0.14899999999943248,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M035",
+              "multihop-02-q1-P-history"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M041"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M035",
+          "M041",
+          "multihop-02-q1-P-history",
+          "multihop-02-q1-Q-history",
+          "M035-R01",
+          "M041-R03",
+          "M035-R02",
+          "M041-R01",
+          "M035-R03",
+          "M041-R02"
+        ],
+        "inputTokens": 591,
+        "evidenceTokens": 193,
+        "outputTokens": 53,
+        "retrievalMs": 0.33479999999963184,
+        "generationMs": 5068.5067,
+        "raw": "P PASS 9 0 0 1,2,3,4,5,6,7,8,9\nQ PASS 9 0 0 1,2,3,4,5,6,7,8,9",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M035",
+              "M041",
+              "multihop-02-q1-P-history",
+              "multihop-02-q1-Q-history",
+              "M035-R01",
+              "M041-R03",
+              "M035-R02",
+              "M041-R01",
+              "M035-R03"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M035",
+              "M041",
+              "multihop-02-q1-P-history",
+              "multihop-02-q1-Q-history",
+              "M035-R01",
+              "M041-R03",
+              "M035-R02",
+              "M041-R01",
+              "M035-R03"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M035",
+          "M041",
+          "multihop-02-q1-P-history",
+          "multihop-02-q1-Q-history",
+          "M035-R01",
+          "M041-R03",
+          "M035-R02",
+          "M041-R01",
+          "M035-R03",
+          "M041-R02"
+        ],
+        "inputTokens": 591,
+        "evidenceTokens": 193,
+        "outputTokens": 53,
+        "retrievalMs": 0.33479999999963184,
+        "generationMs": 5068.5067,
+        "verificationMs": 0.18189999999958673,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "evidence": [
+              "M035",
+              "multihop-02-q1-P-history",
+              "M035-R01",
+              "M035-R02",
+              "M035-R03"
+            ],
+            "unknown": null,
+            "action": "confirmed",
+            "paths": [
+              [
+                "M035",
+                "M035-R01",
+                "N-2d6fd6ee023850",
+                "multihop-02-q1-P-history",
+                "SRC-M035"
+              ],
+              [
+                "M035",
+                "M035-R02",
+                "N-131e6c4d327d8d",
+                "multihop-02-q1-P-history",
+                "SRC-M035"
+              ],
+              [
+                "M035",
+                "M035-R03",
+                "N-67604496f7ab93",
+                "multihop-02-q1-P-history",
+                "SRC-M035"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 6,
+            "remaining": 3,
+            "evidence": [
+              "M041",
+              "multihop-02-q1-Q-history",
+              "M041-R03",
+              "M041-R01",
+              "M041-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M041",
+                "M041-R03",
+                "N-2d6fd6ee023850",
+                "multihop-02-q1-Q-history",
+                "SRC-M041"
+              ],
+              [
+                "M041",
+                "M041-R01",
+                "N-fdb298e4caed3d",
+                "multihop-02-q1-Q-history",
+                "SRC-M041"
+              ],
+              [
+                "M041",
+                "M041-R02",
+                "N-131e6c4d327d8d",
+                "multihop-02-q1-Q-history",
+                "SRC-M041"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "multihop-02-q2",
+    "family": "multihop-02",
+    "type": "multihop",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M040-R04",
+          "M034",
+          "M040-R01",
+          "M035",
+          "M010-R01",
+          "M396",
+          "M034-R01",
+          "M010",
+          "M040-R02",
+          "M044",
+          "M011",
+          "M326-R02",
+          "M335",
+          "M004",
+          "M326",
+          "M101",
+          "M008",
+          "multihop-02-q2-P-history",
+          "M046",
+          "M094",
+          "M033",
+          "M006",
+          "M329-R06",
+          "M010-R04",
+          "M046-R03",
+          "M476-R02",
+          "M041",
+          "M396-R01",
+          "M010-R05",
+          "M331",
+          "M003",
+          "M047-R03"
+        ],
+        "inputTokens": 1172,
+        "evidenceTokens": 772,
+        "outputTokens": 29,
+        "retrievalMs": 34.41989999999987,
+        "generationMs": 6170.6664,
+        "raw": "P PASS 1 0 0 1,2,3\nQ FAIL 0 2 1 4,5,6",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 1,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M040-R04",
+              "M034",
+              "M040-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": "offering",
+            "evidence": [
+              "M035",
+              "M010-R01",
+              "M396"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M040-R04",
+          "M034",
+          "M040-R01",
+          "M035",
+          "M010-R01",
+          "M396",
+          "M034-R01",
+          "M010",
+          "M040-R02",
+          "M044",
+          "M011",
+          "M326-R02",
+          "M335",
+          "M004",
+          "M326",
+          "M101",
+          "M008",
+          "multihop-02-q2-P-history",
+          "M046",
+          "M094",
+          "M033",
+          "M006",
+          "M329-R06",
+          "M010-R04",
+          "M046-R03",
+          "M476-R02",
+          "M041",
+          "M396-R01",
+          "M010-R05",
+          "M331",
+          "M003",
+          "M047-R03"
+        ],
+        "inputTokens": 1172,
+        "evidenceTokens": 772,
+        "outputTokens": 29,
+        "retrievalMs": 34.41989999999987,
+        "generationMs": 6170.6664,
+        "verificationMs": 0.13650000000052387,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M035",
+              "multihop-02-q2-P-history"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M041"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M035",
+          "M041",
+          "multihop-02-q2-P-history",
+          "multihop-02-q2-Q-history",
+          "M035-R01",
+          "M041-R03",
+          "M035-R02",
+          "M041-R01",
+          "M035-R03",
+          "M041-R02"
+        ],
+        "inputTokens": 593,
+        "evidenceTokens": 193,
+        "outputTokens": 53,
+        "retrievalMs": 0.09090000000014697,
+        "generationMs": 5096.8276000000005,
+        "raw": "P PASS 9 0 0 1,2,3,4,5,6,7,8,9\nQ PASS 9 0 0 1,2,3,4,5,6,7,8,9",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M035",
+              "M041",
+              "multihop-02-q2-P-history",
+              "multihop-02-q2-Q-history",
+              "M035-R01",
+              "M041-R03",
+              "M035-R02",
+              "M041-R01",
+              "M035-R03"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M035",
+              "M041",
+              "multihop-02-q2-P-history",
+              "multihop-02-q2-Q-history",
+              "M035-R01",
+              "M041-R03",
+              "M035-R02",
+              "M041-R01",
+              "M035-R03"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M035",
+          "M041",
+          "multihop-02-q2-P-history",
+          "multihop-02-q2-Q-history",
+          "M035-R01",
+          "M041-R03",
+          "M035-R02",
+          "M041-R01",
+          "M035-R03",
+          "M041-R02"
+        ],
+        "inputTokens": 593,
+        "evidenceTokens": 193,
+        "outputTokens": 53,
+        "retrievalMs": 0.09090000000014697,
+        "generationMs": 5096.8276000000005,
+        "verificationMs": 0.19540000000051805,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 6,
+            "remaining": 3,
+            "evidence": [
+              "M035",
+              "multihop-02-q2-P-history",
+              "M035-R01",
+              "M035-R02",
+              "M035-R03"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M035",
+                "M035-R01",
+                "N-2d6fd6ee023850",
+                "multihop-02-q2-P-history",
+                "SRC-M035"
+              ],
+              [
+                "M035",
+                "M035-R02",
+                "N-131e6c4d327d8d",
+                "multihop-02-q2-P-history",
+                "SRC-M035"
+              ],
+              [
+                "M035",
+                "M035-R03",
+                "N-67604496f7ab93",
+                "multihop-02-q2-P-history",
+                "SRC-M035"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "evidence": [
+              "M041",
+              "multihop-02-q2-Q-history",
+              "M041-R03",
+              "M041-R01",
+              "M041-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M041",
+                "M041-R03",
+                "N-2d6fd6ee023850",
+                "multihop-02-q2-Q-history",
+                "SRC-M041"
+              ],
+              [
+                "M041",
+                "M041-R01",
+                "N-fdb298e4caed3d",
+                "multihop-02-q2-Q-history",
+                "SRC-M041"
+              ],
+              [
+                "M041",
+                "M041-R02",
+                "N-131e6c4d327d8d",
+                "multihop-02-q2-Q-history",
+                "SRC-M041"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "multihop-07-q1",
+    "family": "multihop-07",
+    "type": "multihop",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M097",
+          "M103",
+          "multihop-07-q1-P-history",
+          "M103-R01",
+          "M097-R03",
+          "multihop-07-q1-Q-history",
+          "M100",
+          "M103-R03",
+          "M096",
+          "M101",
+          "M103-R04",
+          "M099",
+          "M092",
+          "M089-R04",
+          "M355-R03",
+          "TU2026-C04-D04",
+          "M088",
+          "M363",
+          "M102",
+          "M100-R03",
+          "M097-R02",
+          "M103-R02",
+          "M097-R01",
+          "M100-R04",
+          "M078",
+          "M101-R05",
+          "M100-R05",
+          "M035",
+          "M092-R01",
+          "M034",
+          "M075-R01",
+          "M399-R03"
+        ],
+        "inputTokens": 1069,
+        "evidenceTokens": 672,
+        "outputTokens": 21,
+        "retrievalMs": 37.34770000000026,
+        "generationMs": 5300.661399999997,
+        "raw": "P PASS 9 0 0 0\nQ FAIL 9 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M097",
+          "M103",
+          "multihop-07-q1-P-history",
+          "M103-R01",
+          "M097-R03",
+          "multihop-07-q1-Q-history",
+          "M100",
+          "M103-R03",
+          "M096",
+          "M101",
+          "M103-R04",
+          "M099",
+          "M092",
+          "M089-R04",
+          "M355-R03",
+          "TU2026-C04-D04",
+          "M088",
+          "M363",
+          "M102",
+          "M100-R03",
+          "M097-R02",
+          "M103-R02",
+          "M097-R01",
+          "M100-R04",
+          "M078",
+          "M101-R05",
+          "M100-R05",
+          "M035",
+          "M092-R01",
+          "M034",
+          "M075-R01",
+          "M399-R03"
+        ],
+        "inputTokens": 1069,
+        "evidenceTokens": 672,
+        "outputTokens": 21,
+        "retrievalMs": 37.34770000000026,
+        "generationMs": 5300.661399999997,
+        "verificationMs": 0.20560000000114087,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 6,
+            "remaining": 3,
+            "evidence": [
+              "M097",
+              "multihop-07-q1-P-history",
+              "M097-R03",
+              "M097-R02",
+              "M097-R01"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M097",
+                "M097-R03",
+                "N-a40166205083f6",
+                "multihop-07-q1-P-history",
+                "SRC-M097"
+              ],
+              [
+                "M097",
+                "M097-R02",
+                "N-0ac05d24b3de2a",
+                "multihop-07-q1-P-history",
+                "SRC-M097"
+              ],
+              [
+                "M097",
+                "M097-R01",
+                "N-bcbe40b33353bb",
+                "multihop-07-q1-P-history",
+                "SRC-M097"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M103",
+              "multihop-07-q1-Q-history",
+              "M103-R01",
+              "M103-R03",
+              "M103-R04",
+              "M103-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M103",
+                "M103-R01",
+                "N-a40166205083f6",
+                "multihop-07-q1-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R03",
+                "N-d9fb8eae61f9cf",
+                "multihop-07-q1-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R04",
+                "N-add130ad515905",
+                "multihop-07-q1-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R02",
+                "N-6b9b18f3da8666",
+                "multihop-07-q1-Q-history",
+                "SRC-M103"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M097",
+          "M103",
+          "multihop-07-q1-P-history",
+          "multihop-07-q1-Q-history",
+          "M097-R03",
+          "M103-R01",
+          "M097-R01",
+          "M103-R02",
+          "M097-R02",
+          "M103-R03",
+          "M103-R04"
+        ],
+        "inputTokens": 617,
+        "evidenceTokens": 220,
+        "outputTokens": 41,
+        "retrievalMs": 0.10419999999976426,
+        "generationMs": 4477.660400000001,
+        "raw": "P PASS 9 0 0 1,2,3,4,5,6\nQ FAIL 0 2 1 4,5,6,7,8,9",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M097",
+              "M103",
+              "multihop-07-q1-P-history",
+              "multihop-07-q1-Q-history",
+              "M097-R03",
+              "M103-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": "offering",
+            "evidence": [
+              "multihop-07-q1-Q-history",
+              "M097-R03",
+              "M103-R01",
+              "M097-R01",
+              "M103-R02",
+              "M097-R02"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M097",
+          "M103",
+          "multihop-07-q1-P-history",
+          "multihop-07-q1-Q-history",
+          "M097-R03",
+          "M103-R01",
+          "M097-R01",
+          "M103-R02",
+          "M097-R02",
+          "M103-R03",
+          "M103-R04"
+        ],
+        "inputTokens": 617,
+        "evidenceTokens": 220,
+        "outputTokens": 41,
+        "retrievalMs": 0.10419999999976426,
+        "generationMs": 4477.660400000001,
+        "verificationMs": 0.21059999999852153,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 6,
+            "remaining": 3,
+            "evidence": [
+              "M097",
+              "multihop-07-q1-P-history",
+              "M097-R03",
+              "M097-R01",
+              "M097-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M097",
+                "M097-R03",
+                "N-a40166205083f6",
+                "multihop-07-q1-P-history",
+                "SRC-M097"
+              ],
+              [
+                "M097",
+                "M097-R01",
+                "N-bcbe40b33353bb",
+                "multihop-07-q1-P-history",
+                "SRC-M097"
+              ],
+              [
+                "M097",
+                "M097-R02",
+                "N-0ac05d24b3de2a",
+                "multihop-07-q1-P-history",
+                "SRC-M097"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M103",
+              "multihop-07-q1-Q-history",
+              "M103-R01",
+              "M103-R02",
+              "M103-R03",
+              "M103-R04"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M103",
+                "M103-R01",
+                "N-a40166205083f6",
+                "multihop-07-q1-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R02",
+                "N-6b9b18f3da8666",
+                "multihop-07-q1-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R03",
+                "N-d9fb8eae61f9cf",
+                "multihop-07-q1-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R04",
+                "N-add130ad515905",
+                "multihop-07-q1-Q-history",
+                "SRC-M103"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "multihop-07-q2",
+    "family": "multihop-07",
+    "type": "multihop",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M097",
+          "M103",
+          "multihop-07-q2-P-history",
+          "M103-R01",
+          "M097-R03",
+          "multihop-07-q2-Q-history",
+          "M100",
+          "M103-R03",
+          "M096",
+          "M101",
+          "M103-R04",
+          "M099",
+          "M092",
+          "M089-R04",
+          "M355-R03",
+          "TU2026-C04-D04",
+          "M088",
+          "M363",
+          "M102",
+          "M100-R03",
+          "M097-R02",
+          "M103-R02",
+          "M097-R01",
+          "M100-R04",
+          "M078",
+          "M101-R05",
+          "M100-R05",
+          "M035",
+          "M092-R01",
+          "M034",
+          "M075-R01",
+          "M399-R03"
+        ],
+        "inputTokens": 1071,
+        "evidenceTokens": 672,
+        "outputTokens": 21,
+        "retrievalMs": 29.831900000000132,
+        "generationMs": 5266.977600000006,
+        "raw": "P PASS 9 0 0 0\nQ FAIL 9 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M097",
+          "M103",
+          "multihop-07-q2-P-history",
+          "M103-R01",
+          "M097-R03",
+          "multihop-07-q2-Q-history",
+          "M100",
+          "M103-R03",
+          "M096",
+          "M101",
+          "M103-R04",
+          "M099",
+          "M092",
+          "M089-R04",
+          "M355-R03",
+          "TU2026-C04-D04",
+          "M088",
+          "M363",
+          "M102",
+          "M100-R03",
+          "M097-R02",
+          "M103-R02",
+          "M097-R01",
+          "M100-R04",
+          "M078",
+          "M101-R05",
+          "M100-R05",
+          "M035",
+          "M092-R01",
+          "M034",
+          "M075-R01",
+          "M399-R03"
+        ],
+        "inputTokens": 1071,
+        "evidenceTokens": 672,
+        "outputTokens": 21,
+        "retrievalMs": 29.831900000000132,
+        "generationMs": 5266.977600000006,
+        "verificationMs": 0.1900999999998021,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "evidence": [
+              "M097",
+              "multihop-07-q2-P-history",
+              "M097-R03",
+              "M097-R02",
+              "M097-R01"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M097",
+                "M097-R03",
+                "N-a40166205083f6",
+                "multihop-07-q2-P-history",
+                "SRC-M097"
+              ],
+              [
+                "M097",
+                "M097-R02",
+                "N-0ac05d24b3de2a",
+                "multihop-07-q2-P-history",
+                "SRC-M097"
+              ],
+              [
+                "M097",
+                "M097-R01",
+                "N-bcbe40b33353bb",
+                "multihop-07-q2-P-history",
+                "SRC-M097"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M103",
+              "multihop-07-q2-Q-history",
+              "M103-R01",
+              "M103-R03",
+              "M103-R04",
+              "M103-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M103",
+                "M103-R01",
+                "N-a40166205083f6",
+                "multihop-07-q2-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R03",
+                "N-d9fb8eae61f9cf",
+                "multihop-07-q2-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R04",
+                "N-add130ad515905",
+                "multihop-07-q2-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R02",
+                "N-6b9b18f3da8666",
+                "multihop-07-q2-Q-history",
+                "SRC-M103"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M097",
+          "M103",
+          "multihop-07-q2-P-history",
+          "multihop-07-q2-Q-history",
+          "M097-R03",
+          "M103-R01",
+          "M097-R01",
+          "M103-R02",
+          "M097-R02",
+          "M103-R03",
+          "M103-R04"
+        ],
+        "inputTokens": 619,
+        "evidenceTokens": 220,
+        "outputTokens": 41,
+        "retrievalMs": 0.09490000000005239,
+        "generationMs": 4465.574999999997,
+        "raw": "P PASS 9 0 0 1,2,3,4,5,6\nQ PASS 9 0 0 1,2,3,4,5,6",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M097",
+              "M103",
+              "multihop-07-q2-P-history",
+              "multihop-07-q2-Q-history",
+              "M097-R03",
+              "M103-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M097",
+              "M103",
+              "multihop-07-q2-P-history",
+              "multihop-07-q2-Q-history",
+              "M097-R03",
+              "M103-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M097",
+          "M103",
+          "multihop-07-q2-P-history",
+          "multihop-07-q2-Q-history",
+          "M097-R03",
+          "M103-R01",
+          "M097-R01",
+          "M103-R02",
+          "M097-R02",
+          "M103-R03",
+          "M103-R04"
+        ],
+        "inputTokens": 619,
+        "evidenceTokens": 220,
+        "outputTokens": 41,
+        "retrievalMs": 0.09490000000005239,
+        "generationMs": 4465.574999999997,
+        "verificationMs": 0.21209999999700813,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "evidence": [
+              "M097",
+              "multihop-07-q2-P-history",
+              "M097-R03",
+              "M097-R01",
+              "M097-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M097",
+                "M097-R03",
+                "N-a40166205083f6",
+                "multihop-07-q2-P-history",
+                "SRC-M097"
+              ],
+              [
+                "M097",
+                "M097-R01",
+                "N-bcbe40b33353bb",
+                "multihop-07-q2-P-history",
+                "SRC-M097"
+              ],
+              [
+                "M097",
+                "M097-R02",
+                "N-0ac05d24b3de2a",
+                "multihop-07-q2-P-history",
+                "SRC-M097"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M103",
+              "multihop-07-q2-Q-history",
+              "M103-R01",
+              "M103-R02",
+              "M103-R03",
+              "M103-R04"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M103",
+                "M103-R01",
+                "N-a40166205083f6",
+                "multihop-07-q2-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R02",
+                "N-6b9b18f3da8666",
+                "multihop-07-q2-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R03",
+                "N-d9fb8eae61f9cf",
+                "multihop-07-q2-Q-history",
+                "SRC-M103"
+              ],
+              [
+                "M103",
+                "M103-R04",
+                "N-add130ad515905",
+                "multihop-07-q2-Q-history",
+                "SRC-M103"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "multihop-12-q1",
+    "family": "multihop-12",
+    "type": "multihop",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M396-R01",
+          "M405-R01",
+          "multihop-12-q1-P-history",
+          "M412-R01",
+          "M396",
+          "M401",
+          "M405",
+          "M403-R02",
+          "M363",
+          "M412",
+          "TU2026-C04",
+          "M400",
+          "TU2026-C04-D04",
+          "multihop-12-q1-Q-history",
+          "TU2026-C04-D07",
+          "M402",
+          "M403",
+          "TU2026-C04-D02",
+          "M425",
+          "M397",
+          "M399",
+          "M396-R02",
+          "M426",
+          "M363-R01",
+          "M365",
+          "M424",
+          "M363-R02",
+          "M363-R03",
+          "M354-R01",
+          "M400-R01",
+          "M040-R04",
+          "M398"
+        ],
+        "inputTokens": 1030,
+        "evidenceTokens": 634,
+        "outputTokens": 21,
+        "retrievalMs": 28.164600000000064,
+        "generationMs": 5023.703099999999,
+        "raw": "P PASS 1 2 0 0\nQ FAIL 0 2 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 1,
+            "remaining": 2,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M396-R01",
+          "M405-R01",
+          "multihop-12-q1-P-history",
+          "M412-R01",
+          "M396",
+          "M401",
+          "M405",
+          "M403-R02",
+          "M363",
+          "M412",
+          "TU2026-C04",
+          "M400",
+          "TU2026-C04-D04",
+          "multihop-12-q1-Q-history",
+          "TU2026-C04-D07",
+          "M402",
+          "M403",
+          "TU2026-C04-D02",
+          "M425",
+          "M397",
+          "M399",
+          "M396-R02",
+          "M426",
+          "M363-R01",
+          "M365",
+          "M424",
+          "M363-R02",
+          "M363-R03",
+          "M354-R01",
+          "M400-R01",
+          "M040-R04",
+          "M398"
+        ],
+        "inputTokens": 1030,
+        "evidenceTokens": 634,
+        "outputTokens": 21,
+        "retrievalMs": 28.164600000000064,
+        "generationMs": 5023.703099999999,
+        "verificationMs": 0.16969999999855645,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M405",
+              "multihop-12-q1-P-history",
+              "M405-R01"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M405",
+                "M405-R01",
+                "N-76ec9255303948",
+                "multihop-12-q1-P-history",
+                "SRC-M405"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M412",
+              "multihop-12-q1-Q-history",
+              "M412-R01"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M412",
+                "M412-R01",
+                "N-76ec9255303948",
+                "multihop-12-q1-Q-history",
+                "SRC-M412"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M405",
+          "M412",
+          "multihop-12-q1-P-history",
+          "multihop-12-q1-Q-history",
+          "M405-R01",
+          "M412-R01",
+          "M405-R02",
+          "M412-R02",
+          "M412-R03",
+          "M412-R04"
+        ],
+        "inputTokens": 598,
+        "evidenceTokens": 202,
+        "outputTokens": 41,
+        "retrievalMs": 0.051199999999880674,
+        "generationMs": 4224.179299999996,
+        "raw": "P PASS 6 0 0 1,2,3,4,5,6\nQ PASS 6 0 0 1,2,3,4,5,6",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M405",
+              "M412",
+              "multihop-12-q1-P-history",
+              "multihop-12-q1-Q-history",
+              "M405-R01",
+              "M412-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M405",
+              "M412",
+              "multihop-12-q1-P-history",
+              "multihop-12-q1-Q-history",
+              "M405-R01",
+              "M412-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M405",
+          "M412",
+          "multihop-12-q1-P-history",
+          "multihop-12-q1-Q-history",
+          "M405-R01",
+          "M412-R01",
+          "M405-R02",
+          "M412-R02",
+          "M412-R03",
+          "M412-R04"
+        ],
+        "inputTokens": 598,
+        "evidenceTokens": 202,
+        "outputTokens": 41,
+        "retrievalMs": 0.051199999999880674,
+        "generationMs": 4224.179299999996,
+        "verificationMs": 0.19499999999970896,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M405",
+              "multihop-12-q1-P-history",
+              "M405-R01",
+              "M405-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M405",
+                "M405-R01",
+                "N-76ec9255303948",
+                "multihop-12-q1-P-history",
+                "SRC-M405"
+              ],
+              [
+                "M405",
+                "M405-R02",
+                "N-e865578d39a883",
+                "multihop-12-q1-P-history",
+                "SRC-M405"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M412",
+              "multihop-12-q1-Q-history",
+              "M412-R01",
+              "M412-R02",
+              "M412-R03",
+              "M412-R04"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M412",
+                "M412-R01",
+                "N-76ec9255303948",
+                "multihop-12-q1-Q-history",
+                "SRC-M412"
+              ],
+              [
+                "M412",
+                "M412-R02",
+                "N-e865578d39a883",
+                "multihop-12-q1-Q-history",
+                "SRC-M412"
+              ],
+              [
+                "M412",
+                "M412-R03",
+                "N-6403f277060a32",
+                "multihop-12-q1-Q-history",
+                "SRC-M412"
+              ],
+              [
+                "M412",
+                "M412-R04",
+                "N-7994d490557fda",
+                "multihop-12-q1-Q-history",
+                "SRC-M412"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "multihop-12-q2",
+    "family": "multihop-12",
+    "type": "multihop",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M396-R01",
+          "M405-R01",
+          "multihop-12-q2-P-history",
+          "M412-R01",
+          "M396",
+          "M401",
+          "M405",
+          "M403-R02",
+          "M363",
+          "M412",
+          "TU2026-C04",
+          "M400",
+          "TU2026-C04-D04",
+          "multihop-12-q2-Q-history",
+          "TU2026-C04-D07",
+          "M402",
+          "M403",
+          "TU2026-C04-D02",
+          "M425",
+          "M397",
+          "M399",
+          "M396-R02",
+          "M426",
+          "M363-R01",
+          "M365",
+          "M424",
+          "M363-R02",
+          "M363-R03",
+          "M354-R01",
+          "M400-R01",
+          "M040-R04",
+          "M398"
+        ],
+        "inputTokens": 1032,
+        "evidenceTokens": 634,
+        "outputTokens": 21,
+        "retrievalMs": 26.86450000000059,
+        "generationMs": 4871.991800000003,
+        "raw": "P PASS 1 2 0 0\nQ FAIL 0 2 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 1,
+            "remaining": 2,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M396-R01",
+          "M405-R01",
+          "multihop-12-q2-P-history",
+          "M412-R01",
+          "M396",
+          "M401",
+          "M405",
+          "M403-R02",
+          "M363",
+          "M412",
+          "TU2026-C04",
+          "M400",
+          "TU2026-C04-D04",
+          "multihop-12-q2-Q-history",
+          "TU2026-C04-D07",
+          "M402",
+          "M403",
+          "TU2026-C04-D02",
+          "M425",
+          "M397",
+          "M399",
+          "M396-R02",
+          "M426",
+          "M363-R01",
+          "M365",
+          "M424",
+          "M363-R02",
+          "M363-R03",
+          "M354-R01",
+          "M400-R01",
+          "M040-R04",
+          "M398"
+        ],
+        "inputTokens": 1032,
+        "evidenceTokens": 634,
+        "outputTokens": 21,
+        "retrievalMs": 26.86450000000059,
+        "generationMs": 4871.991800000003,
+        "verificationMs": 0.18650000000343425,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M405",
+              "multihop-12-q2-P-history",
+              "M405-R01"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M405",
+                "M405-R01",
+                "N-76ec9255303948",
+                "multihop-12-q2-P-history",
+                "SRC-M405"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M412",
+              "multihop-12-q2-Q-history",
+              "M412-R01"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M412",
+                "M412-R01",
+                "N-76ec9255303948",
+                "multihop-12-q2-Q-history",
+                "SRC-M412"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M405",
+          "M412",
+          "multihop-12-q2-P-history",
+          "multihop-12-q2-Q-history",
+          "M405-R01",
+          "M412-R01",
+          "M405-R02",
+          "M412-R02",
+          "M412-R03",
+          "M412-R04"
+        ],
+        "inputTokens": 600,
+        "evidenceTokens": 202,
+        "outputTokens": 41,
+        "retrievalMs": 0.046499999999468855,
+        "generationMs": 4123.218799999995,
+        "raw": "P PASS 6 0 0 1,2,3,4,5,6\nQ PASS 6 0 0 1,2,3,4,5,6",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M405",
+              "M412",
+              "multihop-12-q2-P-history",
+              "multihop-12-q2-Q-history",
+              "M405-R01",
+              "M412-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M405",
+              "M412",
+              "multihop-12-q2-P-history",
+              "multihop-12-q2-Q-history",
+              "M405-R01",
+              "M412-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M405",
+          "M412",
+          "multihop-12-q2-P-history",
+          "multihop-12-q2-Q-history",
+          "M405-R01",
+          "M412-R01",
+          "M405-R02",
+          "M412-R02",
+          "M412-R03",
+          "M412-R04"
+        ],
+        "inputTokens": 600,
+        "evidenceTokens": 202,
+        "outputTokens": 41,
+        "retrievalMs": 0.046499999999468855,
+        "generationMs": 4123.218799999995,
+        "verificationMs": 0.17700000000331784,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 3,
+            "remaining": 3,
+            "evidence": [
+              "M405",
+              "multihop-12-q2-P-history",
+              "M405-R01",
+              "M405-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M405",
+                "M405-R01",
+                "N-76ec9255303948",
+                "multihop-12-q2-P-history",
+                "SRC-M405"
+              ],
+              [
+                "M405",
+                "M405-R02",
+                "N-e865578d39a883",
+                "multihop-12-q2-P-history",
+                "SRC-M405"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M412",
+              "multihop-12-q2-Q-history",
+              "M412-R01",
+              "M412-R02",
+              "M412-R03",
+              "M412-R04"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M412",
+                "M412-R01",
+                "N-76ec9255303948",
+                "multihop-12-q2-Q-history",
+                "SRC-M412"
+              ],
+              [
+                "M412",
+                "M412-R02",
+                "N-e865578d39a883",
+                "multihop-12-q2-Q-history",
+                "SRC-M412"
+              ],
+              [
+                "M412",
+                "M412-R03",
+                "N-6403f277060a32",
+                "multihop-12-q2-Q-history",
+                "SRC-M412"
+              ],
+              [
+                "M412",
+                "M412-R04",
+                "N-7994d490557fda",
+                "multihop-12-q2-Q-history",
+                "SRC-M412"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "violation-02-q1",
+    "family": "violation-02",
+    "type": "violation",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M040-R04",
+          "M033",
+          "M046",
+          "M043",
+          "M038-R02",
+          "M046-R03",
+          "M040-R01",
+          "M396",
+          "M034-R01",
+          "M034",
+          "M060",
+          "M040-R02",
+          "M047-R03",
+          "M035",
+          "M062-R01",
+          "M396-R02",
+          "M397",
+          "M046-R04",
+          "M398",
+          "violation-02-q1-Q-history",
+          "M032",
+          "M044",
+          "M051",
+          "M045-R04",
+          "M042",
+          "M041-R01",
+          "M399",
+          "M063",
+          "M043-R01",
+          "M041",
+          "M043-R02",
+          "M046-R02"
+        ],
+        "inputTokens": 1057,
+        "evidenceTokens": 677,
+        "outputTokens": 21,
+        "retrievalMs": 23.93040000000019,
+        "generationMs": 5053.305099999998,
+        "raw": "P FAIL 0 0 0 0\nQ PASS 0 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 0,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 0,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M040-R04",
+          "M033",
+          "M046",
+          "M043",
+          "M038-R02",
+          "M046-R03",
+          "M040-R01",
+          "M396",
+          "M034-R01",
+          "M034",
+          "M060",
+          "M040-R02",
+          "M047-R03",
+          "M035",
+          "M062-R01",
+          "M396-R02",
+          "M397",
+          "M046-R04",
+          "M398",
+          "violation-02-q1-Q-history",
+          "M032",
+          "M044",
+          "M051",
+          "M045-R04",
+          "M042",
+          "M041-R01",
+          "M399",
+          "M063",
+          "M043-R01",
+          "M041",
+          "M043-R02",
+          "M046-R02"
+        ],
+        "inputTokens": 1057,
+        "evidenceTokens": 677,
+        "outputTokens": 21,
+        "retrievalMs": 23.93040000000019,
+        "generationMs": 5053.305099999998,
+        "verificationMs": 0.1448999999993248,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M032"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M033",
+              "violation-02-q1-Q-history"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M032",
+          "M033",
+          "violation-02-q1-P-history",
+          "violation-02-q1-Q-history",
+          "M032-R01",
+          "M033-R01",
+          "M032-R02",
+          "M033-R02"
+        ],
+        "inputTokens": 533,
+        "evidenceTokens": 153,
+        "outputTokens": 21,
+        "retrievalMs": 0.050600000000486034,
+        "generationMs": 2887.3882000000012,
+        "raw": "P PASS 6 0 0 0\nQ PASS 6 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M032",
+          "M033",
+          "violation-02-q1-P-history",
+          "violation-02-q1-Q-history",
+          "M032-R01",
+          "M033-R01",
+          "M032-R02",
+          "M033-R02"
+        ],
+        "inputTokens": 533,
+        "evidenceTokens": 153,
+        "outputTokens": 21,
+        "retrievalMs": 0.050600000000486034,
+        "generationMs": 2887.3882000000012,
+        "verificationMs": 0.19310000000405125,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 3,
+            "remaining": 3,
+            "evidence": [
+              "M032",
+              "violation-02-q1-P-history",
+              "M032-R01",
+              "M032-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M032",
+                "M032-R01",
+                "N-d23876ecaac2be",
+                "violation-02-q1-P-history",
+                "SRC-M032"
+              ],
+              [
+                "M032",
+                "M032-R02",
+                "N-06305bf002a4ad",
+                "violation-02-q1-P-history",
+                "SRC-M032"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 3,
+            "remaining": 3,
+            "evidence": [
+              "M033",
+              "violation-02-q1-Q-history",
+              "M033-R01",
+              "M033-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M033",
+                "M033-R01",
+                "N-5fe873d6194cdb",
+                "violation-02-q1-Q-history",
+                "SRC-M033"
+              ],
+              [
+                "M033",
+                "M033-R02",
+                "N-063b35053b98f4",
+                "violation-02-q1-Q-history",
+                "SRC-M033"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "violation-02-q2",
+    "family": "violation-02",
+    "type": "violation",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M040-R04",
+          "M033",
+          "M046",
+          "M043",
+          "M038-R02",
+          "M046-R03",
+          "M040-R01",
+          "M396",
+          "M034-R01",
+          "M034",
+          "M060",
+          "M040-R02",
+          "M047-R03",
+          "M035",
+          "M062-R01",
+          "M396-R02",
+          "M397",
+          "M046-R04",
+          "M398",
+          "violation-02-q2-Q-history",
+          "M032",
+          "M044",
+          "M051",
+          "M045-R04",
+          "M042",
+          "M041-R01",
+          "M399",
+          "M063",
+          "M043-R01",
+          "M041",
+          "M043-R02",
+          "M046-R02"
+        ],
+        "inputTokens": 1059,
+        "evidenceTokens": 677,
+        "outputTokens": 21,
+        "retrievalMs": 22.92450000000008,
+        "generationMs": 5096.696299999996,
+        "raw": "P FAIL 0 2 1 0\nQ PASS 0 2 1 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": "offering",
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": "offering",
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M040-R04",
+          "M033",
+          "M046",
+          "M043",
+          "M038-R02",
+          "M046-R03",
+          "M040-R01",
+          "M396",
+          "M034-R01",
+          "M034",
+          "M060",
+          "M040-R02",
+          "M047-R03",
+          "M035",
+          "M062-R01",
+          "M396-R02",
+          "M397",
+          "M046-R04",
+          "M398",
+          "violation-02-q2-Q-history",
+          "M032",
+          "M044",
+          "M051",
+          "M045-R04",
+          "M042",
+          "M041-R01",
+          "M399",
+          "M063",
+          "M043-R01",
+          "M041",
+          "M043-R02",
+          "M046-R02"
+        ],
+        "inputTokens": 1059,
+        "evidenceTokens": 677,
+        "outputTokens": 21,
+        "retrievalMs": 22.92450000000008,
+        "generationMs": 5096.696299999996,
+        "verificationMs": 0.13580000000365544,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M032"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M033",
+              "violation-02-q2-Q-history"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M032",
+          "M033",
+          "violation-02-q2-P-history",
+          "violation-02-q2-Q-history",
+          "M032-R01",
+          "M033-R01",
+          "M032-R02",
+          "M033-R02"
+        ],
+        "inputTokens": 535,
+        "evidenceTokens": 153,
+        "outputTokens": 29,
+        "retrievalMs": 0.09209999999984575,
+        "generationMs": 3321.183799999999,
+        "raw": "P PASS 3 0 0 1,2,3\nQ PASS 3 0 0 1,2,3",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 3,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M032",
+              "M033",
+              "violation-02-q2-P-history"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 3,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M032",
+              "M033",
+              "violation-02-q2-P-history"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M032",
+          "M033",
+          "violation-02-q2-P-history",
+          "violation-02-q2-Q-history",
+          "M032-R01",
+          "M033-R01",
+          "M032-R02",
+          "M033-R02"
+        ],
+        "inputTokens": 535,
+        "evidenceTokens": 153,
+        "outputTokens": 29,
+        "retrievalMs": 0.09209999999984575,
+        "generationMs": 3321.183799999999,
+        "verificationMs": 0.17349999998987187,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M032",
+              "violation-02-q2-P-history",
+              "M032-R01",
+              "M032-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M032",
+                "M032-R01",
+                "N-d23876ecaac2be",
+                "violation-02-q2-P-history",
+                "SRC-M032"
+              ],
+              [
+                "M032",
+                "M032-R02",
+                "N-06305bf002a4ad",
+                "violation-02-q2-P-history",
+                "SRC-M032"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 3,
+            "remaining": 3,
+            "evidence": [
+              "M033",
+              "violation-02-q2-Q-history",
+              "M033-R01",
+              "M033-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M033",
+                "M033-R01",
+                "N-5fe873d6194cdb",
+                "violation-02-q2-Q-history",
+                "SRC-M033"
+              ],
+              [
+                "M033",
+                "M033-R02",
+                "N-063b35053b98f4",
+                "violation-02-q2-Q-history",
+                "SRC-M033"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "violation-07-q1",
+    "family": "violation-07",
+    "type": "violation",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M361",
+          "M071",
+          "M362",
+          "M069",
+          "M066",
+          "M358",
+          "M355",
+          "M361-R01",
+          "M354",
+          "M071-R02",
+          "M067",
+          "M075",
+          "M073",
+          "M072",
+          "M357",
+          "M074",
+          "M071-R01",
+          "M068-R03",
+          "M071-R04",
+          "M355-R03",
+          "M361-R03",
+          "M071-R03",
+          "violation-07-q1-P-history",
+          "M361-R02",
+          "M362-R02",
+          "TU2026-C04-D01",
+          "M360-R01",
+          "M362-R03",
+          "M360-R03",
+          "M362-R01",
+          "M361-R04",
+          "M356"
+        ],
+        "inputTokens": 1056,
+        "evidenceTokens": 677,
+        "outputTokens": 23,
+        "retrievalMs": 28.548899999999776,
+        "generationMs": 5195.3122,
+        "raw": "P FAIL 12 0 0 0\nQ FAIL 12 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M361",
+          "M071",
+          "M362",
+          "M069",
+          "M066",
+          "M358",
+          "M355",
+          "M361-R01",
+          "M354",
+          "M071-R02",
+          "M067",
+          "M075",
+          "M073",
+          "M072",
+          "M357",
+          "M074",
+          "M071-R01",
+          "M068-R03",
+          "M071-R04",
+          "M355-R03",
+          "M361-R03",
+          "M071-R03",
+          "violation-07-q1-P-history",
+          "M361-R02",
+          "M362-R02",
+          "TU2026-C04-D01",
+          "M360-R01",
+          "M362-R03",
+          "M360-R03",
+          "M362-R01",
+          "M361-R04",
+          "M356"
+        ],
+        "inputTokens": 1056,
+        "evidenceTokens": 677,
+        "outputTokens": 23,
+        "retrievalMs": 28.548899999999776,
+        "generationMs": 5195.3122,
+        "verificationMs": 0.23140000000421423,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "violation-07-q1-P-history",
+              "M068-R03"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M068",
+                "M068-R03",
+                "N-696836799d804e",
+                "violation-07-q1-P-history",
+                "SRC-M068"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M069"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M068",
+          "M069",
+          "violation-07-q1-P-history",
+          "violation-07-q1-Q-history",
+          "M068-R01",
+          "M069-R01",
+          "M068-R02",
+          "M069-R02",
+          "M068-R03",
+          "M069-R03",
+          "M068-R04",
+          "M068-R05"
+        ],
+        "inputTokens": 649,
+        "evidenceTokens": 270,
+        "outputTokens": 23,
+        "retrievalMs": 0.051499999999577994,
+        "generationMs": 3447.1075999999885,
+        "raw": "P PASS 15 0 0 0\nQ PASS 15 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M068",
+          "M069",
+          "violation-07-q1-P-history",
+          "violation-07-q1-Q-history",
+          "M068-R01",
+          "M069-R01",
+          "M068-R02",
+          "M069-R02",
+          "M068-R03",
+          "M069-R03",
+          "M068-R04",
+          "M068-R05"
+        ],
+        "inputTokens": 649,
+        "evidenceTokens": 270,
+        "outputTokens": 23,
+        "retrievalMs": 0.051499999999577994,
+        "generationMs": 3447.1075999999885,
+        "verificationMs": 0.1379999999917345,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 12,
+            "remaining": 3,
+            "evidence": [
+              "M068",
+              "violation-07-q1-P-history",
+              "M068-R01",
+              "M068-R02",
+              "M068-R03",
+              "M068-R04",
+              "M068-R05"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M068",
+                "M068-R01",
+                "N-467add7651d2f9",
+                "violation-07-q1-P-history",
+                "SRC-M068"
+              ],
+              [
+                "M068",
+                "M068-R02",
+                "N-c693b74dd78a85",
+                "violation-07-q1-P-history",
+                "SRC-M068"
+              ],
+              [
+                "M068",
+                "M068-R03",
+                "N-696836799d804e",
+                "violation-07-q1-P-history",
+                "SRC-M068"
+              ],
+              [
+                "M068",
+                "M068-R04",
+                "N-e48b8ba60b51ec",
+                "violation-07-q1-P-history",
+                "SRC-M068"
+              ],
+              [
+                "M068",
+                "M068-R05",
+                "N-7ec039aff707dc",
+                "violation-07-q1-P-history",
+                "SRC-M068"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 6,
+            "remaining": 3,
+            "evidence": [
+              "M069",
+              "violation-07-q1-Q-history",
+              "M069-R01",
+              "M069-R02",
+              "M069-R03"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M069",
+                "M069-R01",
+                "N-aba5babb397b3e",
+                "violation-07-q1-Q-history",
+                "SRC-M069"
+              ],
+              [
+                "M069",
+                "M069-R02",
+                "N-af30a6dc30fbc8",
+                "violation-07-q1-Q-history",
+                "SRC-M069"
+              ],
+              [
+                "M069",
+                "M069-R03",
+                "N-0cf9be675dce84",
+                "violation-07-q1-Q-history",
+                "SRC-M069"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "violation-07-q2",
+    "family": "violation-07",
+    "type": "violation",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M361",
+          "M071",
+          "M362",
+          "M069",
+          "M066",
+          "M358",
+          "M355",
+          "M361-R01",
+          "M354",
+          "M071-R02",
+          "M067",
+          "M075",
+          "M073",
+          "M072",
+          "M357",
+          "M074",
+          "M071-R01",
+          "M068-R03",
+          "M071-R04",
+          "M355-R03",
+          "M361-R03",
+          "M071-R03",
+          "violation-07-q2-P-history",
+          "M361-R02",
+          "M362-R02",
+          "TU2026-C04-D01",
+          "M360-R01",
+          "M362-R03",
+          "M360-R03",
+          "M362-R01",
+          "M361-R04",
+          "M356"
+        ],
+        "inputTokens": 1058,
+        "evidenceTokens": 677,
+        "outputTokens": 23,
+        "retrievalMs": 28.7467000000006,
+        "generationMs": 5125.603800000012,
+        "raw": "P FAIL 12 0 0 0\nQ PASS 12 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M361",
+          "M071",
+          "M362",
+          "M069",
+          "M066",
+          "M358",
+          "M355",
+          "M361-R01",
+          "M354",
+          "M071-R02",
+          "M067",
+          "M075",
+          "M073",
+          "M072",
+          "M357",
+          "M074",
+          "M071-R01",
+          "M068-R03",
+          "M071-R04",
+          "M355-R03",
+          "M361-R03",
+          "M071-R03",
+          "violation-07-q2-P-history",
+          "M361-R02",
+          "M362-R02",
+          "TU2026-C04-D01",
+          "M360-R01",
+          "M362-R03",
+          "M360-R03",
+          "M362-R01",
+          "M361-R04",
+          "M356"
+        ],
+        "inputTokens": 1058,
+        "evidenceTokens": 677,
+        "outputTokens": 23,
+        "retrievalMs": 28.7467000000006,
+        "generationMs": 5125.603800000012,
+        "verificationMs": 0.22839999999268912,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "violation-07-q2-P-history",
+              "M068-R03"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M068",
+                "M068-R03",
+                "N-696836799d804e",
+                "violation-07-q2-P-history",
+                "SRC-M068"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M069"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M068",
+          "M069",
+          "violation-07-q2-P-history",
+          "violation-07-q2-Q-history",
+          "M068-R01",
+          "M069-R01",
+          "M068-R02",
+          "M069-R02",
+          "M068-R03",
+          "M069-R03",
+          "M068-R04",
+          "M068-R05"
+        ],
+        "inputTokens": 651,
+        "evidenceTokens": 270,
+        "outputTokens": 23,
+        "retrievalMs": 0.052199999999174906,
+        "generationMs": 3510.746499999994,
+        "raw": "P PASS 15 0 0 0\nQ PASS 15 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M068",
+          "M069",
+          "violation-07-q2-P-history",
+          "violation-07-q2-Q-history",
+          "M068-R01",
+          "M069-R01",
+          "M068-R02",
+          "M069-R02",
+          "M068-R03",
+          "M069-R03",
+          "M068-R04",
+          "M068-R05"
+        ],
+        "inputTokens": 651,
+        "evidenceTokens": 270,
+        "outputTokens": 23,
+        "retrievalMs": 0.052199999999174906,
+        "generationMs": 3510.746499999994,
+        "verificationMs": 0.19890000000305008,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 12,
+            "remaining": 3,
+            "evidence": [
+              "M068",
+              "violation-07-q2-P-history",
+              "M068-R01",
+              "M068-R02",
+              "M068-R03",
+              "M068-R04",
+              "M068-R05"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M068",
+                "M068-R01",
+                "N-467add7651d2f9",
+                "violation-07-q2-P-history",
+                "SRC-M068"
+              ],
+              [
+                "M068",
+                "M068-R02",
+                "N-c693b74dd78a85",
+                "violation-07-q2-P-history",
+                "SRC-M068"
+              ],
+              [
+                "M068",
+                "M068-R03",
+                "N-696836799d804e",
+                "violation-07-q2-P-history",
+                "SRC-M068"
+              ],
+              [
+                "M068",
+                "M068-R04",
+                "N-e48b8ba60b51ec",
+                "violation-07-q2-P-history",
+                "SRC-M068"
+              ],
+              [
+                "M068",
+                "M068-R05",
+                "N-7ec039aff707dc",
+                "violation-07-q2-P-history",
+                "SRC-M068"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 9,
+            "remaining": 0,
+            "evidence": [
+              "M069",
+              "violation-07-q2-Q-history",
+              "M069-R01",
+              "M069-R02",
+              "M069-R03"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M069",
+                "M069-R01",
+                "N-aba5babb397b3e",
+                "violation-07-q2-Q-history",
+                "SRC-M069"
+              ],
+              [
+                "M069",
+                "M069-R02",
+                "N-af30a6dc30fbc8",
+                "violation-07-q2-Q-history",
+                "SRC-M069"
+              ],
+              [
+                "M069",
+                "M069-R03",
+                "N-0cf9be675dce84",
+                "violation-07-q2-Q-history",
+                "SRC-M069"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "violation-12-q1",
+    "family": "violation-12",
+    "type": "violation",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M391",
+          "M392",
+          "M389",
+          "M426",
+          "M405",
+          "M412",
+          "violation-12-q1-P-history",
+          "M423",
+          "violation-12-q1-Q-history",
+          "M421",
+          "M397",
+          "M102",
+          "M424",
+          "M418",
+          "M391-R04",
+          "M092",
+          "M391-R02",
+          "M417",
+          "M391-R03",
+          "M034",
+          "M406",
+          "M399",
+          "M101",
+          "M419",
+          "M393",
+          "M416",
+          "M423-R01",
+          "M398",
+          "M035",
+          "M391-R01",
+          "M425",
+          "M392-R02"
+        ],
+        "inputTokens": 1069,
+        "evidenceTokens": 694,
+        "outputTokens": 73,
+        "retrievalMs": 30.47320000000036,
+        "generationMs": 8849.467300000004,
+        "raw": "P PASS 12 0 0 1,2,3,4,5,6,7,8,9,10,11,12\nQ PASS 12 0 0 1,2,3,4,5,6,7,8,9,10,11,12",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M391",
+              "M392",
+              "M389",
+              "M426",
+              "M405",
+              "M412",
+              "violation-12-q1-P-history",
+              "M423",
+              "violation-12-q1-Q-history",
+              "M421",
+              "M397",
+              "M102"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M391",
+              "M392",
+              "M389",
+              "M426",
+              "M405",
+              "M412",
+              "violation-12-q1-P-history",
+              "M423",
+              "violation-12-q1-Q-history",
+              "M421",
+              "M397",
+              "M102"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M391",
+          "M392",
+          "M389",
+          "M426",
+          "M405",
+          "M412",
+          "violation-12-q1-P-history",
+          "M423",
+          "violation-12-q1-Q-history",
+          "M421",
+          "M397",
+          "M102",
+          "M424",
+          "M418",
+          "M391-R04",
+          "M092",
+          "M391-R02",
+          "M417",
+          "M391-R03",
+          "M034",
+          "M406",
+          "M399",
+          "M101",
+          "M419",
+          "M393",
+          "M416",
+          "M423-R01",
+          "M398",
+          "M035",
+          "M391-R01",
+          "M425",
+          "M392-R02"
+        ],
+        "inputTokens": 1069,
+        "evidenceTokens": 694,
+        "outputTokens": 73,
+        "retrievalMs": 30.47320000000036,
+        "generationMs": 8849.467300000004,
+        "verificationMs": 0.22479999999632128,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M391",
+              "violation-12-q1-P-history",
+              "M391-R04",
+              "M391-R02",
+              "M391-R03",
+              "M391-R01"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M391",
+                "M391-R04",
+                "N-212b010dd67997",
+                "violation-12-q1-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R02",
+                "N-038bb49ac0288d",
+                "violation-12-q1-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R03",
+                "N-0395229a6cc35d",
+                "violation-12-q1-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R01",
+                "N-24a65adb18c04f",
+                "violation-12-q1-P-history",
+                "SRC-M391"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M392",
+              "violation-12-q1-Q-history",
+              "M392-R02"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M392",
+                "M392-R02",
+                "N-bb3d63377cea04",
+                "violation-12-q1-Q-history",
+                "SRC-M392"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M391",
+          "M392",
+          "violation-12-q1-P-history",
+          "violation-12-q1-Q-history",
+          "M391-R01",
+          "M392-R01",
+          "M391-R02",
+          "M392-R02",
+          "M391-R03",
+          "M392-R03",
+          "M391-R04",
+          "M392-R04",
+          "M392-R05"
+        ],
+        "inputTokens": 651,
+        "evidenceTokens": 276,
+        "outputTokens": 23,
+        "retrievalMs": 0.0625,
+        "generationMs": 3591.6617000000115,
+        "raw": "P PASS 12 0 0 0\nQ PASS 12 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M391",
+          "M392",
+          "violation-12-q1-P-history",
+          "violation-12-q1-Q-history",
+          "M391-R01",
+          "M392-R01",
+          "M391-R02",
+          "M392-R02",
+          "M391-R03",
+          "M392-R03",
+          "M391-R04",
+          "M392-R04",
+          "M392-R05"
+        ],
+        "inputTokens": 651,
+        "evidenceTokens": 276,
+        "outputTokens": 23,
+        "retrievalMs": 0.0625,
+        "generationMs": 3591.6617000000115,
+        "verificationMs": 0.15670000000682194,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M391",
+              "violation-12-q1-P-history",
+              "M391-R01",
+              "M391-R02",
+              "M391-R03",
+              "M391-R04"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M391",
+                "M391-R01",
+                "N-24a65adb18c04f",
+                "violation-12-q1-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R02",
+                "N-038bb49ac0288d",
+                "violation-12-q1-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R03",
+                "N-0395229a6cc35d",
+                "violation-12-q1-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R04",
+                "N-212b010dd67997",
+                "violation-12-q1-P-history",
+                "SRC-M391"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 12,
+            "remaining": 3,
+            "evidence": [
+              "M392",
+              "violation-12-q1-Q-history",
+              "M392-R01",
+              "M392-R02",
+              "M392-R03",
+              "M392-R04",
+              "M392-R05"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M392",
+                "M392-R01",
+                "N-34d687600a4e5d",
+                "violation-12-q1-Q-history",
+                "SRC-M392"
+              ],
+              [
+                "M392",
+                "M392-R02",
+                "N-bb3d63377cea04",
+                "violation-12-q1-Q-history",
+                "SRC-M392"
+              ],
+              [
+                "M392",
+                "M392-R03",
+                "N-92d74f76fb3644",
+                "violation-12-q1-Q-history",
+                "SRC-M392"
+              ],
+              [
+                "M392",
+                "M392-R04",
+                "N-a3d94666d461c0",
+                "violation-12-q1-Q-history",
+                "SRC-M392"
+              ],
+              [
+                "M392",
+                "M392-R05",
+                "N-20a989625c109e",
+                "violation-12-q1-Q-history",
+                "SRC-M392"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "violation-12-q2",
+    "family": "violation-12",
+    "type": "violation",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M391",
+          "M392",
+          "M389",
+          "M426",
+          "M405",
+          "M412",
+          "violation-12-q2-P-history",
+          "M423",
+          "violation-12-q2-Q-history",
+          "M421",
+          "M397",
+          "M102",
+          "M424",
+          "M418",
+          "M391-R04",
+          "M092",
+          "M391-R02",
+          "M417",
+          "M391-R03",
+          "M034",
+          "M406",
+          "M399",
+          "M101",
+          "M419",
+          "M393",
+          "M416",
+          "M423-R01",
+          "M398",
+          "M035",
+          "M391-R01",
+          "M425",
+          "M392-R02"
+        ],
+        "inputTokens": 1071,
+        "evidenceTokens": 694,
+        "outputTokens": 73,
+        "retrievalMs": 33.2487000000001,
+        "generationMs": 8649.704800000007,
+        "raw": "P PASS 12 0 0 1,2,3,4,5,6,7,8,9,10,11,12\nQ PASS 12 0 0 1,2,3,4,5,6,7,8,9,10,11,12",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M391",
+              "M392",
+              "M389",
+              "M426",
+              "M405",
+              "M412",
+              "violation-12-q2-P-history",
+              "M423",
+              "violation-12-q2-Q-history",
+              "M421",
+              "M397",
+              "M102"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M391",
+              "M392",
+              "M389",
+              "M426",
+              "M405",
+              "M412",
+              "violation-12-q2-P-history",
+              "M423",
+              "violation-12-q2-Q-history",
+              "M421",
+              "M397",
+              "M102"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M391",
+          "M392",
+          "M389",
+          "M426",
+          "M405",
+          "M412",
+          "violation-12-q2-P-history",
+          "M423",
+          "violation-12-q2-Q-history",
+          "M421",
+          "M397",
+          "M102",
+          "M424",
+          "M418",
+          "M391-R04",
+          "M092",
+          "M391-R02",
+          "M417",
+          "M391-R03",
+          "M034",
+          "M406",
+          "M399",
+          "M101",
+          "M419",
+          "M393",
+          "M416",
+          "M423-R01",
+          "M398",
+          "M035",
+          "M391-R01",
+          "M425",
+          "M392-R02"
+        ],
+        "inputTokens": 1071,
+        "evidenceTokens": 694,
+        "outputTokens": 73,
+        "retrievalMs": 33.2487000000001,
+        "generationMs": 8649.704800000007,
+        "verificationMs": 0.15949999999429565,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M391",
+              "violation-12-q2-P-history",
+              "M391-R04",
+              "M391-R02",
+              "M391-R03",
+              "M391-R01"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M391",
+                "M391-R04",
+                "N-212b010dd67997",
+                "violation-12-q2-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R02",
+                "N-038bb49ac0288d",
+                "violation-12-q2-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R03",
+                "N-0395229a6cc35d",
+                "violation-12-q2-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R01",
+                "N-24a65adb18c04f",
+                "violation-12-q2-P-history",
+                "SRC-M391"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M392",
+              "violation-12-q2-Q-history",
+              "M392-R02"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M392",
+                "M392-R02",
+                "N-bb3d63377cea04",
+                "violation-12-q2-Q-history",
+                "SRC-M392"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M391",
+          "M392",
+          "violation-12-q2-P-history",
+          "violation-12-q2-Q-history",
+          "M391-R01",
+          "M392-R01",
+          "M391-R02",
+          "M392-R02",
+          "M391-R03",
+          "M392-R03",
+          "M391-R04",
+          "M392-R04",
+          "M392-R05"
+        ],
+        "inputTokens": 653,
+        "evidenceTokens": 276,
+        "outputTokens": 23,
+        "retrievalMs": 0.050900000000183354,
+        "generationMs": 3515.1001000000106,
+        "raw": "P PASS 12 0 0 0\nQ PASS 12 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M391",
+          "M392",
+          "violation-12-q2-P-history",
+          "violation-12-q2-Q-history",
+          "M391-R01",
+          "M392-R01",
+          "M391-R02",
+          "M392-R02",
+          "M391-R03",
+          "M392-R03",
+          "M391-R04",
+          "M392-R04",
+          "M392-R05"
+        ],
+        "inputTokens": 653,
+        "evidenceTokens": 276,
+        "outputTokens": 23,
+        "retrievalMs": 0.050900000000183354,
+        "generationMs": 3515.1001000000106,
+        "verificationMs": 0.16749999999592546,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M391",
+              "violation-12-q2-P-history",
+              "M391-R01",
+              "M391-R02",
+              "M391-R03",
+              "M391-R04"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M391",
+                "M391-R01",
+                "N-24a65adb18c04f",
+                "violation-12-q2-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R02",
+                "N-038bb49ac0288d",
+                "violation-12-q2-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R03",
+                "N-0395229a6cc35d",
+                "violation-12-q2-P-history",
+                "SRC-M391"
+              ],
+              [
+                "M391",
+                "M391-R04",
+                "N-212b010dd67997",
+                "violation-12-q2-P-history",
+                "SRC-M391"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 12,
+            "remaining": 3,
+            "evidence": [
+              "M392",
+              "violation-12-q2-Q-history",
+              "M392-R01",
+              "M392-R02",
+              "M392-R03",
+              "M392-R04",
+              "M392-R05"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M392",
+                "M392-R01",
+                "N-34d687600a4e5d",
+                "violation-12-q2-Q-history",
+                "SRC-M392"
+              ],
+              [
+                "M392",
+                "M392-R02",
+                "N-bb3d63377cea04",
+                "violation-12-q2-Q-history",
+                "SRC-M392"
+              ],
+              [
+                "M392",
+                "M392-R03",
+                "N-92d74f76fb3644",
+                "violation-12-q2-Q-history",
+                "SRC-M392"
+              ],
+              [
+                "M392",
+                "M392-R04",
+                "N-a3d94666d461c0",
+                "violation-12-q2-Q-history",
+                "SRC-M392"
+              ],
+              [
+                "M392",
+                "M392-R05",
+                "N-20a989625c109e",
+                "violation-12-q2-Q-history",
+                "SRC-M392"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "credits-02-q1",
+    "family": "credits-02",
+    "type": "credits",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M046",
+          "M033",
+          "M043",
+          "M040-R04",
+          "M396",
+          "M038-R02",
+          "M060",
+          "M040-R01",
+          "M046-R03",
+          "M034",
+          "M034-R01",
+          "M042",
+          "M047-R03",
+          "M398",
+          "M051",
+          "M032",
+          "M046-R04",
+          "M035",
+          "credits-02-q1-Q-history",
+          "M062-R01",
+          "M397",
+          "M043-R01",
+          "M040-R02",
+          "M044",
+          "M396-R02",
+          "M041",
+          "M043-R02",
+          "M347",
+          "M041-R01",
+          "M412",
+          "M402",
+          "M063"
+        ],
+        "inputTokens": 1053,
+        "evidenceTokens": 673,
+        "outputTokens": 23,
+        "retrievalMs": 23.029599999999846,
+        "generationMs": 5169.409999999989,
+        "raw": "P FAIL 12 0 0 0\nQ FAIL 12 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M046",
+          "M033",
+          "M043",
+          "M040-R04",
+          "M396",
+          "M038-R02",
+          "M060",
+          "M040-R01",
+          "M046-R03",
+          "M034",
+          "M034-R01",
+          "M042",
+          "M047-R03",
+          "M398",
+          "M051",
+          "M032",
+          "M046-R04",
+          "M035",
+          "credits-02-q1-Q-history",
+          "M062-R01",
+          "M397",
+          "M043-R01",
+          "M040-R02",
+          "M044",
+          "M396-R02",
+          "M041",
+          "M043-R02",
+          "M347",
+          "M041-R01",
+          "M412",
+          "M402",
+          "M063"
+        ],
+        "inputTokens": 1053,
+        "evidenceTokens": 673,
+        "outputTokens": 23,
+        "retrievalMs": 23.029599999999846,
+        "generationMs": 5169.409999999989,
+        "verificationMs": 0.18480000000272412,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M042"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 3,
+            "remaining": 3,
+            "evidence": [
+              "M043",
+              "credits-02-q1-Q-history",
+              "M043-R01",
+              "M043-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M043",
+                "M043-R01",
+                "N-47b80216d679fb",
+                "credits-02-q1-Q-history",
+                "SRC-M043"
+              ],
+              [
+                "M043",
+                "M043-R02",
+                "N-eb937ef47b929a",
+                "credits-02-q1-Q-history",
+                "SRC-M043"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M042",
+          "M043",
+          "credits-02-q1-P-history",
+          "credits-02-q1-Q-history",
+          "M042-R01",
+          "M043-R01",
+          "M042-R02",
+          "M043-R02"
+        ],
+        "inputTokens": 532,
+        "evidenceTokens": 152,
+        "outputTokens": 37,
+        "retrievalMs": 0.04179999999996653,
+        "generationMs": 3822.7638000000006,
+        "raw": "P PASS 6 0 0 1,2,3,4,5\nQ PASS 6 0 0 1,2,3,4,5",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M042",
+              "M043",
+              "credits-02-q1-P-history",
+              "credits-02-q1-Q-history",
+              "M042-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M042",
+              "M043",
+              "credits-02-q1-P-history",
+              "credits-02-q1-Q-history",
+              "M042-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M042",
+          "M043",
+          "credits-02-q1-P-history",
+          "credits-02-q1-Q-history",
+          "M042-R01",
+          "M043-R01",
+          "M042-R02",
+          "M043-R02"
+        ],
+        "inputTokens": 532,
+        "evidenceTokens": 152,
+        "outputTokens": 37,
+        "retrievalMs": 0.04179999999996653,
+        "generationMs": 3822.7638000000006,
+        "verificationMs": 0.15969999998924322,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M042",
+              "credits-02-q1-P-history",
+              "M042-R01",
+              "M042-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M042",
+                "M042-R01",
+                "N-fed436e3953bfd",
+                "credits-02-q1-P-history",
+                "SRC-M042"
+              ],
+              [
+                "M042",
+                "M042-R02",
+                "N-cbfcf73fb18230",
+                "credits-02-q1-P-history",
+                "SRC-M042"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 3,
+            "remaining": 3,
+            "evidence": [
+              "M043",
+              "credits-02-q1-Q-history",
+              "M043-R01",
+              "M043-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M043",
+                "M043-R01",
+                "N-47b80216d679fb",
+                "credits-02-q1-Q-history",
+                "SRC-M043"
+              ],
+              [
+                "M043",
+                "M043-R02",
+                "N-eb937ef47b929a",
+                "credits-02-q1-Q-history",
+                "SRC-M043"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "credits-02-q2",
+    "family": "credits-02",
+    "type": "credits",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M046",
+          "M033",
+          "M043",
+          "M040-R04",
+          "M396",
+          "M038-R02",
+          "M060",
+          "M040-R01",
+          "M046-R03",
+          "M034",
+          "M034-R01",
+          "M042",
+          "M047-R03",
+          "M398",
+          "M051",
+          "M032",
+          "M046-R04",
+          "M035",
+          "credits-02-q2-Q-history",
+          "M062-R01",
+          "M397",
+          "M043-R01",
+          "M040-R02",
+          "M044",
+          "M396-R02",
+          "M041",
+          "M043-R02",
+          "M347",
+          "M041-R01",
+          "M412",
+          "M402",
+          "M063"
+        ],
+        "inputTokens": 1055,
+        "evidenceTokens": 673,
+        "outputTokens": 23,
+        "retrievalMs": 22.26589999999942,
+        "generationMs": 5322.93299999999,
+        "raw": "P FAIL 12 0 0 0\nQ FAIL 12 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M046",
+          "M033",
+          "M043",
+          "M040-R04",
+          "M396",
+          "M038-R02",
+          "M060",
+          "M040-R01",
+          "M046-R03",
+          "M034",
+          "M034-R01",
+          "M042",
+          "M047-R03",
+          "M398",
+          "M051",
+          "M032",
+          "M046-R04",
+          "M035",
+          "credits-02-q2-Q-history",
+          "M062-R01",
+          "M397",
+          "M043-R01",
+          "M040-R02",
+          "M044",
+          "M396-R02",
+          "M041",
+          "M043-R02",
+          "M347",
+          "M041-R01",
+          "M412",
+          "M402",
+          "M063"
+        ],
+        "inputTokens": 1055,
+        "evidenceTokens": 673,
+        "outputTokens": 23,
+        "retrievalMs": 22.26589999999942,
+        "generationMs": 5322.93299999999,
+        "verificationMs": 0.15869999999995343,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M042"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M043",
+              "credits-02-q2-Q-history",
+              "M043-R01",
+              "M043-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M043",
+                "M043-R01",
+                "N-47b80216d679fb",
+                "credits-02-q2-Q-history",
+                "SRC-M043"
+              ],
+              [
+                "M043",
+                "M043-R02",
+                "N-eb937ef47b929a",
+                "credits-02-q2-Q-history",
+                "SRC-M043"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M042",
+          "M043",
+          "credits-02-q2-P-history",
+          "credits-02-q2-Q-history",
+          "M042-R01",
+          "M043-R01",
+          "M042-R02",
+          "M043-R02"
+        ],
+        "inputTokens": 534,
+        "evidenceTokens": 152,
+        "outputTokens": 29,
+        "retrievalMs": 0.05020000000058644,
+        "generationMs": 3384.6625999999815,
+        "raw": "P PASS 3 0 0 1,2,3\nQ PASS 3 0 0 1,2,3",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 3,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M042",
+              "M043",
+              "credits-02-q2-P-history"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 3,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M042",
+              "M043",
+              "credits-02-q2-P-history"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M042",
+          "M043",
+          "credits-02-q2-P-history",
+          "credits-02-q2-Q-history",
+          "M042-R01",
+          "M043-R01",
+          "M042-R02",
+          "M043-R02"
+        ],
+        "inputTokens": 534,
+        "evidenceTokens": 152,
+        "outputTokens": 29,
+        "retrievalMs": 0.05020000000058644,
+        "generationMs": 3384.6625999999815,
+        "verificationMs": 0.15320000000065193,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 3,
+            "remaining": 3,
+            "evidence": [
+              "M042",
+              "credits-02-q2-P-history",
+              "M042-R01",
+              "M042-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M042",
+                "M042-R01",
+                "N-fed436e3953bfd",
+                "credits-02-q2-P-history",
+                "SRC-M042"
+              ],
+              [
+                "M042",
+                "M042-R02",
+                "N-cbfcf73fb18230",
+                "credits-02-q2-P-history",
+                "SRC-M042"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M043",
+              "credits-02-q2-Q-history",
+              "M043-R01",
+              "M043-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M043",
+                "M043-R01",
+                "N-47b80216d679fb",
+                "credits-02-q2-Q-history",
+                "SRC-M043"
+              ],
+              [
+                "M043",
+                "M043-R02",
+                "N-eb937ef47b929a",
+                "credits-02-q2-Q-history",
+                "SRC-M043"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "credits-07-q1",
+    "family": "credits-07",
+    "type": "credits",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M076",
+          "M363",
+          "credits-07-q1-P-history",
+          "M096",
+          "M076-R01",
+          "M088",
+          "M076-R03",
+          "M078",
+          "M076-R02",
+          "credits-07-q1-Q-history",
+          "M358",
+          "M078-R01",
+          "M073",
+          "M088-R01",
+          "M071",
+          "M078-R02",
+          "M074",
+          "M363-R02",
+          "M361",
+          "M363-R01",
+          "M071-R02",
+          "M096-R01",
+          "M069",
+          "M096-R02",
+          "M357",
+          "TU2026-C04-D04",
+          "M070",
+          "M363-R03",
+          "M094",
+          "M099",
+          "M072",
+          "M396-R01"
+        ],
+        "inputTokens": 1048,
+        "evidenceTokens": 676,
+        "outputTokens": 21,
+        "retrievalMs": 32.17870000000039,
+        "generationMs": 4903.511599999998,
+        "raw": "P PASS 0 0 0 0\nQ FAIL 0 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 0,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M076",
+          "M363",
+          "credits-07-q1-P-history",
+          "M096",
+          "M076-R01",
+          "M088",
+          "M076-R03",
+          "M078",
+          "M076-R02",
+          "credits-07-q1-Q-history",
+          "M358",
+          "M078-R01",
+          "M073",
+          "M088-R01",
+          "M071",
+          "M078-R02",
+          "M074",
+          "M363-R02",
+          "M361",
+          "M363-R01",
+          "M071-R02",
+          "M096-R01",
+          "M069",
+          "M096-R02",
+          "M357",
+          "TU2026-C04-D04",
+          "M070",
+          "M363-R03",
+          "M094",
+          "M099",
+          "M072",
+          "M396-R01"
+        ],
+        "inputTokens": 1048,
+        "evidenceTokens": 676,
+        "outputTokens": 21,
+        "retrievalMs": 32.17870000000039,
+        "generationMs": 4903.511599999998,
+        "verificationMs": 0.1673000000009779,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 4,
+            "remaining": 2,
+            "evidence": [
+              "M076",
+              "credits-07-q1-P-history",
+              "M076-R01",
+              "M076-R03",
+              "M076-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M076",
+                "M076-R01",
+                "N-d3d1628a161be5",
+                "credits-07-q1-P-history",
+                "SRC-M076"
+              ],
+              [
+                "M076",
+                "M076-R03",
+                "N-ccc92be134f74b",
+                "credits-07-q1-P-history",
+                "SRC-M076"
+              ],
+              [
+                "M076",
+                "M076-R02",
+                "N-6dc9318d10e27f",
+                "credits-07-q1-P-history",
+                "SRC-M076"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M078",
+              "credits-07-q1-Q-history",
+              "M078-R01",
+              "M078-R02"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M078",
+                "M078-R01",
+                "N-9ce511c5f865aa",
+                "credits-07-q1-Q-history",
+                "SRC-M078"
+              ],
+              [
+                "M078",
+                "M078-R02",
+                "N-7a5c016a6fc42a",
+                "credits-07-q1-Q-history",
+                "SRC-M078"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M076",
+          "M078",
+          "credits-07-q1-P-history",
+          "credits-07-q1-Q-history",
+          "M076-R01",
+          "M078-R01",
+          "M076-R02",
+          "M078-R02",
+          "M076-R03",
+          "M078-R03"
+        ],
+        "inputTokens": 570,
+        "evidenceTokens": 198,
+        "outputTokens": 21,
+        "retrievalMs": 0.06720000000041182,
+        "generationMs": 3097.25940000001,
+        "raw": "P PASS 6 0 0 0\nQ PASS 7 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 7,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M076",
+          "M078",
+          "credits-07-q1-P-history",
+          "credits-07-q1-Q-history",
+          "M076-R01",
+          "M078-R01",
+          "M076-R02",
+          "M078-R02",
+          "M076-R03",
+          "M078-R03"
+        ],
+        "inputTokens": 570,
+        "evidenceTokens": 198,
+        "outputTokens": 21,
+        "retrievalMs": 0.06720000000041182,
+        "generationMs": 3097.25940000001,
+        "verificationMs": 0.15179999999236315,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 4,
+            "remaining": 2,
+            "evidence": [
+              "M076",
+              "credits-07-q1-P-history",
+              "M076-R01",
+              "M076-R02",
+              "M076-R03"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M076",
+                "M076-R01",
+                "N-d3d1628a161be5",
+                "credits-07-q1-P-history",
+                "SRC-M076"
+              ],
+              [
+                "M076",
+                "M076-R02",
+                "N-6dc9318d10e27f",
+                "credits-07-q1-P-history",
+                "SRC-M076"
+              ],
+              [
+                "M076",
+                "M076-R03",
+                "N-ccc92be134f74b",
+                "credits-07-q1-P-history",
+                "SRC-M076"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 7,
+            "remaining": 0,
+            "evidence": [
+              "M078",
+              "credits-07-q1-Q-history",
+              "M078-R01",
+              "M078-R02",
+              "M078-R03"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M078",
+                "M078-R01",
+                "N-9ce511c5f865aa",
+                "credits-07-q1-Q-history",
+                "SRC-M078"
+              ],
+              [
+                "M078",
+                "M078-R02",
+                "N-7a5c016a6fc42a",
+                "credits-07-q1-Q-history",
+                "SRC-M078"
+              ],
+              [
+                "M078",
+                "M078-R03",
+                "N-c0fd90c5e275d5",
+                "credits-07-q1-Q-history",
+                "SRC-M078"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "credits-07-q2",
+    "family": "credits-07",
+    "type": "credits",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M076",
+          "M363",
+          "credits-07-q2-P-history",
+          "M096",
+          "M076-R01",
+          "M088",
+          "M076-R03",
+          "M078",
+          "M076-R02",
+          "credits-07-q2-Q-history",
+          "M358",
+          "M078-R01",
+          "M073",
+          "M088-R01",
+          "M071",
+          "M078-R02",
+          "M074",
+          "M363-R02",
+          "M361",
+          "M363-R01",
+          "M071-R02",
+          "M096-R01",
+          "M069",
+          "M096-R02",
+          "M357",
+          "TU2026-C04-D04",
+          "M070",
+          "M363-R03",
+          "M094",
+          "M099",
+          "M072",
+          "M396-R01"
+        ],
+        "inputTokens": 1050,
+        "evidenceTokens": 676,
+        "outputTokens": 21,
+        "retrievalMs": 26.312299999999595,
+        "generationMs": 4911.820799999987,
+        "raw": "P PASS 0 0 0 0\nQ FAIL 0 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 0,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M076",
+          "M363",
+          "credits-07-q2-P-history",
+          "M096",
+          "M076-R01",
+          "M088",
+          "M076-R03",
+          "M078",
+          "M076-R02",
+          "credits-07-q2-Q-history",
+          "M358",
+          "M078-R01",
+          "M073",
+          "M088-R01",
+          "M071",
+          "M078-R02",
+          "M074",
+          "M363-R02",
+          "M361",
+          "M363-R01",
+          "M071-R02",
+          "M096-R01",
+          "M069",
+          "M096-R02",
+          "M357",
+          "TU2026-C04-D04",
+          "M070",
+          "M363-R03",
+          "M094",
+          "M099",
+          "M072",
+          "M396-R01"
+        ],
+        "inputTokens": 1050,
+        "evidenceTokens": 676,
+        "outputTokens": 21,
+        "retrievalMs": 26.312299999999595,
+        "generationMs": 4911.820799999987,
+        "verificationMs": 0.15270000000600703,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M076",
+              "credits-07-q2-P-history",
+              "M076-R01",
+              "M076-R03",
+              "M076-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M076",
+                "M076-R01",
+                "N-d3d1628a161be5",
+                "credits-07-q2-P-history",
+                "SRC-M076"
+              ],
+              [
+                "M076",
+                "M076-R03",
+                "N-ccc92be134f74b",
+                "credits-07-q2-P-history",
+                "SRC-M076"
+              ],
+              [
+                "M076",
+                "M076-R02",
+                "N-6dc9318d10e27f",
+                "credits-07-q2-P-history",
+                "SRC-M076"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M078",
+              "credits-07-q2-Q-history",
+              "M078-R01",
+              "M078-R02"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M078",
+                "M078-R01",
+                "N-9ce511c5f865aa",
+                "credits-07-q2-Q-history",
+                "SRC-M078"
+              ],
+              [
+                "M078",
+                "M078-R02",
+                "N-7a5c016a6fc42a",
+                "credits-07-q2-Q-history",
+                "SRC-M078"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M076",
+          "M078",
+          "credits-07-q2-P-history",
+          "credits-07-q2-Q-history",
+          "M076-R01",
+          "M078-R01",
+          "M076-R02",
+          "M078-R02",
+          "M076-R03",
+          "M078-R03"
+        ],
+        "inputTokens": 572,
+        "evidenceTokens": 198,
+        "outputTokens": 41,
+        "retrievalMs": 0.054799999999886495,
+        "generationMs": 4106.996700000018,
+        "raw": "P PASS 6 0 0 1,2,3,4,5,6\nQ PASS 6 0 0 1,2,3,4,5,6",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M076",
+              "M078",
+              "credits-07-q2-P-history",
+              "credits-07-q2-Q-history",
+              "M076-R01",
+              "M078-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M076",
+              "M078",
+              "credits-07-q2-P-history",
+              "credits-07-q2-Q-history",
+              "M076-R01",
+              "M078-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M076",
+          "M078",
+          "credits-07-q2-P-history",
+          "credits-07-q2-Q-history",
+          "M076-R01",
+          "M078-R01",
+          "M076-R02",
+          "M078-R02",
+          "M076-R03",
+          "M078-R03"
+        ],
+        "inputTokens": 572,
+        "evidenceTokens": 198,
+        "outputTokens": 41,
+        "retrievalMs": 0.054799999999886495,
+        "generationMs": 4106.996700000018,
+        "verificationMs": 0.1449000000138767,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M076",
+              "credits-07-q2-P-history",
+              "M076-R01",
+              "M076-R02",
+              "M076-R03"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M076",
+                "M076-R01",
+                "N-d3d1628a161be5",
+                "credits-07-q2-P-history",
+                "SRC-M076"
+              ],
+              [
+                "M076",
+                "M076-R02",
+                "N-6dc9318d10e27f",
+                "credits-07-q2-P-history",
+                "SRC-M076"
+              ],
+              [
+                "M076",
+                "M076-R03",
+                "N-ccc92be134f74b",
+                "credits-07-q2-P-history",
+                "SRC-M076"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 5,
+            "remaining": 2,
+            "evidence": [
+              "M078",
+              "credits-07-q2-Q-history",
+              "M078-R01",
+              "M078-R02",
+              "M078-R03"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M078",
+                "M078-R01",
+                "N-9ce511c5f865aa",
+                "credits-07-q2-Q-history",
+                "SRC-M078"
+              ],
+              [
+                "M078",
+                "M078-R02",
+                "N-7a5c016a6fc42a",
+                "credits-07-q2-Q-history",
+                "SRC-M078"
+              ],
+              [
+                "M078",
+                "M078-R03",
+                "N-c0fd90c5e275d5",
+                "credits-07-q2-Q-history",
+                "SRC-M078"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "credits-12-q1",
+    "family": "credits-12",
+    "type": "credits",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M399",
+          "M400",
+          "M398",
+          "M401",
+          "M397",
+          "credits-12-q1-Q-history",
+          "M412",
+          "M400-R04",
+          "M396",
+          "M400-R03",
+          "M402",
+          "M400-R01",
+          "M034",
+          "M400-R02",
+          "M102",
+          "M401-R04",
+          "M401-R01",
+          "M101",
+          "M401-R03",
+          "M405-R01",
+          "M389",
+          "M401-R02",
+          "M412-R01",
+          "M365",
+          "M326-R02",
+          "M403-R02",
+          "M426",
+          "M375",
+          "M405",
+          "M396-R01",
+          "M035",
+          "credits-12-q1-P-history"
+        ],
+        "inputTokens": 1091,
+        "evidenceTokens": 716,
+        "outputTokens": 65,
+        "retrievalMs": 28.749899999999798,
+        "generationMs": 8443.843800000002,
+        "raw": "P PASS 3 0 0 1,2,3,4,5,6,7,8,9,10,11,12\nQ FAIL 0 2 1 4,5,6,7,8,9,10,11,12",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 3,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M399",
+              "M400",
+              "M398",
+              "M401",
+              "M397",
+              "credits-12-q1-Q-history",
+              "M412",
+              "M400-R04",
+              "M396",
+              "M400-R03",
+              "M402",
+              "M400-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": "offering",
+            "evidence": [
+              "M401",
+              "M397",
+              "credits-12-q1-Q-history",
+              "M412",
+              "M400-R04",
+              "M396",
+              "M400-R03",
+              "M402",
+              "M400-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M399",
+          "M400",
+          "M398",
+          "M401",
+          "M397",
+          "credits-12-q1-Q-history",
+          "M412",
+          "M400-R04",
+          "M396",
+          "M400-R03",
+          "M402",
+          "M400-R01",
+          "M034",
+          "M400-R02",
+          "M102",
+          "M401-R04",
+          "M401-R01",
+          "M101",
+          "M401-R03",
+          "M405-R01",
+          "M389",
+          "M401-R02",
+          "M412-R01",
+          "M365",
+          "M326-R02",
+          "M403-R02",
+          "M426",
+          "M375",
+          "M405",
+          "M396-R01",
+          "M035",
+          "credits-12-q1-P-history"
+        ],
+        "inputTokens": 1091,
+        "evidenceTokens": 716,
+        "outputTokens": 65,
+        "retrievalMs": 28.749899999999798,
+        "generationMs": 8443.843800000002,
+        "verificationMs": 0.15630000000237487,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M399",
+              "credits-12-q1-P-history"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M400",
+              "credits-12-q1-Q-history",
+              "M400-R04",
+              "M400-R03",
+              "M400-R01",
+              "M400-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M400",
+                "M400-R04",
+                "N-b6b140874f500c",
+                "credits-12-q1-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R03",
+                "N-e61bd5dad95154",
+                "credits-12-q1-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R01",
+                "N-310714f842725f",
+                "credits-12-q1-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R02",
+                "N-749cd2c8e362d2",
+                "credits-12-q1-Q-history",
+                "SRC-M400"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M399",
+          "M400",
+          "credits-12-q1-P-history",
+          "credits-12-q1-Q-history",
+          "M399-R01",
+          "M400-R01",
+          "M399-R02",
+          "M400-R02",
+          "M399-R03",
+          "M400-R03",
+          "M399-R04",
+          "M400-R04",
+          "M399-R05"
+        ],
+        "inputTokens": 666,
+        "evidenceTokens": 292,
+        "outputTokens": 43,
+        "retrievalMs": 0.0543999999999869,
+        "generationMs": 4768.930500000017,
+        "raw": "P PASS 15 0 0 1,2,3,4,5,6\nQ PASS 15 0 0 1,2,3,4,5,6",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M399",
+              "M400",
+              "credits-12-q1-P-history",
+              "credits-12-q1-Q-history",
+              "M399-R01",
+              "M400-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M399",
+              "M400",
+              "credits-12-q1-P-history",
+              "credits-12-q1-Q-history",
+              "M399-R01",
+              "M400-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M399",
+          "M400",
+          "credits-12-q1-P-history",
+          "credits-12-q1-Q-history",
+          "M399-R01",
+          "M400-R01",
+          "M399-R02",
+          "M400-R02",
+          "M399-R03",
+          "M400-R03",
+          "M399-R04",
+          "M400-R04",
+          "M399-R05"
+        ],
+        "inputTokens": 666,
+        "evidenceTokens": 292,
+        "outputTokens": 43,
+        "retrievalMs": 0.0543999999999869,
+        "generationMs": 4768.930500000017,
+        "verificationMs": 0.14579999999841675,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "evidence": [
+              "M399",
+              "credits-12-q1-P-history",
+              "M399-R01",
+              "M399-R02",
+              "M399-R03",
+              "M399-R04",
+              "M399-R05"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M399",
+                "M399-R01",
+                "N-de734662b0bbc5",
+                "credits-12-q1-P-history",
+                "SRC-M399"
+              ],
+              [
+                "M399",
+                "M399-R02",
+                "N-ac0653019af0af",
+                "credits-12-q1-P-history",
+                "SRC-M399"
+              ],
+              [
+                "M399",
+                "M399-R03",
+                "N-17b356fdc29871",
+                "credits-12-q1-P-history",
+                "SRC-M399"
+              ],
+              [
+                "M399",
+                "M399-R04",
+                "N-afffe6457b2c32",
+                "credits-12-q1-P-history",
+                "SRC-M399"
+              ],
+              [
+                "M399",
+                "M399-R05",
+                "N-631fdff369695c",
+                "credits-12-q1-P-history",
+                "SRC-M399"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M400",
+              "credits-12-q1-Q-history",
+              "M400-R01",
+              "M400-R02",
+              "M400-R03",
+              "M400-R04"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M400",
+                "M400-R01",
+                "N-310714f842725f",
+                "credits-12-q1-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R02",
+                "N-749cd2c8e362d2",
+                "credits-12-q1-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R03",
+                "N-e61bd5dad95154",
+                "credits-12-q1-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R04",
+                "N-b6b140874f500c",
+                "credits-12-q1-Q-history",
+                "SRC-M400"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "credits-12-q2",
+    "family": "credits-12",
+    "type": "credits",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M399",
+          "M400",
+          "M398",
+          "M401",
+          "M397",
+          "credits-12-q2-Q-history",
+          "M412",
+          "M400-R04",
+          "M396",
+          "M400-R03",
+          "M402",
+          "M400-R01",
+          "M034",
+          "M400-R02",
+          "M102",
+          "M401-R04",
+          "M401-R01",
+          "M101",
+          "M401-R03",
+          "M405-R01",
+          "M389",
+          "M401-R02",
+          "M412-R01",
+          "M365",
+          "M326-R02",
+          "M403-R02",
+          "M426",
+          "M375",
+          "M405",
+          "M396-R01",
+          "M035",
+          "credits-12-q2-P-history"
+        ],
+        "inputTokens": 1093,
+        "evidenceTokens": 716,
+        "outputTokens": 65,
+        "retrievalMs": 29.466200000000754,
+        "generationMs": 8291.517300000007,
+        "raw": "P PASS 3 0 0 1,2,3,4,5,6,7,8,9,10,11,12\nQ FAIL 0 2 1 4,5,6,7,8,9,10,11,12",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 3,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M399",
+              "M400",
+              "M398",
+              "M401",
+              "M397",
+              "credits-12-q2-Q-history",
+              "M412",
+              "M400-R04",
+              "M396",
+              "M400-R03",
+              "M402",
+              "M400-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 0,
+            "remaining": 2,
+            "unknown": "offering",
+            "evidence": [
+              "M401",
+              "M397",
+              "credits-12-q2-Q-history",
+              "M412",
+              "M400-R04",
+              "M396",
+              "M400-R03",
+              "M402",
+              "M400-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M399",
+          "M400",
+          "M398",
+          "M401",
+          "M397",
+          "credits-12-q2-Q-history",
+          "M412",
+          "M400-R04",
+          "M396",
+          "M400-R03",
+          "M402",
+          "M400-R01",
+          "M034",
+          "M400-R02",
+          "M102",
+          "M401-R04",
+          "M401-R01",
+          "M101",
+          "M401-R03",
+          "M405-R01",
+          "M389",
+          "M401-R02",
+          "M412-R01",
+          "M365",
+          "M326-R02",
+          "M403-R02",
+          "M426",
+          "M375",
+          "M405",
+          "M396-R01",
+          "M035",
+          "credits-12-q2-P-history"
+        ],
+        "inputTokens": 1093,
+        "evidenceTokens": 716,
+        "outputTokens": 65,
+        "retrievalMs": 29.466200000000754,
+        "generationMs": 8291.517300000007,
+        "verificationMs": 0.18510000000242144,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M399",
+              "credits-12-q2-P-history"
+            ],
+            "unknown": null,
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M400",
+              "credits-12-q2-Q-history",
+              "M400-R04",
+              "M400-R03",
+              "M400-R01",
+              "M400-R02"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M400",
+                "M400-R04",
+                "N-b6b140874f500c",
+                "credits-12-q2-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R03",
+                "N-e61bd5dad95154",
+                "credits-12-q2-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R01",
+                "N-310714f842725f",
+                "credits-12-q2-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R02",
+                "N-749cd2c8e362d2",
+                "credits-12-q2-Q-history",
+                "SRC-M400"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M399",
+          "M400",
+          "credits-12-q2-P-history",
+          "credits-12-q2-Q-history",
+          "M399-R01",
+          "M400-R01",
+          "M399-R02",
+          "M400-R02",
+          "M399-R03",
+          "M400-R03",
+          "M399-R04",
+          "M400-R04",
+          "M399-R05"
+        ],
+        "inputTokens": 668,
+        "evidenceTokens": 292,
+        "outputTokens": 23,
+        "retrievalMs": 0.044399999999768625,
+        "generationMs": 3519.885100000014,
+        "raw": "P PASS 15 0 0 0\nQ PASS 15 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M399",
+          "M400",
+          "credits-12-q2-P-history",
+          "credits-12-q2-Q-history",
+          "M399-R01",
+          "M400-R01",
+          "M399-R02",
+          "M400-R02",
+          "M399-R03",
+          "M400-R03",
+          "M399-R04",
+          "M400-R04",
+          "M399-R05"
+        ],
+        "inputTokens": 668,
+        "evidenceTokens": 292,
+        "outputTokens": 23,
+        "retrievalMs": 0.044399999999768625,
+        "generationMs": 3519.885100000014,
+        "verificationMs": 0.1454000000085216,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 12,
+            "remaining": 3,
+            "evidence": [
+              "M399",
+              "credits-12-q2-P-history",
+              "M399-R01",
+              "M399-R02",
+              "M399-R03",
+              "M399-R04",
+              "M399-R05"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M399",
+                "M399-R01",
+                "N-de734662b0bbc5",
+                "credits-12-q2-P-history",
+                "SRC-M399"
+              ],
+              [
+                "M399",
+                "M399-R02",
+                "N-ac0653019af0af",
+                "credits-12-q2-P-history",
+                "SRC-M399"
+              ],
+              [
+                "M399",
+                "M399-R03",
+                "N-17b356fdc29871",
+                "credits-12-q2-P-history",
+                "SRC-M399"
+              ],
+              [
+                "M399",
+                "M399-R04",
+                "N-afffe6457b2c32",
+                "credits-12-q2-P-history",
+                "SRC-M399"
+              ],
+              [
+                "M399",
+                "M399-R05",
+                "N-631fdff369695c",
+                "credits-12-q2-P-history",
+                "SRC-M399"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M400",
+              "credits-12-q2-Q-history",
+              "M400-R01",
+              "M400-R02",
+              "M400-R03",
+              "M400-R04"
+            ],
+            "unknown": null,
+            "action": "corrected",
+            "paths": [
+              [
+                "M400",
+                "M400-R01",
+                "N-310714f842725f",
+                "credits-12-q2-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R02",
+                "N-749cd2c8e362d2",
+                "credits-12-q2-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R03",
+                "N-e61bd5dad95154",
+                "credits-12-q2-Q-history",
+                "SRC-M400"
+              ],
+              [
+                "M400",
+                "M400-R04",
+                "N-b6b140874f500c",
+                "credits-12-q2-Q-history",
+                "SRC-M400"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "unknown-02-q1",
+    "family": "unknown-02",
+    "type": "unknown",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M040-R04",
+          "M033",
+          "M396",
+          "M060",
+          "M043",
+          "M412",
+          "M051",
+          "M397",
+          "M046",
+          "M050",
+          "M034",
+          "M044",
+          "M402",
+          "M398",
+          "M035",
+          "M040-R01",
+          "M405",
+          "M063",
+          "M403",
+          "M034-R01",
+          "M038-R02",
+          "M346",
+          "M059",
+          "M399",
+          "M042",
+          "M375",
+          "M046-R03",
+          "M047-R03",
+          "M062-R01",
+          "M041",
+          "unknown-02-q1-P-history",
+          "M395"
+        ],
+        "inputTokens": 1053,
+        "evidenceTokens": 673,
+        "outputTokens": 21,
+        "retrievalMs": 21.592200000000048,
+        "generationMs": 5143.529200000019,
+        "raw": "P FAIL 2 2 0 0\nQ FAIL 2 2 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 2,
+            "remaining": 2,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 2,
+            "remaining": 2,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M040-R04",
+          "M033",
+          "M396",
+          "M060",
+          "M043",
+          "M412",
+          "M051",
+          "M397",
+          "M046",
+          "M050",
+          "M034",
+          "M044",
+          "M402",
+          "M398",
+          "M035",
+          "M040-R01",
+          "M405",
+          "M063",
+          "M403",
+          "M034-R01",
+          "M038-R02",
+          "M346",
+          "M059",
+          "M399",
+          "M042",
+          "M375",
+          "M046-R03",
+          "M047-R03",
+          "M062-R01",
+          "M041",
+          "unknown-02-q1-P-history",
+          "M395"
+        ],
+        "inputTokens": 1053,
+        "evidenceTokens": 673,
+        "outputTokens": 21,
+        "retrievalMs": 21.592200000000048,
+        "generationMs": 5143.529200000019,
+        "verificationMs": 0.12950000001001172,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M050",
+              "unknown-02-q1-P-history"
+            ],
+            "unknown": "prerequisite",
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M051"
+            ],
+            "unknown": "prerequisite",
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M050",
+          "M051",
+          "unknown-02-q1-P-history",
+          "unknown-02-q1-Q-history",
+          "M050-R01",
+          "M051-R01",
+          "M050-R02",
+          "M051-R02"
+        ],
+        "inputTokens": 533,
+        "evidenceTokens": 153,
+        "outputTokens": 37,
+        "retrievalMs": 0.0397000000002663,
+        "generationMs": 3859.0975000000035,
+        "raw": "P PASS 6 0 0 1,2,3,4,5\nQ PASS 6 0 0 1,2,3,4,5",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M050",
+              "M051",
+              "unknown-02-q1-P-history",
+              "unknown-02-q1-Q-history",
+              "M050-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 6,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M050",
+              "M051",
+              "unknown-02-q1-P-history",
+              "unknown-02-q1-Q-history",
+              "M050-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M050",
+          "M051",
+          "unknown-02-q1-P-history",
+          "unknown-02-q1-Q-history",
+          "M050-R01",
+          "M051-R01",
+          "M050-R02",
+          "M051-R02"
+        ],
+        "inputTokens": 533,
+        "evidenceTokens": 153,
+        "outputTokens": 37,
+        "retrievalMs": 0.0397000000002663,
+        "generationMs": 3859.0975000000035,
+        "verificationMs": 0.1362000000081025,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M050",
+              "unknown-02-q1-P-history",
+              "M050-R01",
+              "M050-R02"
+            ],
+            "unknown": "prerequisite",
+            "action": "corrected",
+            "paths": [
+              [
+                "M050",
+                "M050-R01",
+                "N-cb6843ad849da2",
+                "unknown-02-q1-P-history",
+                "SRC-M050"
+              ],
+              [
+                "M050",
+                "M050-R02",
+                "N-0b3940643825a2",
+                "unknown-02-q1-P-history",
+                "SRC-M050"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M051",
+              "unknown-02-q1-Q-history",
+              "M051-R01",
+              "M051-R02"
+            ],
+            "unknown": "prerequisite",
+            "action": "corrected",
+            "paths": [
+              [
+                "M051",
+                "M051-R01",
+                "N-8e86b1dc5db2c2",
+                "unknown-02-q1-Q-history",
+                "SRC-M051"
+              ],
+              [
+                "M051",
+                "M051-R02",
+                "N-4322f46410319c",
+                "unknown-02-q1-Q-history",
+                "SRC-M051"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "unknown-02-q2",
+    "family": "unknown-02",
+    "type": "unknown",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M040-R04",
+          "M033",
+          "M396",
+          "M060",
+          "M043",
+          "M412",
+          "M051",
+          "M397",
+          "M046",
+          "M050",
+          "M034",
+          "M044",
+          "M402",
+          "M398",
+          "M035",
+          "M040-R01",
+          "M405",
+          "M063",
+          "M403",
+          "M034-R01",
+          "M038-R02",
+          "M346",
+          "M059",
+          "M399",
+          "M042",
+          "M375",
+          "M046-R03",
+          "M047-R03",
+          "M062-R01",
+          "M041",
+          "unknown-02-q2-P-history",
+          "M395"
+        ],
+        "inputTokens": 1055,
+        "evidenceTokens": 673,
+        "outputTokens": 21,
+        "retrievalMs": 22.54700000000048,
+        "generationMs": 5040.868199999997,
+        "raw": "P FAIL 2 2 0 0\nQ FAIL 2 2 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 2,
+            "remaining": 2,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 2,
+            "remaining": 2,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M040-R04",
+          "M033",
+          "M396",
+          "M060",
+          "M043",
+          "M412",
+          "M051",
+          "M397",
+          "M046",
+          "M050",
+          "M034",
+          "M044",
+          "M402",
+          "M398",
+          "M035",
+          "M040-R01",
+          "M405",
+          "M063",
+          "M403",
+          "M034-R01",
+          "M038-R02",
+          "M346",
+          "M059",
+          "M399",
+          "M042",
+          "M375",
+          "M046-R03",
+          "M047-R03",
+          "M062-R01",
+          "M041",
+          "unknown-02-q2-P-history",
+          "M395"
+        ],
+        "inputTokens": 1055,
+        "evidenceTokens": 673,
+        "outputTokens": 21,
+        "retrievalMs": 22.54700000000048,
+        "generationMs": 5040.868199999997,
+        "verificationMs": 0.11219999997410923,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M050",
+              "unknown-02-q2-P-history"
+            ],
+            "unknown": "prerequisite",
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M051"
+            ],
+            "unknown": "prerequisite",
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M050",
+          "M051",
+          "unknown-02-q2-P-history",
+          "unknown-02-q2-Q-history",
+          "M050-R01",
+          "M051-R01",
+          "M050-R02",
+          "M051-R02"
+        ],
+        "inputTokens": 535,
+        "evidenceTokens": 153,
+        "outputTokens": 29,
+        "retrievalMs": 0.037299999999959255,
+        "generationMs": 3413.2206000000006,
+        "raw": "P PASS 3 0 0 1,2,3\nQ PASS 3 0 0 1,2,3",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 3,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M050",
+              "M051",
+              "unknown-02-q2-P-history"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 3,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M050",
+              "M051",
+              "unknown-02-q2-P-history"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M050",
+          "M051",
+          "unknown-02-q2-P-history",
+          "unknown-02-q2-Q-history",
+          "M050-R01",
+          "M051-R01",
+          "M050-R02",
+          "M051-R02"
+        ],
+        "inputTokens": 535,
+        "evidenceTokens": 153,
+        "outputTokens": 29,
+        "retrievalMs": 0.037299999999959255,
+        "generationMs": 3413.2206000000006,
+        "verificationMs": 0.1319999999832362,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": 6,
+            "remaining": 0,
+            "evidence": [
+              "M050",
+              "unknown-02-q2-P-history",
+              "M050-R01",
+              "M050-R02"
+            ],
+            "unknown": "prerequisite",
+            "action": "corrected",
+            "paths": [
+              [
+                "M050",
+                "M050-R01",
+                "N-cb6843ad849da2",
+                "unknown-02-q2-P-history",
+                "SRC-M050"
+              ],
+              [
+                "M050",
+                "M050-R02",
+                "N-0b3940643825a2",
+                "unknown-02-q2-P-history",
+                "SRC-M050"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 3,
+            "remaining": 3,
+            "evidence": [
+              "M051",
+              "unknown-02-q2-Q-history",
+              "M051-R01",
+              "M051-R02"
+            ],
+            "unknown": "prerequisite",
+            "action": "corrected",
+            "paths": [
+              [
+                "M051",
+                "M051-R01",
+                "N-8e86b1dc5db2c2",
+                "unknown-02-q2-Q-history",
+                "SRC-M051"
+              ],
+              [
+                "M051",
+                "M051-R02",
+                "N-4322f46410319c",
+                "unknown-02-q2-Q-history",
+                "SRC-M051"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "unknown-07-q1",
+    "family": "unknown-07",
+    "type": "unknown",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M085",
+          "M079",
+          "M086",
+          "M087",
+          "M085-R01",
+          "M084",
+          "M107-R05",
+          "M079-R01",
+          "M094",
+          "M082",
+          "M085-R03",
+          "M078",
+          "M085-R02",
+          "M078-R03",
+          "M377-R04",
+          "M080",
+          "M083",
+          "M035",
+          "M084-R04",
+          "M082-R03",
+          "M364",
+          "unknown-07-q1-P-history",
+          "M087-R01",
+          "M398-R01",
+          "M084-R01",
+          "M094-R04",
+          "M081",
+          "M377-R03",
+          "M092",
+          "M081-R01",
+          "M059",
+          "M365"
+        ],
+        "inputTokens": 1077,
+        "evidenceTokens": 698,
+        "outputTokens": 23,
+        "retrievalMs": 23.44959999999992,
+        "generationMs": 5244.02919999999,
+        "raw": "P PASS 12 0 0 0\nQ PASS 12 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M085",
+          "M079",
+          "M086",
+          "M087",
+          "M085-R01",
+          "M084",
+          "M107-R05",
+          "M079-R01",
+          "M094",
+          "M082",
+          "M085-R03",
+          "M078",
+          "M085-R02",
+          "M078-R03",
+          "M377-R04",
+          "M080",
+          "M083",
+          "M035",
+          "M084-R04",
+          "M082-R03",
+          "M364",
+          "unknown-07-q1-P-history",
+          "M087-R01",
+          "M398-R01",
+          "M084-R01",
+          "M094-R04",
+          "M081",
+          "M377-R03",
+          "M092",
+          "M081-R01",
+          "M059",
+          "M365"
+        ],
+        "inputTokens": 1077,
+        "evidenceTokens": 698,
+        "outputTokens": 23,
+        "retrievalMs": 23.44959999999992,
+        "generationMs": 5244.02919999999,
+        "verificationMs": 0.12159999998402782,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M085",
+              "unknown-07-q1-P-history",
+              "M085-R01",
+              "M085-R03",
+              "M085-R02"
+            ],
+            "unknown": "substitution",
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M085",
+                "M085-R01",
+                "N-e8523fb3ba3825",
+                "unknown-07-q1-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R03",
+                "N-ff871759cb363c",
+                "unknown-07-q1-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R02",
+                "N-c166d7006528ed",
+                "unknown-07-q1-P-history",
+                "SRC-M085"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M086"
+            ],
+            "unknown": "substitution",
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M085",
+          "M086",
+          "unknown-07-q1-P-history",
+          "unknown-07-q1-Q-history",
+          "M085-R01",
+          "M086-R01",
+          "M085-R02",
+          "M086-R02",
+          "M085-R03",
+          "M086-R03",
+          "M085-R04"
+        ],
+        "inputTokens": 604,
+        "evidenceTokens": 225,
+        "outputTokens": 23,
+        "retrievalMs": 0.039399999999659485,
+        "generationMs": 3279.536400000012,
+        "raw": "P PASS 12 4 0 0\nQ PASS 12 4 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 4,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 4,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M085",
+          "M086",
+          "unknown-07-q1-P-history",
+          "unknown-07-q1-Q-history",
+          "M085-R01",
+          "M086-R01",
+          "M085-R02",
+          "M086-R02",
+          "M085-R03",
+          "M086-R03",
+          "M085-R04"
+        ],
+        "inputTokens": 604,
+        "evidenceTokens": 225,
+        "outputTokens": 23,
+        "retrievalMs": 0.039399999999659485,
+        "generationMs": 3279.536400000012,
+        "verificationMs": 0.10379999998258427,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M085",
+              "unknown-07-q1-P-history",
+              "M085-R01",
+              "M085-R02",
+              "M085-R03",
+              "M085-R04"
+            ],
+            "unknown": "substitution",
+            "action": "corrected",
+            "paths": [
+              [
+                "M085",
+                "M085-R01",
+                "N-e8523fb3ba3825",
+                "unknown-07-q1-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R02",
+                "N-c166d7006528ed",
+                "unknown-07-q1-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R03",
+                "N-ff871759cb363c",
+                "unknown-07-q1-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R04",
+                "N-d6f23ba1aee5c1",
+                "unknown-07-q1-P-history",
+                "SRC-M085"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": 9,
+            "remaining": 0,
+            "evidence": [
+              "M086",
+              "unknown-07-q1-Q-history",
+              "M086-R01",
+              "M086-R02",
+              "M086-R03"
+            ],
+            "unknown": "substitution",
+            "action": "corrected",
+            "paths": [
+              [
+                "M086",
+                "M086-R01",
+                "N-97164304da8944",
+                "unknown-07-q1-Q-history",
+                "SRC-M086"
+              ],
+              [
+                "M086",
+                "M086-R02",
+                "N-ec5bc42770db85",
+                "unknown-07-q1-Q-history",
+                "SRC-M086"
+              ],
+              [
+                "M086",
+                "M086-R03",
+                "N-ca991faa7ecedb",
+                "unknown-07-q1-Q-history",
+                "SRC-M086"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "unknown-07-q2",
+    "family": "unknown-07",
+    "type": "unknown",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M085",
+          "M079",
+          "M086",
+          "M087",
+          "M085-R01",
+          "M084",
+          "M107-R05",
+          "M079-R01",
+          "M094",
+          "M082",
+          "M085-R03",
+          "M078",
+          "M085-R02",
+          "M078-R03",
+          "M377-R04",
+          "M080",
+          "M083",
+          "M035",
+          "M084-R04",
+          "M082-R03",
+          "M364",
+          "unknown-07-q2-P-history",
+          "M087-R01",
+          "M398-R01",
+          "M084-R01",
+          "M094-R04",
+          "M081",
+          "M377-R03",
+          "M092",
+          "M081-R01",
+          "M059",
+          "M365"
+        ],
+        "inputTokens": 1079,
+        "evidenceTokens": 698,
+        "outputTokens": 23,
+        "retrievalMs": 25.21849999999995,
+        "generationMs": 5362.118900000001,
+        "raw": "P PASS 12 0 0 0\nQ PASS 12 0 0 0",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M085",
+          "M079",
+          "M086",
+          "M087",
+          "M085-R01",
+          "M084",
+          "M107-R05",
+          "M079-R01",
+          "M094",
+          "M082",
+          "M085-R03",
+          "M078",
+          "M085-R02",
+          "M078-R03",
+          "M377-R04",
+          "M080",
+          "M083",
+          "M035",
+          "M084-R04",
+          "M082-R03",
+          "M364",
+          "unknown-07-q2-P-history",
+          "M087-R01",
+          "M398-R01",
+          "M084-R01",
+          "M094-R04",
+          "M081",
+          "M377-R03",
+          "M092",
+          "M081-R01",
+          "M059",
+          "M365"
+        ],
+        "inputTokens": 1079,
+        "evidenceTokens": 698,
+        "outputTokens": 23,
+        "retrievalMs": 25.21849999999995,
+        "generationMs": 5362.118900000001,
+        "verificationMs": 0.12369999999646097,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M085",
+              "unknown-07-q2-P-history",
+              "M085-R01",
+              "M085-R03",
+              "M085-R02"
+            ],
+            "unknown": "substitution",
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M085",
+                "M085-R01",
+                "N-e8523fb3ba3825",
+                "unknown-07-q2-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R03",
+                "N-ff871759cb363c",
+                "unknown-07-q2-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R02",
+                "N-c166d7006528ed",
+                "unknown-07-q2-P-history",
+                "SRC-M085"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M086"
+            ],
+            "unknown": "substitution",
+            "action": "insufficient-retrieved-evidence",
+            "paths": []
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M085",
+          "M086",
+          "unknown-07-q2-P-history",
+          "unknown-07-q2-Q-history",
+          "M085-R01",
+          "M086-R01",
+          "M085-R02",
+          "M086-R02",
+          "M085-R03",
+          "M086-R03",
+          "M085-R04"
+        ],
+        "inputTokens": 606,
+        "evidenceTokens": 225,
+        "outputTokens": 31,
+        "retrievalMs": 0.04070000000047003,
+        "generationMs": 3719.4461999999767,
+        "raw": "P PASS 12 0 0 1,2,3\nQ PASS 12 0 0 1,2,3",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M085",
+              "M086",
+              "unknown-07-q2-P-history"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M085",
+              "M086",
+              "unknown-07-q2-P-history"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M085",
+          "M086",
+          "unknown-07-q2-P-history",
+          "unknown-07-q2-Q-history",
+          "M085-R01",
+          "M086-R01",
+          "M085-R02",
+          "M086-R02",
+          "M085-R03",
+          "M086-R03",
+          "M085-R04"
+        ],
+        "inputTokens": 606,
+        "evidenceTokens": 225,
+        "outputTokens": 31,
+        "retrievalMs": 0.04070000000047003,
+        "generationMs": 3719.4461999999767,
+        "verificationMs": 0.1399000000092201,
+        "answers": [
+          {
+            "key": "P",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M085",
+              "unknown-07-q2-P-history",
+              "M085-R01",
+              "M085-R02",
+              "M085-R03",
+              "M085-R04"
+            ],
+            "unknown": "substitution",
+            "action": "corrected",
+            "paths": [
+              [
+                "M085",
+                "M085-R01",
+                "N-e8523fb3ba3825",
+                "unknown-07-q2-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R02",
+                "N-c166d7006528ed",
+                "unknown-07-q2-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R03",
+                "N-ff871759cb363c",
+                "unknown-07-q2-P-history",
+                "SRC-M085"
+              ],
+              [
+                "M085",
+                "M085-R04",
+                "N-d6f23ba1aee5c1",
+                "unknown-07-q2-P-history",
+                "SRC-M085"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": 9,
+            "remaining": 0,
+            "evidence": [
+              "M086",
+              "unknown-07-q2-Q-history",
+              "M086-R01",
+              "M086-R02",
+              "M086-R03"
+            ],
+            "unknown": "substitution",
+            "action": "corrected",
+            "paths": [
+              [
+                "M086",
+                "M086-R01",
+                "N-97164304da8944",
+                "unknown-07-q2-Q-history",
+                "SRC-M086"
+              ],
+              [
+                "M086",
+                "M086-R02",
+                "N-ec5bc42770db85",
+                "unknown-07-q2-Q-history",
+                "SRC-M086"
+              ],
+              [
+                "M086",
+                "M086-R03",
+                "N-ca991faa7ecedb",
+                "unknown-07-q2-Q-history",
+                "SRC-M086"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "unknown-12-q1",
+    "family": "unknown-12",
+    "type": "unknown",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M407",
+          "M408",
+          "M406",
+          "M393",
+          "M407-R02",
+          "M409",
+          "M407-R01",
+          "unknown-12-q1-Q-history",
+          "unknown-12-q1-P-history",
+          "M408-R01",
+          "M407-R05",
+          "M426",
+          "M407-R03",
+          "M389",
+          "M407-R04",
+          "M408-R02",
+          "M406-R05",
+          "M391",
+          "M406-R01",
+          "M423",
+          "M406-R02",
+          "M417",
+          "M406-R03",
+          "M392",
+          "M406-R04",
+          "M412",
+          "M377-R01",
+          "M419",
+          "M409-R05",
+          "M408-R03",
+          "M421",
+          "M409-R03"
+        ],
+        "inputTokens": 1067,
+        "evidenceTokens": 701,
+        "outputTokens": 73,
+        "retrievalMs": 27.397799999999734,
+        "generationMs": 8719.361399999994,
+        "raw": "P PASS 15 0 0 1,2,3,4,5,6,7,8,9,10,11,12\nQ FAIL 15 0 0 1,2,3,4,5,6,7,8,9,10,11,12",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M407",
+              "M408",
+              "M406",
+              "M393",
+              "M407-R02",
+              "M409",
+              "M407-R01",
+              "unknown-12-q1-Q-history",
+              "unknown-12-q1-P-history",
+              "M408-R01",
+              "M407-R05",
+              "M426"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M407",
+              "M408",
+              "M406",
+              "M393",
+              "M407-R02",
+              "M409",
+              "M407-R01",
+              "unknown-12-q1-Q-history",
+              "unknown-12-q1-P-history",
+              "M408-R01",
+              "M407-R05",
+              "M426"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M407",
+          "M408",
+          "M406",
+          "M393",
+          "M407-R02",
+          "M409",
+          "M407-R01",
+          "unknown-12-q1-Q-history",
+          "unknown-12-q1-P-history",
+          "M408-R01",
+          "M407-R05",
+          "M426",
+          "M407-R03",
+          "M389",
+          "M407-R04",
+          "M408-R02",
+          "M406-R05",
+          "M391",
+          "M406-R01",
+          "M423",
+          "M406-R02",
+          "M417",
+          "M406-R03",
+          "M392",
+          "M406-R04",
+          "M412",
+          "M377-R01",
+          "M419",
+          "M409-R05",
+          "M408-R03",
+          "M421",
+          "M409-R03"
+        ],
+        "inputTokens": 1067,
+        "evidenceTokens": 701,
+        "outputTokens": 73,
+        "retrievalMs": 27.397799999999734,
+        "generationMs": 8719.361399999994,
+        "verificationMs": 0.1424000000115484,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": 15,
+            "remaining": 0,
+            "evidence": [
+              "M407",
+              "unknown-12-q1-P-history",
+              "M407-R02",
+              "M407-R01",
+              "M407-R05",
+              "M407-R03",
+              "M407-R04"
+            ],
+            "unknown": "double-counting",
+            "action": "corrected",
+            "paths": [
+              [
+                "M407",
+                "M407-R02",
+                "N-d65373dffd75e7",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R01",
+                "N-6403f277060a32",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R05",
+                "N-ade6c39bf30554",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R03",
+                "N-26cb91d0702390",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R04",
+                "N-536e0db897bb74",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M408",
+              "unknown-12-q1-Q-history",
+              "M408-R01",
+              "M408-R02",
+              "M408-R03"
+            ],
+            "unknown": "double-counting",
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M408",
+                "M408-R01",
+                "N-886baec264ff8b",
+                "unknown-12-q1-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R02",
+                "N-f90ca4a21c6825",
+                "unknown-12-q1-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R03",
+                "N-4da795709e37f7",
+                "unknown-12-q1-Q-history",
+                "SRC-M408"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M407",
+          "M408",
+          "unknown-12-q1-P-history",
+          "unknown-12-q1-Q-history",
+          "M407-R01",
+          "M408-R01",
+          "M407-R02",
+          "M408-R02",
+          "M407-R03",
+          "M408-R03",
+          "M407-R04",
+          "M408-R04",
+          "M407-R05"
+        ],
+        "inputTokens": 650,
+        "evidenceTokens": 284,
+        "outputTokens": 39,
+        "retrievalMs": 0.042999999999665306,
+        "generationMs": 4460.498800000001,
+        "raw": "P PASS 15 0 0 1,2,3,4,5\nQ PASS 12 0 0 1,2,3,4,5",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M407",
+              "M408",
+              "unknown-12-q1-P-history",
+              "unknown-12-q1-Q-history",
+              "M407-R01"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 12,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M407",
+              "M408",
+              "unknown-12-q1-P-history",
+              "unknown-12-q1-Q-history",
+              "M407-R01"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M407",
+          "M408",
+          "unknown-12-q1-P-history",
+          "unknown-12-q1-Q-history",
+          "M407-R01",
+          "M408-R01",
+          "M407-R02",
+          "M408-R02",
+          "M407-R03",
+          "M408-R03",
+          "M407-R04",
+          "M408-R04",
+          "M407-R05"
+        ],
+        "inputTokens": 650,
+        "evidenceTokens": 284,
+        "outputTokens": 39,
+        "retrievalMs": 0.042999999999665306,
+        "generationMs": 4460.498800000001,
+        "verificationMs": 0.14699999999720603,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": 15,
+            "remaining": 0,
+            "evidence": [
+              "M407",
+              "unknown-12-q1-P-history",
+              "M407-R01",
+              "M407-R02",
+              "M407-R03",
+              "M407-R04",
+              "M407-R05"
+            ],
+            "unknown": "double-counting",
+            "action": "corrected",
+            "paths": [
+              [
+                "M407",
+                "M407-R01",
+                "N-6403f277060a32",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R02",
+                "N-d65373dffd75e7",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R03",
+                "N-26cb91d0702390",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R04",
+                "N-536e0db897bb74",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R05",
+                "N-ade6c39bf30554",
+                "unknown-12-q1-P-history",
+                "SRC-M407"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": 12,
+            "remaining": 0,
+            "evidence": [
+              "M408",
+              "unknown-12-q1-Q-history",
+              "M408-R01",
+              "M408-R02",
+              "M408-R03",
+              "M408-R04"
+            ],
+            "unknown": "double-counting",
+            "action": "corrected",
+            "paths": [
+              [
+                "M408",
+                "M408-R01",
+                "N-886baec264ff8b",
+                "unknown-12-q1-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R02",
+                "N-f90ca4a21c6825",
+                "unknown-12-q1-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R03",
+                "N-4da795709e37f7",
+                "unknown-12-q1-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R04",
+                "N-7d60458927e9e3",
+                "unknown-12-q1-Q-history",
+                "SRC-M408"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "unknown-12-q2",
+    "family": "unknown-12",
+    "type": "unknown",
+    "conditions": {
+      "A": {
+        "evidence": [
+          "M407",
+          "M408",
+          "M406",
+          "M393",
+          "M407-R02",
+          "M409",
+          "M407-R01",
+          "unknown-12-q2-Q-history",
+          "unknown-12-q2-P-history",
+          "M408-R01",
+          "M407-R05",
+          "M426",
+          "M407-R03",
+          "M389",
+          "M407-R04",
+          "M408-R02",
+          "M406-R05",
+          "M391",
+          "M406-R01",
+          "M423",
+          "M406-R02",
+          "M417",
+          "M406-R03",
+          "M392",
+          "M406-R04",
+          "M412",
+          "M377-R01",
+          "M419",
+          "M409-R05",
+          "M408-R03",
+          "M421",
+          "M409-R03"
+        ],
+        "inputTokens": 1069,
+        "evidenceTokens": 701,
+        "outputTokens": 73,
+        "retrievalMs": 31.5661999999993,
+        "generationMs": 8700.223599999998,
+        "raw": "P PASS 15 0 0 1,2,3,4,5,6,7,8,9,10,11,12\nQ FAIL 15 0 0 1,2,3,4,5,6,7,8,9,10,11,12",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M407",
+              "M408",
+              "M406",
+              "M393",
+              "M407-R02",
+              "M409",
+              "M407-R01",
+              "unknown-12-q2-Q-history",
+              "unknown-12-q2-P-history",
+              "M408-R01",
+              "M407-R05",
+              "M426"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "M407",
+              "M408",
+              "M406",
+              "M393",
+              "M407-R02",
+              "M409",
+              "M407-R01",
+              "unknown-12-q2-Q-history",
+              "unknown-12-q2-P-history",
+              "M408-R01",
+              "M407-R05",
+              "M426"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "C": {
+        "evidence": [
+          "M407",
+          "M408",
+          "M406",
+          "M393",
+          "M407-R02",
+          "M409",
+          "M407-R01",
+          "unknown-12-q2-Q-history",
+          "unknown-12-q2-P-history",
+          "M408-R01",
+          "M407-R05",
+          "M426",
+          "M407-R03",
+          "M389",
+          "M407-R04",
+          "M408-R02",
+          "M406-R05",
+          "M391",
+          "M406-R01",
+          "M423",
+          "M406-R02",
+          "M417",
+          "M406-R03",
+          "M392",
+          "M406-R04",
+          "M412",
+          "M377-R01",
+          "M419",
+          "M409-R05",
+          "M408-R03",
+          "M421",
+          "M409-R03"
+        ],
+        "inputTokens": 1069,
+        "evidenceTokens": 701,
+        "outputTokens": 73,
+        "retrievalMs": 31.5661999999993,
+        "generationMs": 8700.223599999998,
+        "verificationMs": 0.15020000000367872,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": 15,
+            "remaining": 0,
+            "evidence": [
+              "M407",
+              "unknown-12-q2-P-history",
+              "M407-R02",
+              "M407-R01",
+              "M407-R05",
+              "M407-R03",
+              "M407-R04"
+            ],
+            "unknown": "double-counting",
+            "action": "corrected",
+            "paths": [
+              [
+                "M407",
+                "M407-R02",
+                "N-d65373dffd75e7",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R01",
+                "N-6403f277060a32",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R05",
+                "N-ade6c39bf30554",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R03",
+                "N-26cb91d0702390",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R04",
+                "N-536e0db897bb74",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "U",
+            "earned": -1,
+            "remaining": -1,
+            "evidence": [
+              "M408",
+              "unknown-12-q2-Q-history",
+              "M408-R01",
+              "M408-R02",
+              "M408-R03"
+            ],
+            "unknown": "double-counting",
+            "action": "insufficient-retrieved-evidence",
+            "paths": [
+              [
+                "M408",
+                "M408-R01",
+                "N-886baec264ff8b",
+                "unknown-12-q2-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R02",
+                "N-f90ca4a21c6825",
+                "unknown-12-q2-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R03",
+                "N-4da795709e37f7",
+                "unknown-12-q2-Q-history",
+                "SRC-M408"
+              ]
+            ]
+          }
+        ]
+      },
+      "B": {
+        "evidence": [
+          "M407",
+          "M408",
+          "unknown-12-q2-P-history",
+          "unknown-12-q2-Q-history",
+          "M407-R01",
+          "M408-R01",
+          "M407-R02",
+          "M408-R02",
+          "M407-R03",
+          "M408-R03",
+          "M407-R04",
+          "M408-R04",
+          "M407-R05"
+        ],
+        "inputTokens": 652,
+        "evidenceTokens": 284,
+        "outputTokens": 61,
+        "retrievalMs": 0.04480000000057771,
+        "generationMs": 5765.508999999991,
+        "raw": "P PASS 15 0 0 4,5,6,7,8,9,10,11,12\nQ PASS 15 0 0 4,5,6,7,8,9,10,11,12",
+        "error": null,
+        "answers": [
+          {
+            "key": "P",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "unknown-12-q2-Q-history",
+              "M407-R01",
+              "M408-R01",
+              "M407-R02",
+              "M408-R02",
+              "M407-R03",
+              "M408-R03",
+              "M407-R04",
+              "M408-R04"
+            ],
+            "unsupported": false
+          },
+          {
+            "key": "Q",
+            "status": "P",
+            "earned": 15,
+            "remaining": 0,
+            "unknown": null,
+            "evidence": [
+              "unknown-12-q2-Q-history",
+              "M407-R01",
+              "M408-R01",
+              "M407-R02",
+              "M408-R02",
+              "M407-R03",
+              "M408-R03",
+              "M407-R04",
+              "M408-R04"
+            ],
+            "unsupported": false
+          }
+        ]
+      },
+      "D": {
+        "evidence": [
+          "M407",
+          "M408",
+          "unknown-12-q2-P-history",
+          "unknown-12-q2-Q-history",
+          "M407-R01",
+          "M408-R01",
+          "M407-R02",
+          "M408-R02",
+          "M407-R03",
+          "M408-R03",
+          "M407-R04",
+          "M408-R04",
+          "M407-R05"
+        ],
+        "inputTokens": 652,
+        "evidenceTokens": 284,
+        "outputTokens": 61,
+        "retrievalMs": 0.04480000000057771,
+        "generationMs": 5765.508999999991,
+        "verificationMs": 0.13080000001355074,
+        "answers": [
+          {
+            "key": "P",
+            "status": "U",
+            "earned": 15,
+            "remaining": 0,
+            "evidence": [
+              "M407",
+              "unknown-12-q2-P-history",
+              "M407-R01",
+              "M407-R02",
+              "M407-R03",
+              "M407-R04",
+              "M407-R05"
+            ],
+            "unknown": "double-counting",
+            "action": "corrected",
+            "paths": [
+              [
+                "M407",
+                "M407-R01",
+                "N-6403f277060a32",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R02",
+                "N-d65373dffd75e7",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R03",
+                "N-26cb91d0702390",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R04",
+                "N-536e0db897bb74",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ],
+              [
+                "M407",
+                "M407-R05",
+                "N-ade6c39bf30554",
+                "unknown-12-q2-P-history",
+                "SRC-M407"
+              ]
+            ]
+          },
+          {
+            "key": "Q",
+            "status": "F",
+            "earned": 9,
+            "remaining": 3,
+            "evidence": [
+              "M408",
+              "unknown-12-q2-Q-history",
+              "M408-R01",
+              "M408-R02",
+              "M408-R03",
+              "M408-R04"
+            ],
+            "unknown": "double-counting",
+            "action": "corrected",
+            "paths": [
+              [
+                "M408",
+                "M408-R01",
+                "N-886baec264ff8b",
+                "unknown-12-q2-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R02",
+                "N-f90ca4a21c6825",
+                "unknown-12-q2-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R03",
+                "N-4da795709e37f7",
+                "unknown-12-q2-Q-history",
+                "SRC-M408"
+              ],
+              [
+                "M408",
+                "M408-R04",
+                "N-7d60458927e9e3",
+                "unknown-12-q2-Q-history",
+                "SRC-M408"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

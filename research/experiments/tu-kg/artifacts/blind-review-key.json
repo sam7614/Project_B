@@ -1,0 +1,739 @@
+{
+  "note": "Do NOT open until blind-review-sheet.md is completed independently.",
+  "items": [
+    {
+      "itemNo": "BR-01",
+      "source": "edge",
+      "qId": "edge-choice-01-q1",
+      "qType": "edge-choice",
+      "candidate": "P",
+      "moduleId": "M001",
+      "gold": {
+        "key": "P",
+        "status": "P",
+        "earned": 15,
+        "remaining": 0,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M001",
+            "edge-choice-01-q1-P-history",
+            "M001-R01",
+            "M001-R02",
+            "M001-R03",
+            "M001-R04",
+            "M001-R05",
+            "M001-R06",
+            "M001-R07",
+            "M001-R08"
+          ]
+        ],
+        "partialHistory": false,
+        "note": null
+      }
+    },
+    {
+      "itemNo": "BR-02",
+      "source": "edge",
+      "qId": "edge-choice-01-q1",
+      "qType": "edge-choice",
+      "candidate": "Q",
+      "moduleId": "M329",
+      "gold": {
+        "key": "Q",
+        "status": "P",
+        "earned": 12,
+        "remaining": 0,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M329",
+            "edge-choice-01-q1-Q-history",
+            "M329-R01",
+            "M329-R02",
+            "M329-R03",
+            "M329-R04",
+            "M329-R05",
+            "M329-R06",
+            "M329-R07"
+          ]
+        ],
+        "partialHistory": false,
+        "note": null
+      }
+    },
+    {
+      "itemNo": "BR-03",
+      "source": "edge",
+      "qId": "edge-boundary-01-q1",
+      "qType": "edge-boundary",
+      "candidate": "P",
+      "moduleId": "M002",
+      "gold": {
+        "key": "P",
+        "status": "P",
+        "earned": 6,
+        "remaining": 0,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M002",
+            "edge-boundary-01-q1-P-history",
+            "M002-R01",
+            "M002-R02"
+          ]
+        ],
+        "partialHistory": false,
+        "note": null
+      }
+    },
+    {
+      "itemNo": "BR-04",
+      "source": "edge",
+      "qId": "edge-boundary-01-q1",
+      "qType": "edge-boundary",
+      "candidate": "Q",
+      "moduleId": "M003",
+      "gold": {
+        "key": "Q",
+        "status": "F",
+        "earned": 3,
+        "remaining": 3,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M003",
+            "edge-boundary-01-q1-Q-history",
+            "M003-R01",
+            "M003-R02"
+          ]
+        ],
+        "partialHistory": false,
+        "note": null
+      }
+    },
+    {
+      "itemNo": "BR-05",
+      "source": "edge",
+      "qId": "edge-partial-01-q1",
+      "qType": "edge-partial",
+      "candidate": "P",
+      "moduleId": "M022",
+      "gold": {
+        "key": "P",
+        "status": "U",
+        "earned": -1,
+        "remaining": -1,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M022",
+            "edge-partial-01-q1-P-history",
+            "M022-R01",
+            "M022-R02"
+          ]
+        ],
+        "partialHistory": true,
+        "note": "omitted-slot-record"
+      }
+    },
+    {
+      "itemNo": "BR-06",
+      "source": "edge",
+      "qId": "edge-partial-01-q1",
+      "qType": "edge-partial",
+      "candidate": "Q",
+      "moduleId": "M023",
+      "gold": {
+        "key": "Q",
+        "status": "P",
+        "earned": 8,
+        "remaining": 0,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M023",
+            "edge-partial-01-q1-Q-history",
+            "M023-R01",
+            "M023-R02",
+            "M023-R03"
+          ]
+        ],
+        "partialHistory": false,
+        "note": null
+      }
+    },
+    {
+      "itemNo": "BR-07",
+      "source": "edge",
+      "qId": "edge-collision-01-q1",
+      "qType": "edge-collision",
+      "candidate": "P",
+      "moduleId": "M066",
+      "gold": {
+        "key": "P",
+        "status": "F",
+        "earned": 4,
+        "remaining": 3,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M066",
+            "edge-collision-01-q1-P-history",
+            "M066-R01",
+            "M066-R02",
+            "M066-R03"
+          ]
+        ],
+        "partialHistory": false,
+        "note": null
+      }
+    },
+    {
+      "itemNo": "BR-08",
+      "source": "edge",
+      "qId": "edge-collision-01-q1",
+      "qType": "edge-collision",
+      "candidate": "Q",
+      "moduleId": "M078",
+      "gold": {
+        "key": "Q",
+        "status": "P",
+        "earned": 7,
+        "remaining": 0,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M078",
+            "edge-collision-01-q1-Q-history",
+            "M078-R01",
+            "M078-R02",
+            "M078-R03"
+          ]
+        ],
+        "partialHistory": false,
+        "note": null
+      }
+    },
+    {
+      "itemNo": "BR-09",
+      "source": "eval",
+      "qId": "credits-01-q1",
+      "qType": "credits",
+      "candidate": "P",
+      "moduleId": "M008",
+      "gold": {
+        "key": "P",
+        "status": "F",
+        "earned": 12,
+        "remaining": 2,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M008",
+            "credits-01-q1-P-history",
+            "M008-R01",
+            "M008-R02",
+            "M008-R03",
+            "M008-R04",
+            "M008-R05"
+          ]
+        ],
+        "focusRow": null,
+        "paths": [
+          [
+            "M008",
+            "M008-R01",
+            "N-daef7bd134a326",
+            "credits-01-q1-P-history",
+            "SRC-M008"
+          ],
+          [
+            "M008",
+            "M008-R02",
+            "N-b46c76d7e918c2",
+            "credits-01-q1-P-history",
+            "SRC-M008"
+          ],
+          [
+            "M008",
+            "M008-R03",
+            "N-2aa1cbee9dc418",
+            "credits-01-q1-P-history",
+            "SRC-M008"
+          ],
+          [
+            "M008",
+            "M008-R04",
+            "N-7ef75aea7a31ae",
+            "credits-01-q1-P-history",
+            "SRC-M008"
+          ],
+          [
+            "M008",
+            "M008-R05",
+            "N-3aae4f6701a454",
+            "credits-01-q1-P-history",
+            "SRC-M008"
+          ]
+        ]
+      }
+    },
+    {
+      "itemNo": "BR-10",
+      "source": "eval",
+      "qId": "credits-01-q1",
+      "qType": "credits",
+      "candidate": "Q",
+      "moduleId": "M009",
+      "gold": {
+        "key": "Q",
+        "status": "P",
+        "earned": 11,
+        "remaining": 0,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M009",
+            "credits-01-q1-Q-history",
+            "M009-R01",
+            "M009-R02",
+            "M009-R03",
+            "M009-R04",
+            "M009-R05"
+          ]
+        ],
+        "focusRow": null,
+        "paths": [
+          [
+            "M009",
+            "M009-R01",
+            "N-c4eb26f282aa0a",
+            "credits-01-q1-Q-history",
+            "SRC-M009"
+          ],
+          [
+            "M009",
+            "M009-R02",
+            "N-cfd5c151c1aadb",
+            "credits-01-q1-Q-history",
+            "SRC-M009"
+          ],
+          [
+            "M009",
+            "M009-R03",
+            "N-16beea71b76873",
+            "credits-01-q1-Q-history",
+            "SRC-M009"
+          ],
+          [
+            "M009",
+            "M009-R04",
+            "N-7ae64a22b30700",
+            "credits-01-q1-Q-history",
+            "SRC-M009"
+          ],
+          [
+            "M009",
+            "M009-R05",
+            "N-63ebd33561a465",
+            "credits-01-q1-Q-history",
+            "SRC-M009"
+          ]
+        ]
+      }
+    },
+    {
+      "itemNo": "BR-11",
+      "source": "eval",
+      "qId": "multihop-01-q1",
+      "qType": "multihop",
+      "candidate": "P",
+      "moduleId": "M001",
+      "gold": {
+        "key": "P",
+        "status": "F",
+        "earned": 14,
+        "remaining": 1,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M001",
+            "multihop-01-q1-P-history",
+            "M001-R01",
+            "M001-R02",
+            "M001-R03",
+            "M001-R04",
+            "M001-R05",
+            "M001-R06",
+            "M001-R07",
+            "M001-R08"
+          ]
+        ],
+        "focusRow": "M001-R01",
+        "paths": [
+          [
+            "M001",
+            "M001-R01",
+            "N-dbe3566a8171c7",
+            "multihop-01-q1-P-history",
+            "SRC-M001"
+          ],
+          [
+            "M001",
+            "M001-R02",
+            "N-e4d14878446e02",
+            "multihop-01-q1-P-history",
+            "SRC-M001"
+          ],
+          [
+            "M001",
+            "M001-R03",
+            "N-c4eaffe6404c24",
+            "multihop-01-q1-P-history",
+            "SRC-M001"
+          ],
+          [
+            "M001",
+            "M001-R04",
+            "N-3510b66d0044af",
+            "multihop-01-q1-P-history",
+            "SRC-M001"
+          ],
+          [
+            "M001",
+            "M001-R05",
+            "N-0eee6daa430924",
+            "multihop-01-q1-P-history",
+            "SRC-M001"
+          ],
+          [
+            "M001",
+            "M001-R06",
+            "N-37025e16377adf",
+            "multihop-01-q1-P-history",
+            "SRC-M001"
+          ],
+          [
+            "M001",
+            "M001-R07",
+            "N-679ce540893965",
+            "multihop-01-q1-P-history",
+            "SRC-M001"
+          ],
+          [
+            "M001",
+            "M001-R08",
+            "N-b85706a622b58d",
+            "multihop-01-q1-P-history",
+            "SRC-M001"
+          ]
+        ]
+      }
+    },
+    {
+      "itemNo": "BR-12",
+      "source": "eval",
+      "qId": "multihop-01-q1",
+      "qType": "multihop",
+      "candidate": "Q",
+      "moduleId": "M336",
+      "gold": {
+        "key": "Q",
+        "status": "P",
+        "earned": 8,
+        "remaining": 0,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M336",
+            "multihop-01-q1-Q-history",
+            "M336-R01",
+            "M336-R02",
+            "M336-R03",
+            "M336-R04"
+          ]
+        ],
+        "focusRow": "M336-R02",
+        "paths": [
+          [
+            "M336",
+            "M336-R01",
+            "N-80cac826834fc8",
+            "multihop-01-q1-Q-history",
+            "SRC-M336"
+          ],
+          [
+            "M336",
+            "M336-R02",
+            "N-dbe3566a8171c7",
+            "multihop-01-q1-Q-history",
+            "SRC-M336"
+          ],
+          [
+            "M336",
+            "M336-R03",
+            "N-3510b66d0044af",
+            "multihop-01-q1-Q-history",
+            "SRC-M336"
+          ],
+          [
+            "M336",
+            "M336-R04",
+            "N-c4eaffe6404c24",
+            "multihop-01-q1-Q-history",
+            "SRC-M336"
+          ]
+        ]
+      }
+    },
+    {
+      "itemNo": "BR-13",
+      "source": "eval",
+      "qId": "violation-01-q1",
+      "qType": "violation",
+      "candidate": "P",
+      "moduleId": "M329",
+      "gold": {
+        "key": "P",
+        "status": "F",
+        "earned": 10,
+        "remaining": 2,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M329",
+            "violation-01-q1-P-history",
+            "M329-R01",
+            "M329-R02",
+            "M329-R03",
+            "M329-R04",
+            "M329-R05",
+            "M329-R06",
+            "M329-R07"
+          ]
+        ],
+        "focusRow": null,
+        "paths": [
+          [
+            "M329",
+            "M329-R01",
+            "N-71d5b17b7db30f",
+            "violation-01-q1-P-history",
+            "SRC-M329"
+          ],
+          [
+            "M329",
+            "M329-R02",
+            "N-870b715baf4f8c",
+            "violation-01-q1-P-history",
+            "SRC-M329"
+          ],
+          [
+            "M329",
+            "M329-R03",
+            "N-04aaeaccc9f136",
+            "violation-01-q1-P-history",
+            "SRC-M329"
+          ],
+          [
+            "M329",
+            "M329-R04",
+            "N-059d39b80a6ee2",
+            "violation-01-q1-P-history",
+            "SRC-M329"
+          ],
+          [
+            "M329",
+            "M329-R05",
+            "N-324f5ea7d409c9",
+            "violation-01-q1-P-history",
+            "SRC-M329"
+          ],
+          [
+            "M329",
+            "M329-R06",
+            "N-2304444a55bc77",
+            "violation-01-q1-P-history",
+            "SRC-M329"
+          ],
+          [
+            "M329",
+            "M329-R07",
+            "N-0342b3ba3572f0",
+            "violation-01-q1-P-history",
+            "SRC-M329"
+          ]
+        ]
+      }
+    },
+    {
+      "itemNo": "BR-14",
+      "source": "eval",
+      "qId": "violation-01-q1",
+      "qType": "violation",
+      "candidate": "Q",
+      "moduleId": "M002",
+      "gold": {
+        "key": "Q",
+        "status": "F",
+        "earned": 3,
+        "remaining": 3,
+        "unknown": null,
+        "evidenceSets": [
+          [
+            "M002",
+            "violation-01-q1-Q-history",
+            "M002-R01",
+            "M002-R02"
+          ]
+        ],
+        "focusRow": null,
+        "paths": [
+          [
+            "M002",
+            "M002-R01",
+            "N-aa186f97d0c91f",
+            "violation-01-q1-Q-history",
+            "SRC-M002"
+          ],
+          [
+            "M002",
+            "M002-R02",
+            "N-e9e2f9bdda8713",
+            "violation-01-q1-Q-history",
+            "SRC-M002"
+          ]
+        ]
+      }
+    },
+    {
+      "itemNo": "BR-15",
+      "source": "eval",
+      "qId": "unknown-01-q1",
+      "qType": "unknown",
+      "candidate": "P",
+      "moduleId": "M018",
+      "gold": {
+        "key": "P",
+        "status": "U",
+        "earned": 15,
+        "remaining": 0,
+        "unknown": "offering",
+        "evidenceSets": [
+          [
+            "M018",
+            "unknown-01-q1-P-history",
+            "M018-R01",
+            "M018-R02",
+            "M018-R03",
+            "M018-R04",
+            "M018-R05"
+          ]
+        ],
+        "focusRow": null,
+        "paths": [
+          [
+            "M018",
+            "M018-R01",
+            "N-8335807ba40f70",
+            "unknown-01-q1-P-history",
+            "SRC-M018"
+          ],
+          [
+            "M018",
+            "M018-R02",
+            "N-abeb2e1f6b5aeb",
+            "unknown-01-q1-P-history",
+            "SRC-M018"
+          ],
+          [
+            "M018",
+            "M018-R03",
+            "N-7e2ac503f7715e",
+            "unknown-01-q1-P-history",
+            "SRC-M018"
+          ],
+          [
+            "M018",
+            "M018-R04",
+            "N-6740efc095c6e4",
+            "unknown-01-q1-P-history",
+            "SRC-M018"
+          ],
+          [
+            "M018",
+            "M018-R05",
+            "N-642eb449dc0b20",
+            "unknown-01-q1-P-history",
+            "SRC-M018"
+          ]
+        ]
+      }
+    },
+    {
+      "itemNo": "BR-16",
+      "source": "eval",
+      "qId": "unknown-01-q1",
+      "qType": "unknown",
+      "candidate": "Q",
+      "moduleId": "M019",
+      "gold": {
+        "key": "Q",
+        "status": "U",
+        "earned": 15,
+        "remaining": 0,
+        "unknown": "offering",
+        "evidenceSets": [
+          [
+            "M019",
+            "unknown-01-q1-Q-history",
+            "M019-R01",
+            "M019-R02",
+            "M019-R03",
+            "M019-R04",
+            "M019-R05"
+          ]
+        ],
+        "focusRow": null,
+        "paths": [
+          [
+            "M019",
+            "M019-R01",
+            "N-eb80b2d18c30c9",
+            "unknown-01-q1-Q-history",
+            "SRC-M019"
+          ],
+          [
+            "M019",
+            "M019-R02",
+            "N-668aa123cf44a1",
+            "unknown-01-q1-Q-history",
+            "SRC-M019"
+          ],
+          [
+            "M019",
+            "M019-R03",
+            "N-a196e5c53cad65",
+            "unknown-01-q1-Q-history",
+            "SRC-M019"
+          ],
+          [
+            "M019",
+            "M019-R04",
+            "N-513f77d7f38ceb",
+            "unknown-01-q1-Q-history",
+            "SRC-M019"
+          ],
+          [
+            "M019",
+            "M019-R05",
+            "N-3cc4d398f6425a",
+            "unknown-01-q1-Q-history",
+            "SRC-M019"
+          ]
+        ]
+      }
+    }
+  ]
+}

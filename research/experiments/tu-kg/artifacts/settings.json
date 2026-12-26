@@ -1,0 +1,26 @@
+{
+  "configId": "ae0d4d6453dab0406af537026bb4a8498892b3288e2af7d14ebe230d899c7292",
+  "top": 32,
+  "tuning": [
+    {
+      "top": 16,
+      "fullEvidence": 0.5625
+    },
+    {
+      "top": 24,
+      "fullEvidence": 0.6041666666666666
+    },
+    {
+      "top": 32,
+      "fullEvidence": 0.6458333333333334
+    }
+  ],
+  "maxEvidenceTokens": 1100,
+  "maxPromptTokens": 1500,
+  "maxNew": 96,
+  "embedId": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+  "embedRevision": "2c4055b12046f11709e9df2c122e59ffbdc2f900",
+  "genId": "onnx-community/Qwen2.5-0.5B-Instruct",
+  "genRevision": "22942cb7d7ba4cc81bb4673549ca4d4614469b5e",
+  "backend": "ONNX CPU"
+}

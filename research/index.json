@@ -266,6 +266,18 @@
       "path": "research/03-results/tu-curriculum-matching.md"
     },
     {
+      "id": "03-results-tu-kg-comparison",
+      "group": "Ⅲ. 연구 결과",
+      "title": "공개 모듈 지식그래프 및 이수 판정 비교 예비실험",
+      "path": "research/03-results/tu-kg-comparison.md"
+    },
+    {
+      "id": "03-results-tu-kg-paper-draft",
+      "group": "Ⅲ. 연구 결과",
+      "title": "모듈형 교육과정 이수 판정 논문 초안",
+      "path": "research/03-results/tu-kg-paper-draft.md"
+    },
+    {
       "id": "discussion",
       "group": "Ⅳ. 논의와 활용",
       "title": "종합 논의·한계·후속 연구",

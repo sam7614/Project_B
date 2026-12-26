@@ -1,0 +1,6561 @@
+{
+  "environment": {
+    "platform": "win32 10.0.26300",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+    "logicalCores": 16,
+    "totalMemoryGB": 31.5,
+    "nodeVersion": "v24.18.0",
+    "transformersVersion": "3.8.1",
+    "embedId": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedRevision": "2c4055b12046f11709e9df2c122e59ffbdc2f900",
+    "embedDtype": "q8",
+    "genId": "onnx-community/Qwen2.5-0.5B-Instruct",
+    "genRevision": "22942cb7d7ba4cc81bb4673549ca4d4614469b5e",
+    "genDtype": "q4",
+    "backend": "ONNX CPU",
+    "decoding": {
+      "do_sample": false,
+      "maxNewTokens": 96,
+      "logitsConstraint": "two-line grammar + token whitelist"
+    },
+    "budgets": {
+      "topK": 32,
+      "maxEvidenceTokens": 1100,
+      "maxPromptTokens": 1500
+    },
+    "hashes": {
+      "curriculumJsonSha256": "cc98698fc522dc7e10e48a572ad90c377f39ff4ce9f8818535792f99cedf6260",
+      "sourceHtmlSha256": "05fc57f5fbb8a53dcc7a795facf76420fc8233ecb88cb38f439c30c93daf24fa",
+      "originalEvalResultsSha256": "1f8f594e0bb975a50feb8466356f4cd14ff91a2ac3da6f262ac2812342416ad7",
+      "originalGraphSha256": "b13693c0b5dde676865cc18d70cd47c9d9b84bda03a8cdb08b284a07ace50307"
+    },
+    "timings": {
+      "modelLoadMs": 40339.5,
+      "vectorIndexBuildMs": 2295.7,
+      "vectorIndexFromCache": false
+    }
+  },
+  "rVsDMismatchOnEval": 0,
+  "eval96": {
+    "summary": {
+      "A": {
+        "queryJoint": {
+          "sum": 0,
+          "n": 96,
+          "pct": 0
+        },
+        "queryFullSearch": {
+          "sum": 2,
+          "n": 96,
+          "pct": 2.1
+        },
+        "queryRecallPct": 53,
+        "candidateJoint": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "statusMatch": {
+          "sum": 73,
+          "n": 192,
+          "pct": 38
+        },
+        "creditMatchAll": {
+          "sum": 20,
+          "n": 192,
+          "pct": 10.4
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 20,
+          "n": 192,
+          "pct": 10.4
+        },
+        "requiredEvidenceAll": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "exactEvidenceSet": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "zeroCite": {
+          "sum": 103,
+          "n": 192,
+          "pct": 53.6
+        },
+        "missingCite": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "extraCite": {
+          "sum": 89,
+          "n": 192,
+          "pct": 46.4
+        },
+        "falsePass": {
+          "sum": 56,
+          "n": 96,
+          "pct": 58.3
+        },
+        "falseHold": {
+          "sum": 27,
+          "n": 60,
+          "pct": 45
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownStatusOnly": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownAssertion": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 32,
+          "mean": 32,
+          "max": 32,
+          "atCap32": 96
+        },
+        "cost": {
+          "inputTokensMean": 1094.47,
+          "evidenceTokensMean": 711.14,
+          "outputTokensMean": 40.31,
+          "retrievalMsMean": 25.76,
+          "generationMsMean": 6691.99,
+          "verificationMsMean": 0,
+          "poolSizeMean": 1171
+        }
+      },
+      "B": {
+        "queryJoint": {
+          "sum": 0,
+          "n": 96,
+          "pct": 0
+        },
+        "queryFullSearch": {
+          "sum": 96,
+          "n": 96,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "statusMatch": {
+          "sum": 60,
+          "n": 192,
+          "pct": 31.3
+        },
+        "creditMatchAll": {
+          "sum": 43,
+          "n": 192,
+          "pct": 22.4
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 43,
+          "n": 192,
+          "pct": 22.4
+        },
+        "requiredEvidenceAll": {
+          "sum": 2,
+          "n": 192,
+          "pct": 1
+        },
+        "exactEvidenceSet": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "zeroCite": {
+          "sum": 72,
+          "n": 192,
+          "pct": 37.5
+        },
+        "missingCite": {
+          "sum": 190,
+          "n": 192,
+          "pct": 99
+        },
+        "extraCite": {
+          "sum": 120,
+          "n": 192,
+          "pct": 62.5
+        },
+        "falsePass": {
+          "sum": 93,
+          "n": 96,
+          "pct": 96.9
+        },
+        "falseHold": {
+          "sum": 3,
+          "n": 60,
+          "pct": 5
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownStatusOnly": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownAssertion": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 11.77,
+          "max": 16,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 633.98,
+          "evidenceTokensMean": 250.65,
+          "outputTokensMean": 33.05,
+          "retrievalMsMean": 0.06,
+          "generationMsMean": 4162.49,
+          "verificationMsMean": 0,
+          "poolSizeMean": null
+        }
+      },
+      "C": {
+        "queryJoint": {
+          "sum": 2,
+          "n": 96,
+          "pct": 2.1
+        },
+        "queryFullSearch": {
+          "sum": 2,
+          "n": 96,
+          "pct": 2.1
+        },
+        "queryRecallPct": 53,
+        "candidateJoint": {
+          "sum": 31,
+          "n": 192,
+          "pct": 16.1
+        },
+        "statusMatch": {
+          "sum": 61,
+          "n": 192,
+          "pct": 31.8
+        },
+        "creditMatchAll": {
+          "sum": 31,
+          "n": 192,
+          "pct": 16.1
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 31,
+          "n": 31,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 31,
+          "n": 192,
+          "pct": 16.1
+        },
+        "exactEvidenceSet": {
+          "sum": 31,
+          "n": 192,
+          "pct": 16.1
+        },
+        "zeroCite": {
+          "sum": 18,
+          "n": 192,
+          "pct": 9.4
+        },
+        "missingCite": {
+          "sum": 161,
+          "n": 192,
+          "pct": 83.9
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 96,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 50,
+          "n": 60,
+          "pct": 83.3
+        },
+        "unknownCorrect": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "unknownStatusOnly": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 32,
+          "mean": 32,
+          "max": 32,
+          "atCap32": 96
+        },
+        "cost": {
+          "inputTokensMean": 1094.47,
+          "evidenceTokensMean": 711.14,
+          "outputTokensMean": 40.31,
+          "retrievalMsMean": 25.76,
+          "generationMsMean": 6691.99,
+          "verificationMsMean": 0.14,
+          "poolSizeMean": 1171
+        }
+      },
+      "D": {
+        "queryJoint": {
+          "sum": 96,
+          "n": 96,
+          "pct": 100
+        },
+        "queryFullSearch": {
+          "sum": 96,
+          "n": 96,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "statusMatch": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "creditMatchAll": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "exactEvidenceSet": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "zeroCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "missingCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 96,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 60,
+          "pct": 0
+        },
+        "unknownCorrect": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "unknownStatusOnly": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 11.77,
+          "max": 16,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 633.98,
+          "evidenceTokensMean": 250.65,
+          "outputTokensMean": 33.05,
+          "retrievalMsMean": 0.06,
+          "generationMsMean": 4162.49,
+          "verificationMsMean": 0.14,
+          "poolSizeMean": null
+        }
+      },
+      "R": {
+        "queryJoint": {
+          "sum": 96,
+          "n": 96,
+          "pct": 100
+        },
+        "queryFullSearch": {
+          "sum": 96,
+          "n": 96,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "statusMatch": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "creditMatchAll": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "exactEvidenceSet": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "zeroCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "missingCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 96,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 60,
+          "pct": 0
+        },
+        "unknownCorrect": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "unknownStatusOnly": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 11.77,
+          "max": 16,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 0,
+          "evidenceTokensMean": 250.65,
+          "outputTokensMean": 0,
+          "retrievalMsMean": 2.21,
+          "generationMsMean": 0,
+          "verificationMsMean": 0.05,
+          "poolSizeMean": 5.89
+        }
+      },
+      "E": {
+        "queryJoint": {
+          "sum": 0,
+          "n": 96,
+          "pct": 0
+        },
+        "queryFullSearch": {
+          "sum": 96,
+          "n": 96,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "statusMatch": {
+          "sum": 60,
+          "n": 192,
+          "pct": 31.3
+        },
+        "creditMatchAll": {
+          "sum": 48,
+          "n": 192,
+          "pct": 25
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 48,
+          "n": 192,
+          "pct": 25
+        },
+        "requiredEvidenceAll": {
+          "sum": 26,
+          "n": 192,
+          "pct": 13.5
+        },
+        "exactEvidenceSet": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "zeroCite": {
+          "sum": 70,
+          "n": 192,
+          "pct": 36.5
+        },
+        "missingCite": {
+          "sum": 166,
+          "n": 192,
+          "pct": 86.5
+        },
+        "extraCite": {
+          "sum": 122,
+          "n": 192,
+          "pct": 63.5
+        },
+        "falsePass": {
+          "sum": 91,
+          "n": 96,
+          "pct": 94.8
+        },
+        "falseHold": {
+          "sum": 5,
+          "n": 60,
+          "pct": 8.3
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownStatusOnly": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownAssertion": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 11.77,
+          "max": 16,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 634.08,
+          "evidenceTokensMean": 250.65,
+          "outputTokensMean": 38.88,
+          "retrievalMsMean": 18.45,
+          "generationMsMean": 4201.49,
+          "verificationMsMean": 0,
+          "poolSizeMean": 5.89
+        }
+      },
+      "F": {
+        "queryJoint": {
+          "sum": 96,
+          "n": 96,
+          "pct": 100
+        },
+        "queryFullSearch": {
+          "sum": 96,
+          "n": 96,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "statusMatch": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "creditMatchAll": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "exactEvidenceSet": {
+          "sum": 192,
+          "n": 192,
+          "pct": 100
+        },
+        "zeroCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "missingCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 96,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 60,
+          "pct": 0
+        },
+        "unknownCorrect": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "unknownStatusOnly": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 192,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 11.77,
+          "max": 16,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 634.08,
+          "evidenceTokensMean": 250.65,
+          "outputTokensMean": 38.88,
+          "retrievalMsMean": 18.45,
+          "generationMsMean": 4201.49,
+          "verificationMsMean": 0.08,
+          "poolSizeMean": 5.89
+        }
+      }
+    },
+    "byType": {
+      "credits": {
+        "A": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryRecallPct": 55,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 25,
+            "n": 48,
+            "pct": 52.1
+          },
+          "creditMatchAll": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 20,
+            "n": 48,
+            "pct": 41.7
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 28,
+            "n": 48,
+            "pct": 58.3
+          },
+          "falsePass": {
+            "sum": 11,
+            "n": 24,
+            "pct": 45.8
+          },
+          "falseHold": {
+            "sum": 12,
+            "n": 24,
+            "pct": 50
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 32,
+            "mean": 32,
+            "max": 32,
+            "atCap32": 24
+          },
+          "cost": {
+            "inputTokensMean": 1087.58,
+            "evidenceTokensMean": 709.75,
+            "outputTokensMean": 46.13,
+            "retrievalMsMean": 24.48,
+            "generationMsMean": 7027.34,
+            "verificationMsMean": 0,
+            "poolSizeMean": 1171
+          }
+        },
+        "B": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 24,
+            "n": 48,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 10,
+            "n": 48,
+            "pct": 20.8
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 10,
+            "n": 48,
+            "pct": 20.8
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 26,
+            "n": 48,
+            "pct": 54.2
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 22,
+            "n": 48,
+            "pct": 45.8
+          },
+          "falsePass": {
+            "sum": 23,
+            "n": 24,
+            "pct": 95.8
+          },
+          "falseHold": {
+            "sum": 1,
+            "n": 24,
+            "pct": 4.2
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 625.25,
+            "evidenceTokensMean": 247.42,
+            "outputTokensMean": 28.96,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 3844.47,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "C": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryRecallPct": 55,
+          "candidateJoint": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "statusMatch": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "creditMatchAll": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 8,
+            "n": 8,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "exactEvidenceSet": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "zeroCite": {
+            "sum": 2,
+            "n": 48,
+            "pct": 4.2
+          },
+          "missingCite": {
+            "sum": 40,
+            "n": 48,
+            "pct": 83.3
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 20,
+            "n": 24,
+            "pct": 83.3
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 32,
+            "mean": 32,
+            "max": 32,
+            "atCap32": 24
+          },
+          "cost": {
+            "inputTokensMean": 1087.58,
+            "evidenceTokensMean": 709.75,
+            "outputTokensMean": 46.13,
+            "retrievalMsMean": 24.48,
+            "generationMsMean": 7027.34,
+            "verificationMsMean": 0.14,
+            "poolSizeMean": 1171
+          }
+        },
+        "D": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 625.25,
+            "evidenceTokensMean": 247.42,
+            "outputTokensMean": 28.96,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 3844.47,
+            "verificationMsMean": 0.13,
+            "poolSizeMean": null
+          }
+        },
+        "R": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 0,
+            "evidenceTokensMean": 247.42,
+            "outputTokensMean": 0,
+            "retrievalMsMean": 2.07,
+            "generationMsMean": 0,
+            "verificationMsMean": 0.04,
+            "poolSizeMean": 5.79
+          }
+        },
+        "E": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 24,
+            "n": 48,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 10,
+            "n": 48,
+            "pct": 20.8
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 10,
+            "n": 48,
+            "pct": 20.8
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 24,
+            "n": 48,
+            "pct": 50
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 24,
+            "n": 48,
+            "pct": 50
+          },
+          "falsePass": {
+            "sum": 23,
+            "n": 24,
+            "pct": 95.8
+          },
+          "falseHold": {
+            "sum": 1,
+            "n": 24,
+            "pct": 4.2
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 625.5,
+            "evidenceTokensMean": 247.42,
+            "outputTokensMean": 31,
+            "retrievalMsMean": 18.05,
+            "generationMsMean": 3781.71,
+            "verificationMsMean": 0,
+            "poolSizeMean": 5.79
+          }
+        },
+        "F": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 625.5,
+            "evidenceTokensMean": 247.42,
+            "outputTokensMean": 31,
+            "retrievalMsMean": 18.05,
+            "generationMsMean": 3781.71,
+            "verificationMsMean": 0.05,
+            "poolSizeMean": 5.79
+          }
+        }
+      },
+      "multihop": {
+        "A": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 2,
+            "n": 24,
+            "pct": 8.3
+          },
+          "queryRecallPct": 62,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 23,
+            "n": 48,
+            "pct": 47.9
+          },
+          "creditMatchAll": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 22,
+            "n": 48,
+            "pct": 45.8
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 26,
+            "n": 48,
+            "pct": 54.2
+          },
+          "falsePass": {
+            "sum": 17,
+            "n": 24,
+            "pct": 70.8
+          },
+          "falseHold": {
+            "sum": 8,
+            "n": 24,
+            "pct": 33.3
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 32,
+            "mean": 32,
+            "max": 32,
+            "atCap32": 24
+          },
+          "cost": {
+            "inputTokensMean": 1088.08,
+            "evidenceTokensMean": 690.17,
+            "outputTokensMean": 43.13,
+            "retrievalMsMean": 27.33,
+            "generationMsMean": 6973.58,
+            "verificationMsMean": 0,
+            "poolSizeMean": 1171
+          }
+        },
+        "B": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 24,
+            "n": 48,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 10,
+            "n": 48,
+            "pct": 20.8
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 10,
+            "n": 48,
+            "pct": 20.8
+          },
+          "requiredEvidenceAll": {
+            "sum": 2,
+            "n": 48,
+            "pct": 4.2
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 12,
+            "n": 48,
+            "pct": 25
+          },
+          "missingCite": {
+            "sum": 46,
+            "n": 48,
+            "pct": 95.8
+          },
+          "extraCite": {
+            "sum": 36,
+            "n": 48,
+            "pct": 75
+          },
+          "falsePass": {
+            "sum": 22,
+            "n": 24,
+            "pct": 91.7
+          },
+          "falseHold": {
+            "sum": 2,
+            "n": 24,
+            "pct": 8.3
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 12.17,
+            "max": 16,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 646.33,
+            "evidenceTokensMean": 248.42,
+            "outputTokensMean": 37.63,
+            "retrievalMsMean": 0.07,
+            "generationMsMean": 4621.37,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "C": {
+          "queryJoint": {
+            "sum": 2,
+            "n": 24,
+            "pct": 8.3
+          },
+          "queryFullSearch": {
+            "sum": 2,
+            "n": 24,
+            "pct": 8.3
+          },
+          "queryRecallPct": 62,
+          "candidateJoint": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "statusMatch": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "creditMatchAll": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 8,
+            "n": 8,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "exactEvidenceSet": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 40,
+            "n": 48,
+            "pct": 83.3
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 20,
+            "n": 24,
+            "pct": 83.3
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 32,
+            "mean": 32,
+            "max": 32,
+            "atCap32": 24
+          },
+          "cost": {
+            "inputTokensMean": 1088.08,
+            "evidenceTokensMean": 690.17,
+            "outputTokensMean": 43.13,
+            "retrievalMsMean": 27.33,
+            "generationMsMean": 6973.58,
+            "verificationMsMean": 0.15,
+            "poolSizeMean": 1171
+          }
+        },
+        "D": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 12.17,
+            "max": 16,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 646.33,
+            "evidenceTokensMean": 248.42,
+            "outputTokensMean": 37.63,
+            "retrievalMsMean": 0.07,
+            "generationMsMean": 4621.37,
+            "verificationMsMean": 0.16,
+            "poolSizeMean": null
+          }
+        },
+        "R": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 12.17,
+            "max": 16,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 0,
+            "evidenceTokensMean": 248.42,
+            "outputTokensMean": 0,
+            "retrievalMsMean": 1.76,
+            "generationMsMean": 0,
+            "verificationMsMean": 0.06,
+            "poolSizeMean": 6.08
+          }
+        },
+        "E": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 24,
+            "n": 48,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 48,
+            "pct": 25
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 48,
+            "pct": 25
+          },
+          "requiredEvidenceAll": {
+            "sum": 19,
+            "n": 48,
+            "pct": 39.6
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 14,
+            "n": 48,
+            "pct": 29.2
+          },
+          "missingCite": {
+            "sum": 29,
+            "n": 48,
+            "pct": 60.4
+          },
+          "extraCite": {
+            "sum": 34,
+            "n": 48,
+            "pct": 70.8
+          },
+          "falsePass": {
+            "sum": 21,
+            "n": 24,
+            "pct": 87.5
+          },
+          "falseHold": {
+            "sum": 3,
+            "n": 24,
+            "pct": 12.5
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 12.17,
+            "max": 16,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 646.33,
+            "evidenceTokensMean": 248.42,
+            "outputTokensMean": 50.38,
+            "retrievalMsMean": 17.87,
+            "generationMsMean": 4738.03,
+            "verificationMsMean": 0,
+            "poolSizeMean": 6.08
+          }
+        },
+        "F": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 12.17,
+            "max": 16,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 646.33,
+            "evidenceTokensMean": 248.42,
+            "outputTokensMean": 50.38,
+            "retrievalMsMean": 17.87,
+            "generationMsMean": 4738.03,
+            "verificationMsMean": 0.14,
+            "poolSizeMean": 6.08
+          }
+        }
+      },
+      "violation": {
+        "A": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryRecallPct": 42,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 20,
+            "n": 48,
+            "pct": 41.7
+          },
+          "creditMatchAll": {
+            "sum": 2,
+            "n": 48,
+            "pct": 4.2
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 2,
+            "n": 48,
+            "pct": 4.2
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 25,
+            "n": 48,
+            "pct": 52.1
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 23,
+            "n": 48,
+            "pct": 47.9
+          },
+          "falsePass": {
+            "sum": 21,
+            "n": 36,
+            "pct": 58.3
+          },
+          "falseHold": {
+            "sum": 7,
+            "n": 12,
+            "pct": 58.3
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 32,
+            "mean": 32,
+            "max": 32,
+            "atCap32": 24
+          },
+          "cost": {
+            "inputTokensMean": 1118.04,
+            "evidenceTokensMean": 738.21,
+            "outputTokensMean": 38,
+            "retrievalMsMean": 26.09,
+            "generationMsMean": 6528.12,
+            "verificationMsMean": 0,
+            "poolSizeMean": 1171
+          }
+        },
+        "B": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 48,
+            "pct": 25
+          },
+          "creditMatchAll": {
+            "sum": 4,
+            "n": 48,
+            "pct": 8.3
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 4,
+            "n": 48,
+            "pct": 8.3
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 16,
+            "n": 48,
+            "pct": 33.3
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 32,
+            "n": 48,
+            "pct": 66.7
+          },
+          "falsePass": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.75,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 642.67,
+            "evidenceTokensMean": 262.83,
+            "outputTokensMean": 33.42,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 4121.82,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "C": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryRecallPct": 42,
+          "candidateJoint": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "statusMatch": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "creditMatchAll": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 7,
+            "n": 7,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "exactEvidenceSet": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "zeroCite": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "missingCite": {
+            "sum": 41,
+            "n": 48,
+            "pct": 85.4
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 10,
+            "n": 12,
+            "pct": 83.3
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 32,
+            "mean": 32,
+            "max": 32,
+            "atCap32": 24
+          },
+          "cost": {
+            "inputTokensMean": 1118.04,
+            "evidenceTokensMean": 738.21,
+            "outputTokensMean": 38,
+            "retrievalMsMean": 26.09,
+            "generationMsMean": 6528.12,
+            "verificationMsMean": 0.14,
+            "poolSizeMean": 1171
+          }
+        },
+        "D": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.75,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 642.67,
+            "evidenceTokensMean": 262.83,
+            "outputTokensMean": 33.42,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 4121.82,
+            "verificationMsMean": 0.15,
+            "poolSizeMean": null
+          }
+        },
+        "R": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.75,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 0,
+            "evidenceTokensMean": 262.83,
+            "outputTokensMean": 0,
+            "retrievalMsMean": 2.58,
+            "generationMsMean": 0,
+            "verificationMsMean": 0.06,
+            "poolSizeMean": 5.88
+          }
+        },
+        "E": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 48,
+            "pct": 25
+          },
+          "creditMatchAll": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "requiredEvidenceAll": {
+            "sum": 7,
+            "n": 48,
+            "pct": 14.6
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 14,
+            "n": 48,
+            "pct": 29.2
+          },
+          "missingCite": {
+            "sum": 41,
+            "n": 48,
+            "pct": 85.4
+          },
+          "extraCite": {
+            "sum": 34,
+            "n": 48,
+            "pct": 70.8
+          },
+          "falsePass": {
+            "sum": 35,
+            "n": 36,
+            "pct": 97.2
+          },
+          "falseHold": {
+            "sum": 1,
+            "n": 12,
+            "pct": 8.3
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.75,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 642.75,
+            "evidenceTokensMean": 262.83,
+            "outputTokensMean": 41.54,
+            "retrievalMsMean": 19.27,
+            "generationMsMean": 4375.03,
+            "verificationMsMean": 0,
+            "poolSizeMean": 5.88
+          }
+        },
+        "F": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.75,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 642.75,
+            "evidenceTokensMean": 262.83,
+            "outputTokensMean": 41.54,
+            "retrievalMsMean": 19.27,
+            "generationMsMean": 4375.03,
+            "verificationMsMean": 0.06,
+            "poolSizeMean": 5.88
+          }
+        }
+      },
+      "unknown": {
+        "A": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryRecallPct": 53,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 5,
+            "n": 48,
+            "pct": 10.4
+          },
+          "creditMatchAll": {
+            "sum": 4,
+            "n": 48,
+            "pct": 8.3
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 4,
+            "n": 48,
+            "pct": 8.3
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 36,
+            "n": 48,
+            "pct": 75
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 12,
+            "n": 48,
+            "pct": 25
+          },
+          "falsePass": {
+            "sum": 7,
+            "n": 12,
+            "pct": 58.3
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "unknownAssertion": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 32,
+            "mean": 32,
+            "max": 32,
+            "atCap32": 24
+          },
+          "cost": {
+            "inputTokensMean": 1084.17,
+            "evidenceTokensMean": 706.42,
+            "outputTokensMean": 34,
+            "retrievalMsMean": 25.13,
+            "generationMsMean": 6238.92,
+            "verificationMsMean": 0,
+            "poolSizeMean": 1171
+          }
+        },
+        "B": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "creditMatchAll": {
+            "sum": 19,
+            "n": 48,
+            "pct": 39.6
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 19,
+            "n": 48,
+            "pct": 39.6
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 18,
+            "n": 48,
+            "pct": 37.5
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 30,
+            "n": 48,
+            "pct": 62.5
+          },
+          "falsePass": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "unknownAssertion": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 621.67,
+            "evidenceTokensMean": 243.92,
+            "outputTokensMean": 32.21,
+            "retrievalMsMean": 0.05,
+            "generationMsMean": 4062.32,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "C": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryRecallPct": 53,
+          "candidateJoint": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "statusMatch": {
+            "sum": 38,
+            "n": 48,
+            "pct": 79.2
+          },
+          "creditMatchAll": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 8,
+            "n": 8,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "exactEvidenceSet": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "zeroCite": {
+            "sum": 8,
+            "n": 48,
+            "pct": 16.7
+          },
+          "missingCite": {
+            "sum": 40,
+            "n": 48,
+            "pct": 83.3
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownCorrect": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "unknownStatusOnly": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 32,
+            "mean": 32,
+            "max": 32,
+            "atCap32": 24
+          },
+          "cost": {
+            "inputTokensMean": 1084.17,
+            "evidenceTokensMean": 706.42,
+            "outputTokensMean": 34,
+            "retrievalMsMean": 25.13,
+            "generationMsMean": 6238.92,
+            "verificationMsMean": 0.14,
+            "poolSizeMean": 1171
+          }
+        },
+        "D": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownCorrect": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "unknownStatusOnly": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 621.67,
+            "evidenceTokensMean": 243.92,
+            "outputTokensMean": 32.21,
+            "retrievalMsMean": 0.05,
+            "generationMsMean": 4062.32,
+            "verificationMsMean": 0.11,
+            "poolSizeMean": null
+          }
+        },
+        "R": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownCorrect": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "unknownStatusOnly": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 0,
+            "evidenceTokensMean": 243.92,
+            "outputTokensMean": 0,
+            "retrievalMsMean": 2.44,
+            "generationMsMean": 0,
+            "verificationMsMean": 0.05,
+            "poolSizeMean": 5.79
+          }
+        },
+        "E": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 24,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "creditMatchAll": {
+            "sum": 19,
+            "n": 48,
+            "pct": 39.6
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 19,
+            "n": 48,
+            "pct": 39.6
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 18,
+            "n": 48,
+            "pct": 37.5
+          },
+          "missingCite": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 30,
+            "n": 48,
+            "pct": 62.5
+          },
+          "falsePass": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "unknownAssertion": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 621.75,
+            "evidenceTokensMean": 243.92,
+            "outputTokensMean": 32.58,
+            "retrievalMsMean": 18.6,
+            "generationMsMean": 3911.2,
+            "verificationMsMean": 0,
+            "poolSizeMean": 5.79
+          }
+        },
+        "F": {
+          "queryJoint": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 24,
+            "n": 24,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 48,
+            "n": 48,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownCorrect": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "unknownStatusOnly": {
+            "sum": 36,
+            "n": 36,
+            "pct": 100
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 36,
+            "pct": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 48,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 11.58,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 621.75,
+            "evidenceTokensMean": 243.92,
+            "outputTokensMean": 32.58,
+            "retrievalMsMean": 18.6,
+            "generationMsMean": 3911.2,
+            "verificationMsMean": 0.07,
+            "poolSizeMean": 5.79
+          }
+        }
+      }
+    }
+  },
+  "edge24": {
+    "summary": {
+      "B": {
+        "queryJoint": {
+          "sum": 0,
+          "n": 24,
+          "pct": 0
+        },
+        "queryFullSearch": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "statusMatch": {
+          "sum": 27,
+          "n": 48,
+          "pct": 56.3
+        },
+        "creditMatchAll": {
+          "sum": 15,
+          "n": 48,
+          "pct": 31.3
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 15,
+          "n": 48,
+          "pct": 31.3
+        },
+        "requiredEvidenceAll": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "exactEvidenceSet": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "zeroCite": {
+          "sum": 36,
+          "n": 48,
+          "pct": 75
+        },
+        "missingCite": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "extraCite": {
+          "sum": 12,
+          "n": 48,
+          "pct": 25
+        },
+        "falsePass": {
+          "sum": 12,
+          "n": 15,
+          "pct": 80
+        },
+        "falseHold": {
+          "sum": 3,
+          "n": 27,
+          "pct": 11.1
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 6,
+          "pct": 0
+        },
+        "unknownStatusOnly": {
+          "sum": 0,
+          "n": 6,
+          "pct": 0
+        },
+        "unknownAssertion": {
+          "sum": 6,
+          "n": 6,
+          "pct": 100
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 12.92,
+          "max": 19,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 681.5,
+          "evidenceTokensMean": 294,
+          "outputTokensMean": 25.25,
+          "retrievalMsMean": 0.05,
+          "generationMsMean": 3777.3,
+          "verificationMsMean": 0,
+          "poolSizeMean": null
+        }
+      },
+      "D": {
+        "queryJoint": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryFullSearch": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "statusMatch": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "creditMatchAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 42,
+          "n": 42,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "exactEvidenceSet": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "zeroCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "missingCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 15,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 27,
+          "pct": 0
+        },
+        "unknownCorrect": {
+          "sum": 6,
+          "n": 6,
+          "pct": 100
+        },
+        "unknownStatusOnly": {
+          "sum": 6,
+          "n": 6,
+          "pct": 100
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 6,
+          "pct": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 12.92,
+          "max": 19,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 681.5,
+          "evidenceTokensMean": 294,
+          "outputTokensMean": 25.25,
+          "retrievalMsMean": 0.05,
+          "generationMsMean": 3777.3,
+          "verificationMsMean": 0.2,
+          "poolSizeMean": null
+        }
+      },
+      "R": {
+        "queryJoint": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryFullSearch": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "statusMatch": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "creditMatchAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 42,
+          "n": 42,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "exactEvidenceSet": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "zeroCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "missingCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 15,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 27,
+          "pct": 0
+        },
+        "unknownCorrect": {
+          "sum": 6,
+          "n": 6,
+          "pct": 100
+        },
+        "unknownStatusOnly": {
+          "sum": 6,
+          "n": 6,
+          "pct": 100
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 6,
+          "pct": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 12.92,
+          "max": 19,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 0,
+          "evidenceTokensMean": 294,
+          "outputTokensMean": 0,
+          "retrievalMsMean": 0.05,
+          "generationMsMean": 0,
+          "verificationMsMean": 0.2,
+          "poolSizeMean": null
+        }
+      },
+      "E": {
+        "queryJoint": {
+          "sum": 0,
+          "n": 24,
+          "pct": 0
+        },
+        "queryFullSearch": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "statusMatch": {
+          "sum": 27,
+          "n": 48,
+          "pct": 56.3
+        },
+        "creditMatchAll": {
+          "sum": 10,
+          "n": 48,
+          "pct": 20.8
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 10,
+          "n": 48,
+          "pct": 20.8
+        },
+        "requiredEvidenceAll": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "exactEvidenceSet": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "zeroCite": {
+          "sum": 38,
+          "n": 48,
+          "pct": 79.2
+        },
+        "missingCite": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "extraCite": {
+          "sum": 10,
+          "n": 48,
+          "pct": 20.8
+        },
+        "falsePass": {
+          "sum": 13,
+          "n": 15,
+          "pct": 86.7
+        },
+        "falseHold": {
+          "sum": 2,
+          "n": 27,
+          "pct": 7.4
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 6,
+          "pct": 0
+        },
+        "unknownStatusOnly": {
+          "sum": 0,
+          "n": 6,
+          "pct": 0
+        },
+        "unknownAssertion": {
+          "sum": 6,
+          "n": 6,
+          "pct": 100
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 12.92,
+          "max": 19,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 681.5,
+          "evidenceTokensMean": 294,
+          "outputTokensMean": 25.92,
+          "retrievalMsMean": 20.54,
+          "generationMsMean": 3817.18,
+          "verificationMsMean": 0,
+          "poolSizeMean": null
+        }
+      },
+      "F": {
+        "queryJoint": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryFullSearch": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "statusMatch": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "creditMatchAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 42,
+          "n": 42,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "exactEvidenceSet": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "zeroCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "missingCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 15,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 27,
+          "pct": 0
+        },
+        "unknownCorrect": {
+          "sum": 6,
+          "n": 6,
+          "pct": 100
+        },
+        "unknownStatusOnly": {
+          "sum": 6,
+          "n": 6,
+          "pct": 100
+        },
+        "unknownAssertion": {
+          "sum": 0,
+          "n": 6,
+          "pct": 0
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 8,
+          "mean": 12.92,
+          "max": 19,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 681.5,
+          "evidenceTokensMean": 294,
+          "outputTokensMean": 25.92,
+          "retrievalMsMean": 20.54,
+          "generationMsMean": 3817.18,
+          "verificationMsMean": 0.18,
+          "poolSizeMean": null
+        }
+      }
+    },
+    "byType": {
+      "edge-choice": {
+        "B": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 9,
+            "n": 12,
+            "pct": 75
+          },
+          "creditMatchAll": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 8,
+            "n": 12,
+            "pct": 66.7
+          },
+          "missingCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 4,
+            "n": 12,
+            "pct": 33.3
+          },
+          "falsePass": {
+            "sum": 3,
+            "n": 3,
+            "pct": 100
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 9,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 17,
+            "mean": 18,
+            "max": 19,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 874.33,
+            "evidenceTokensMean": 483.67,
+            "outputTokensMean": 27.33,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 4707.77,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "D": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 3,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 9,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 17,
+            "mean": 18,
+            "max": 19,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 874.33,
+            "evidenceTokensMean": 483.67,
+            "outputTokensMean": 27.33,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 4707.77,
+            "verificationMsMean": 0.27,
+            "poolSizeMean": null
+          }
+        },
+        "R": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 3,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 9,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 17,
+            "mean": 18,
+            "max": 19,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 0,
+            "evidenceTokensMean": 483.67,
+            "outputTokensMean": 0,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 0,
+            "verificationMsMean": 0.27,
+            "poolSizeMean": null
+          }
+        },
+        "E": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 9,
+            "n": 12,
+            "pct": 75
+          },
+          "creditMatchAll": {
+            "sum": 1,
+            "n": 12,
+            "pct": 8.3
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 1,
+            "n": 12,
+            "pct": 8.3
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "missingCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 3,
+            "n": 3,
+            "pct": 100
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 9,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 17,
+            "mean": 18,
+            "max": 19,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 874.33,
+            "evidenceTokensMean": 483.67,
+            "outputTokensMean": 21.33,
+            "retrievalMsMean": 24.28,
+            "generationMsMean": 4328.84,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "F": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 3,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 9,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 17,
+            "mean": 18,
+            "max": 19,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 874.33,
+            "evidenceTokensMean": 483.67,
+            "outputTokensMean": 21.33,
+            "retrievalMsMean": 24.28,
+            "generationMsMean": 4328.84,
+            "verificationMsMean": 0.25,
+            "poolSizeMean": null
+          }
+        }
+      },
+      "edge-boundary": {
+        "B": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 3,
+            "n": 12,
+            "pct": 25
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 3,
+            "n": 12,
+            "pct": 25
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "missingCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "falsePass": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.33,
+            "max": 13,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 619,
+            "evidenceTokensMean": 242,
+            "outputTokensMean": 29,
+            "retrievalMsMean": 0.05,
+            "generationMsMean": 3802.43,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "D": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.33,
+            "max": 13,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 619,
+            "evidenceTokensMean": 242,
+            "outputTokensMean": 29,
+            "retrievalMsMean": 0.05,
+            "generationMsMean": 3802.43,
+            "verificationMsMean": 0.21,
+            "poolSizeMean": null
+          }
+        },
+        "R": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.33,
+            "max": 13,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 0,
+            "evidenceTokensMean": 242,
+            "outputTokensMean": 0,
+            "retrievalMsMean": 0.05,
+            "generationMsMean": 0,
+            "verificationMsMean": 0.21,
+            "poolSizeMean": null
+          }
+        },
+        "E": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 4,
+            "n": 12,
+            "pct": 33.3
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 4,
+            "n": 12,
+            "pct": 33.3
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 8,
+            "n": 12,
+            "pct": 66.7
+          },
+          "missingCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 4,
+            "n": 12,
+            "pct": 33.3
+          },
+          "falsePass": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.33,
+            "max": 13,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 619,
+            "evidenceTokensMean": 242,
+            "outputTokensMean": 29,
+            "retrievalMsMean": 17.69,
+            "generationMsMean": 3800.87,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "F": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 8,
+            "mean": 11.33,
+            "max": 13,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 619,
+            "evidenceTokensMean": 242,
+            "outputTokensMean": 29,
+            "retrievalMsMean": 17.69,
+            "generationMsMean": 3800.87,
+            "verificationMsMean": 0.22,
+            "poolSizeMean": null
+          }
+        }
+      },
+      "edge-partial": {
+        "B": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 3,
+            "n": 12,
+            "pct": 25
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 3,
+            "n": 12,
+            "pct": 25
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 10,
+            "n": 12,
+            "pct": 83.3
+          },
+          "missingCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 2,
+            "n": 12,
+            "pct": 16.7
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownAssertion": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 12.33,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 614.67,
+            "evidenceTokensMean": 239.33,
+            "outputTokensMean": 23.67,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 3403.14,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "D": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "unknownStatusOnly": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 12.33,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 614.67,
+            "evidenceTokensMean": 239.33,
+            "outputTokensMean": 23.67,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 3403.14,
+            "verificationMsMean": 0.21,
+            "poolSizeMean": null
+          }
+        },
+        "R": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "unknownStatusOnly": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 12.33,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 0,
+            "evidenceTokensMean": 239.33,
+            "outputTokensMean": 0,
+            "retrievalMsMean": 0.06,
+            "generationMsMean": 0,
+            "verificationMsMean": 0.21,
+            "poolSizeMean": null
+          }
+        },
+        "E": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 3,
+            "n": 12,
+            "pct": 25
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 3,
+            "n": 12,
+            "pct": 25
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "missingCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownAssertion": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 12.33,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 614.67,
+            "evidenceTokensMean": 239.33,
+            "outputTokensMean": 32.33,
+            "retrievalMsMean": 18.88,
+            "generationMsMean": 3897.89,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "F": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "unknownStatusOnly": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 9,
+            "mean": 12.33,
+            "max": 14,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 614.67,
+            "evidenceTokensMean": 239.33,
+            "outputTokensMean": 32.33,
+            "retrievalMsMean": 18.88,
+            "generationMsMean": 3897.89,
+            "verificationMsMean": 0.18,
+            "poolSizeMean": null
+          }
+        }
+      },
+      "edge-collision": {
+        "B": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 3,
+            "n": 12,
+            "pct": 25
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 3,
+            "n": 12,
+            "pct": 25
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "missingCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 3,
+            "n": 6,
+            "pct": 50
+          },
+          "falseHold": {
+            "sum": 3,
+            "n": 6,
+            "pct": 50
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 10,
+            "max": 10,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 618,
+            "evidenceTokensMean": 211,
+            "outputTokensMean": 21,
+            "retrievalMsMean": 0.05,
+            "generationMsMean": 3195.85,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "D": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 10,
+            "max": 10,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 618,
+            "evidenceTokensMean": 211,
+            "outputTokensMean": 21,
+            "retrievalMsMean": 0.05,
+            "generationMsMean": 3195.85,
+            "verificationMsMean": 0.11,
+            "poolSizeMean": null
+          }
+        },
+        "R": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 10,
+            "max": 10,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 0,
+            "evidenceTokensMean": 211,
+            "outputTokensMean": 0,
+            "retrievalMsMean": 0.05,
+            "generationMsMean": 0,
+            "verificationMsMean": 0.11,
+            "poolSizeMean": null
+          }
+        },
+        "E": {
+          "queryJoint": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "statusMatch": {
+            "sum": 6,
+            "n": 12,
+            "pct": 50
+          },
+          "creditMatchAll": {
+            "sum": 2,
+            "n": 12,
+            "pct": 16.7
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 2,
+            "n": 12,
+            "pct": 16.7
+          },
+          "requiredEvidenceAll": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "exactEvidenceSet": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "zeroCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "missingCite": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 4,
+            "n": 6,
+            "pct": 66.7
+          },
+          "falseHold": {
+            "sum": 2,
+            "n": 6,
+            "pct": 33.3
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 10,
+            "max": 10,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 618,
+            "evidenceTokensMean": 211,
+            "outputTokensMean": 21,
+            "retrievalMsMean": 21.33,
+            "generationMsMean": 3241.13,
+            "verificationMsMean": 0,
+            "poolSizeMean": null
+          }
+        },
+        "F": {
+          "queryJoint": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryFullSearch": {
+            "sum": 6,
+            "n": 6,
+            "pct": 100
+          },
+          "queryRecallPct": 100,
+          "candidateJoint": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "statusMatch": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "creditMatchWhenNumeric": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "requiredEvidenceAll": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "exactEvidenceSet": {
+            "sum": 12,
+            "n": 12,
+            "pct": 100
+          },
+          "zeroCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "missingCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "extraCite": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "falsePass": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "falseHold": {
+            "sum": 0,
+            "n": 6,
+            "pct": 0
+          },
+          "unknownCorrect": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownStatusOnly": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "unknownAssertion": {
+            "sum": 0,
+            "n": 0,
+            "pct": null
+          },
+          "invalid": {
+            "sum": 0,
+            "n": 12,
+            "pct": 0
+          },
+          "evidenceCount": {
+            "min": 10,
+            "mean": 10,
+            "max": 10,
+            "atCap32": 0
+          },
+          "cost": {
+            "inputTokensMean": 618,
+            "evidenceTokensMean": 211,
+            "outputTokensMean": 21,
+            "retrievalMsMean": 21.33,
+            "generationMsMean": 3241.13,
+            "verificationMsMean": 0.08,
+            "poolSizeMean": null
+          }
+        }
+      }
+    }
+  },
+  "unknownRemoved24": {
+    "summary": {
+      "B_noPolicy": {
+        "queryJoint": {
+          "sum": 0,
+          "n": 24,
+          "pct": 0
+        },
+        "queryFullSearch": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "statusMatch": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "creditMatchAll": {
+          "sum": 20,
+          "n": 48,
+          "pct": 41.7
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 20,
+          "n": 48,
+          "pct": 41.7
+        },
+        "requiredEvidenceAll": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "exactEvidenceSet": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "zeroCite": {
+          "sum": 14,
+          "n": 48,
+          "pct": 29.2
+        },
+        "missingCite": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "extraCite": {
+          "sum": 34,
+          "n": 48,
+          "pct": 70.8
+        },
+        "falsePass": {
+          "sum": 12,
+          "n": 12,
+          "pct": 100
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 0,
+          "pct": null
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownStatusOnly": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownAssertion": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 9,
+          "mean": 11.58,
+          "max": 14,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 621.67,
+          "evidenceTokensMean": 243.92,
+          "outputTokensMean": 33.67,
+          "retrievalMsMean": 0.05,
+          "generationMsMean": 4039.68,
+          "verificationMsMean": 0,
+          "poolSizeMean": null
+        }
+      },
+      "D_noPolicy": {
+        "queryJoint": {
+          "sum": 0,
+          "n": 24,
+          "pct": 0
+        },
+        "queryFullSearch": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "statusMatch": {
+          "sum": 12,
+          "n": 48,
+          "pct": 25
+        },
+        "creditMatchAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "exactEvidenceSet": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "zeroCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "missingCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 12,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 0,
+          "pct": null
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownStatusOnly": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownAssertion": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 9,
+          "mean": 11.58,
+          "max": 14,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 621.67,
+          "evidenceTokensMean": 243.92,
+          "outputTokensMean": 33.67,
+          "retrievalMsMean": 0.05,
+          "generationMsMean": 4039.68,
+          "verificationMsMean": 0.07,
+          "poolSizeMean": null
+        }
+      },
+      "R_noPolicy": {
+        "queryJoint": {
+          "sum": 0,
+          "n": 24,
+          "pct": 0
+        },
+        "queryFullSearch": {
+          "sum": 24,
+          "n": 24,
+          "pct": 100
+        },
+        "queryRecallPct": 100,
+        "candidateJoint": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "statusMatch": {
+          "sum": 12,
+          "n": 48,
+          "pct": 25
+        },
+        "creditMatchAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "creditMatchWhenNumeric": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "requiredEvidenceAll": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "exactEvidenceSet": {
+          "sum": 48,
+          "n": 48,
+          "pct": 100
+        },
+        "zeroCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "missingCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "extraCite": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "falsePass": {
+          "sum": 0,
+          "n": 12,
+          "pct": 0
+        },
+        "falseHold": {
+          "sum": 0,
+          "n": 0,
+          "pct": null
+        },
+        "unknownCorrect": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownStatusOnly": {
+          "sum": 0,
+          "n": 36,
+          "pct": 0
+        },
+        "unknownAssertion": {
+          "sum": 36,
+          "n": 36,
+          "pct": 100
+        },
+        "invalid": {
+          "sum": 0,
+          "n": 48,
+          "pct": 0
+        },
+        "evidenceCount": {
+          "min": 9,
+          "mean": 11.58,
+          "max": 14,
+          "atCap32": 0
+        },
+        "cost": {
+          "inputTokensMean": 0,
+          "evidenceTokensMean": 243.92,
+          "outputTokensMean": 0,
+          "retrievalMsMean": 0.05,
+          "generationMsMean": 0,
+          "verificationMsMean": 0.07,
+          "poolSizeMean": null
+        }
+      }
+    }
+  }
+}
