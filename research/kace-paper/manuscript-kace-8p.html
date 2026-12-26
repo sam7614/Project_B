@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<title>자기설계 모듈형 교육과정을 위한 인간–AI 협업 어드바이징 시스템 설계와 프로토타입 개발</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 19mm 16mm 18mm 16mm;
+    @top-left {
+      content: "컴퓨터교육학회논문지 (투고 초안 · 심사용 블라인드)";
+      font-family: "Malgun Gothic", sans-serif;
+      font-size: 7.5pt;
+      color: #64748b;
+    }
+    @top-right {
+      content: "The Journal of Korean Association of Computer Education";
+      font-family: "Times New Roman", serif;
+      font-size: 7.5pt;
+      font-style: italic;
+      color: #64748b;
+    }
+    @bottom-center {
+      content: "- " counter(page) " -";
+      font-family: "Times New Roman", serif;
+      font-size: 8.5pt;
+      color: #334155;
+    }
+  }
+
+  @page :first {
+    @top-left { content: "한국컴퓨터교육학회 논문지 투고 원고 (8쪽 기준)"; }
+    @top-right { content: "Blind Review Manuscript"; }
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    color: #111827;
+    font-family: "Batang", "HCR Batang", "NanumMyeongjo", "Malgun Gothic", serif;
+    font-size: 9.2pt;
+    line-height: 1.56;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  /* Header (1-column) */
+  .paper-header {
+    text-align: center;
+    margin-bottom: 10pt;
+    padding-bottom: 8pt;
+    border-bottom: 1.2pt solid #1e293b;
+  }
+
+  .title-ko {
+    font-family: "Malgun Gothic", "NanumGothic", sans-serif;
+    font-size: 14.5pt;
+    font-weight: 700;
+    line-height: 1.32;
+    margin: 0 0 4pt 0;
+    color: #0f172a;
+    letter-spacing: -0.02em;
+  }
+
+  .title-en {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 11pt;
+    font-weight: 700;
+    line-height: 1.28;
+    margin: 0 0 6pt 0;
+    color: #1e293b;
+  }
+
+  .author-blind {
+    font-family: "Malgun Gothic", sans-serif;
+    font-size: 8.5pt;
+    color: #475569;
+    margin: 0;
+  }
+
+  /* Abstracts (1-column) */
+  .abstract-block {
+    margin: 0 0 11pt 0;
+    padding: 7.5pt 10pt;
+    background: #f8fafc;
+    border-top: 0.9pt solid #475569;
+    border-bottom: 0.9pt solid #475569;
+  }
+
+  .abs-title-ko {
+    font-family: "Malgun Gothic", sans-serif;
+    font-size: 9pt;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 3.5pt 0;
+    letter-spacing: 0.2em;
+  }
+
+  .abs-title-en {
+    font-family: "Times New Roman", serif;
+    font-size: 9.2pt;
+    font-weight: 700;
+    text-align: center;
+    margin: 7pt 0 3.5pt 0;
+    letter-spacing: 0.08em;
+  }
+
+  .abs-text-ko {
+    font-size: 8.5pt;
+    line-height: 1.48;
+    text-align: justify;
+    margin: 0 0 3.5pt 0;
+  }
+
+  .abs-text-en {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 8.6pt;
+    line-height: 1.38;
+    text-align: justify;
+    margin: 0 0 3.5pt 0;
+    word-break: normal;
+  }
+
+  .keywords-ko {
+    font-size: 8.2pt;
+    line-height: 1.4;
+    margin: 0;
+    color: #1e293b;
+  }
+
+  .keywords-en {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 8.4pt;
+    line-height: 1.35;
+    margin: 0;
+    color: #1e293b;
+    word-break: normal;
+  }
+
+  /* Two-column Body */
+  .two-col {
+    column-count: 2;
+    column-gap: 7.5mm;
+    column-fill: balance;
+  }
+
+  .sec-heading {
+    font-family: "Malgun Gothic", sans-serif;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 10pt 0 4.5pt 0;
+    padding-bottom: 1.5pt;
+    border-bottom: 0.6pt solid #cbd5e1;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .sub-heading {
+    font-family: "Malgun Gothic", sans-serif;
+    font-size: 9.5pt;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 7.5pt 0 3pt 0;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .body-p {
+    text-align: justify;
+    text-indent: 1em;
+    margin: 0 0 4.5pt 0;
+    orphans: 2;
+    widows: 2;
+  }
+
+  .body-ol, .body-ul {
+    margin: 2pt 0 5pt 0;
+    padding-left: 14pt;
+    text-align: justify;
+  }
+
+  .body-ol li, .body-ul li {
+    margin-bottom: 3pt;
+  }
+
+  code {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 8.2pt;
+    background: #f1f5f9;
+    padding: 0.5pt 2pt;
+    border-radius: 2pt;
+  }
+
+  /* Full-width Tables & Figures */
+  .table-wrap, .figure-wrap {
+    column-span: all;
+    margin: 8pt 0 9pt 0;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .table-caption {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 8.6pt;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 4pt 0;
+    color: #0f172a;
+    word-break: normal;
+  }
+
+  .figure-caption {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 8.6pt;
+    font-weight: 700;
+    text-align: center;
+    margin: 4pt 0 0 0;
+    color: #0f172a;
+    word-break: normal;
+  }
+
+  .svg-box {
+    border: 0.6pt solid #cbd5e1;
+    border-radius: 3pt;
+    padding: 4pt;
+    background: #ffffff;
+    text-align: center;
+  }
+
+  .svg-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Times New Roman", "Segoe UI", Arial, sans-serif;
+    font-size: 7.9pt;
+    line-height: 1.32;
+    word-break: normal;
+  }
+
+  thead th {
+    background: #f1f5f9;
+    border-top: 1.2pt solid #0f172a;
+    border-bottom: 0.8pt solid #334155;
+    padding: 4pt 4.5pt;
+    text-align: left;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  tbody td {
+    border-bottom: 0.45pt solid #cbd5e1;
+    padding: 3.5pt 4.5pt;
+    vertical-align: top;
+    color: #1e293b;
+  }
+
+  tbody td:first-child {
+    white-space: nowrap;
+    font-weight: 600;
+  }
+
+  tbody tr:last-child td {
+    border-bottom: 1.1pt solid #0f172a;
+  }
+
+  /* Author biography / final metadata placeholder */
+  .author-bio-box {
+    column-span: all;
+    margin-top: 12pt;
+    padding: 7pt 9pt;
+    border: 0.7pt dashed #94a3b8;
+    border-radius: 3pt;
+    background: #f8fafc;
+    font-size: 8.1pt;
+    line-height: 1.48;
+    color: #334155;
+    break-inside: avoid;
+  }
+
+  /* Disclosure box */
+  .disclosure-box {
+    margin: 6pt 0 6pt 0;
+    padding: 5.5pt 7pt;
+    background: #f8fafc;
+    border-left: 2pt solid #475569;
+    font-size: 8.2pt;
+    line-height: 1.45;
+    text-align: justify;
+    break-inside: avoid;
+  }
+
+  /* References */
+  .ref-heading {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 10.5pt;
+  }
+
+  .references {
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 7.9pt;
+    line-height: 1.34;
+    word-break: normal;
+  }
+
+  .ref-item {
+    display: flex;
+    align-items: flex-start;
+    margin: 0 0 3.2pt 0;
+    text-align: justify;
+    break-inside: avoid;
+  }
+
+  .ref-num {
+    flex: 0 0 18pt;
+    font-weight: 600;
+    color: #0f172a;
+  }
+
+  .ref-body {
+    flex: 1;
+  }
+
+  .url {
+    word-break: break-all;
+  }
+</style>
+</head>
+<body>
+  <header class="paper-header">
+    <h1 class="title-ko">자기설계 모듈형 교육과정을 위한 인간–AI 협업 어드바이징 시스템 설계와 프로토타입 개발</h1>
+    <div class="title-en">Design and Prototype Development of a Human–AI Collaborative Advising System for Self-Designed Modular Curricula</div>
+    <p class="author-blind">[심사용 블라인드 원고] 저자 성명 · 소속 · 직위 · ORCID · 사사 비식별화 (최종 게재 확정 시 기재)</p>
+  </header>
+
+  <section class="abstract-block">
+    <div class="abs-title-ko">요 약</div>
+    <p class="abs-text-ko">자기설계 모듈형 교육과정의 확산으로 학생의 교과 선택권은 넓어졌으나, 이수 규정 확인과 경로 조정의 인지적 부담 및 교수자의 상담 준비 부담이 동시에 커지고 있다. 본 연구는 이수 정보, 학업 목표, 상담 이력, 성찰을 근거 추적 가능한 의사결정 흐름으로 연결하는 인간–AI 협업 어드바이징 시스템을 설계하고 교수자 중심 웹 프로토타입을 개발·검증하였다. 국내·외 선행연구와 4개 대학 어드바이징 사례를 분석하여 투명성, 교수자 통제권, 근거·출처 구분, 성찰의 자발성이라는 4대 설계 원리와 8개 설계 요구 후보(REQ-M01–M08), 8개 교수자 과업(T01–T08)을 도출하였다. 또한 국내 대학의 2026학년도 공식 모듈 가이드북(4개 단과대학·24개 학과·234개 모듈·907개 교과목 로드맵 항목)을 구조화하고 고정 시드 기반 합성 학생 1,000명과 이수 항목 3,789건을 연계한 읽기 전용 데이터 어댑터 및 웹 대시보드 프로토타입을 구현하였다. 자동 테스트와 격리된 T07 오류 주입·복구 시험(HTTP 502 거부·기존 상태 유지·HTTP 200 복구)을 통해 데이터 무결성과 화면 일관성을 확인하였다. 본 연구는 실제 참여자 평가 이전 단계의 설계·기술 검증 연구로서, 향후 실증 타당화와 영속 상담·권한 체계 확장의 재현 가능한 기반을 제공한다.</p>
+    <p class="keywords-ko"><strong>주제어:</strong> 자기설계 모듈형 교육과정, 인간–AI 협업, 학사 어드바이징, 학습분석 대시보드, 프로토타입 개발</p>
+
+    <div class="abs-title-en">ABSTRACT</div>
+    <p class="abs-text-en">Although self-designed modular curricula expand student agency in higher education, they simultaneously increase cognitive load in verifying curriculum requirements and intensify faculty advising workloads. This study designs a human–AI collaborative advising system that connects course completion records, academic goals, advising histories, and learner reflections into an evidence-traceable decision workflow, and develops a faculty-facing web prototype. Based on recent literature and four institutional advising cases, we derive four design principles—transparency, human-in-the-loop control, provenance separation, and voluntary reflection—alongside eight design requirement candidates (REQ-M01–M08) mapped to eight advising tasks (T01–T08). Using an official 2026 university modular curriculum catalog (4 colleges, 24 departments, 234 modules, and 907 course roadmap items), we built a read-only data adapter and web prototype linked to 1,000 fixed-seed synthetic students and 3,789 enrollment records. Automated unit tests and an isolated five-stage fault-injection and recovery test (T07: HTTP 502 rejection with state preservation and HTTP 200 recovery across desktop and mobile viewports) verified schema integrity, deterministic recalculation, and UI consistency. Positioning its evidentiary boundary strictly at design and technical verification with zero human participants, this work establishes a reproducible foundation for subsequent empirical validation and full-scale institutional integration.</p>
+    <p class="keywords-en"><strong>Keywords:</strong> Self-Designed Modular Curriculum, Human–AI Collaboration, Academic Advising, Learning Analytics Dashboard, Prototype Development</p>
+  </section>
+
+  <main class="two-col">
+    <h2 class="sec-heading">1. 서론</h2>
+<p class="body-p">고등교육 환경이 전공 경계를 넘어 학생의 진로와 역량에 맞춘 유연한 학사 구조로 전환되면서 마이크로디그리와 자기설계 모듈형 교육과정이 빠르게 확산되고 있다. 자기설계 모듈형 교육과정은 학생이 대학이 제공하는 모듈과 교과목을 자신의 학업 목표에 비추어 조합하고, 이수 경험에 따라 학업 경로를 지속적으로 조정하는 교육과정 운영 방식을 뜻한다. 그러나 선택권의 확대가 곧 학생의 교육과정 설계 역량 확보를 보장하지는 않는다. 선행연구에서 지적하듯 마이크로디그리와 같은 소규모 모듈형 교육과정은 단순한 과목 묶음이 아니라 역량 기반 설계, 정합성·누적성 및 질 관리 기준을 요구하므로 [1], 학생은 모듈의 교육목표, 구성 교과목, 이수 조건과 자신의 현재 이력을 동시에 검토해야 하는 높은 인지적 부담을 겪는다.</p>
+<p class="body-p">대학이 공식 모듈 가이드북을 통해 학과별 모듈 구성과 교과목·학점 정보를 공개하고 있더라도 [2], ‘어떤 교과목이 개설되어 있는가’를 조회하는 것과 ‘현재 이수 상태에서 내 목표에 적합한 경로를 어떻게 선택·조정할 것인가’를 판단하는 것은 전혀 다른 과업이다. 공개 가이드북의 학점 정보만으로는 중복 인정, 대체 이수, 선수 조건, 졸업 요건까지 일괄 확정하기 어렵기 때문에, 어드바이징 도구는 계산된 수치뿐 아니라 해당 수치가 적용되는 규정 범위와 판단의 한계를 함께 드러내야 한다.</p>
+<p class="body-p">교수자의 어드바이징 업무 역시 구조적 한계에 직면해 있다. 교수자는 짧은 상담 시간 안에 지도학생의 모듈 이수 현황을 파악하는 것을 넘어 이전 학업 목표, 과거에 검토한 대안, 계획 변경 사유와 후속 과제를 연결해 판단해야 한다. 그러나 기존 대학 교수자 지원 대시보드에 관한 경험 연구가 활동이론 관점에서 보여 주듯, 화면에 지표를 시각화하는 것만으로는 실제 교원의 역할 분담과 업무 규칙 사이의 긴장이 해소되지 않는다 [3]. 최근 생성형 인공지능(AI)을 교수·상담 지원에 결합하려는 시도가 늘고 있으나, 교사·교수자 대상 인식 연구에서도 협력에 대한 기대와 함께 부정확한 제안이나 판단 책임의 모호성에 대한 우려가 공존한다 [4].</p>
+<p class="body-p">따라서 자기설계 모듈형 교육과정을 위한 지능형 어드바이징의 핵심 과제는 AI 추천 기능을 단순 추가하는 데 있지 않고, 공식 교육과정 자료·학생 이수 기록·교수자 검토·학생의 목표 및 성찰을 <strong>근거가 추적되는 인간–AI 협업 구조</strong>로 조직하는 데 있다. 본 연구의 목적은 첫째, 국내·외 관련 연구와 대학 어드바이징 사례 분석을 토대로 자기설계 모듈형 교육과정을 지원하는 인간–AI 협업 어드바이징 시스템의 설계 원리, 요구사항, 과업 체계 및 4계층 아키텍처를 도출하고, 둘째, 실제 대학의 2026학년도 공식 모듈 교육과정과 고정 시드 기반 합성 학생 데이터를 연계한 교수자 중심 웹 프로토타입을 구현하며, 셋째, 데이터 계약 검증과 격리된 오류 주입·복구 시험을 통해 프로토타입의 기술적 신뢰성과 검증 경계를 제시하는 데 있다.</p>
+<p class="body-p">본 연구는 실제 학생·교수자 대상 실증 조사와 사용성 평가에 앞서 수행된 설계·프로토타입 개발 및 기술적 사전 검증 단계에 초점을 둔다. 이에 따라 실제 참여자가 0명인 현 단계의 기술적 증거와 향후 실증 연구에서 검증해야 할 교육적 효과 및 수용도의 경계를 엄격히 구분하여 보고한다.</p>
+<h2 class="sec-heading">2. 이론적 배경 및 관련 연구</h2>
+<h3 class="sub-heading">2.1 모듈형 교육과정과 자기조절학습 기반 어드바이징</h3>
+<p class="body-p">마이크로디그리와 모듈형 교육과정 설계에 관한 국내 연구들은 소규모 교육과정이 학습자의 선택 유연성을 높이려면 역량과 교과 간 정합성, 모듈 간 누적성, 체계적인 질 관리 모형이 뒷받침되어야 한다고 강조한다 [1, 5]. 특히 학생이 스스로 교육과정을 조합하고 수정하는 자기설계 맥락에서는 어드바이징이 단순한 수강신청 확인이나 졸업학점 점검을 넘어, 목표 설정–현황 점검–대안 비교–성찰–재계획으로 이어지는 <strong>자기조절학습(Self-Regulated Learning, SRL)</strong> 순환을 지원하는 교육적 과정으로 재정의될 필요가 있다.</p>
+<p class="body-p">생성형 AI 활용 학습과 자기조절학습에 관한 체계적 문헌고찰은 AI가 제공하는 정보나 피드백이 학습자의 인지적·메타인지적 조절 활동과 명시적으로 연결될 때 교육적 가치가 확보됨을 시사한다 [6]. 대학 교수·학습 지원용 AI 에이전트 프레임워크 연구 역시 정보 제공 기능과 학습 맥락 파악, 상호작용 설계를 분리하지 않고 통합 구성요소로 다룰 것을 제안한다 [7]. 본 연구는 이러한 관점을 어드바이징에 적용하여 성찰을 의무적 사후 보고서가 아니라 학생이 선택 이유와 조건 변화, 다음 행동을 복기하는 자발적 활동으로 정의한다. 이때 성찰 미작성을 낮은 동기나 위험 지표로 자동 환산하지 않으며, ‘현재안 유지’, ‘추가 확인 보류’, ‘변경 취소’ 또한 정당한 자기결정으로 보존하는 설계를 채택한다.</p>
+<h3 class="sub-heading">2.2 인간 중심 학습분석 대시보드와 유사 어드바이징 시스템</h3>
+<p class="body-p">학습분석 대시보드(Learning Analytics Dashboard, LAD)는 이수 지표와 활동 맥락을 시각화하는 대표적 수단이지만, 시각화 자체가 학업성취나 상담의 질 향상을 보장하지는 않는다. 최근 LAD 효과에 대한 체계적 문헌고찰은 성취·동기·참여에 미치는 효과가 평가 방법과 맥락에 따라 상이하며 기술 구현과 교육적 효과를 엄격히 구분해 해석해야 한다고 지적한다 [8]. 이에 따라 최근 연구들은 대시보드를 고정 산출물이 아니라 실제 사용 맥락에서 교사의 해석과 실천에 따라 조정되는 <strong>인간 중심 설계(Human-Centred Design)</strong> 대상 [9]으로 보고, 교사가 시간 제약 속에서도 의사결정 고리에 참여할 수 있는 <strong>Human-in-the-loop</strong> 공동설계 요구를 강조한다 [10].</p>
+<p class="body-p">국내·외 대학이 공개한 대표적 어드바이징 지원 사례를 비교하면 각 시스템의 초점과 본 연구가 다루려는 설계 공백이 분명해진다(Table 1). 국내에서 중앙대학교 CAU e-Advisor는 학사자료와 AI를 활용해 학업계획, 전공과목 추천, 학습분석과 지도학생 관리를 연계하는 방향을 제시하며 [11], 한양대학교 라이프디자인센터는 사전 설문, 맞춤형 상담, 만족도 조사와 사후 관리로 이어지는 상담 절차를 안내한다 [12]. 해외에서는 Carnegie Mellon University의 Stellic이 학업계획 수정, 타 프로그램 검토와 함께 권한 있는 지도교수의 예외 처리 및 자료 갱신 경계를 명확히 구분하고 있으며 [13], The Open University의 OU Analyse는 기계학습 기반 위험 예측 정보를 교원과 학생지원팀의 지원 검토에 제공한다 [14].</p>
+<div class="table-wrap"><div class="table-caption">Table 1. Comparison of Existing Advising/LAD Systems and the Proposed System.</div><table><thead><tr><th>System</th><th>Core Function</th><th>Human Role &amp; Boundary</th><th>Design Implication / Gap</th></tr></thead><tbody><tr><td>CAU e-Advisor [11]</td><td>Academic planning, AI course recommendation, learning analytics</td><td>Advisor monitoring and student planning support</td><td>Provenance of AI advice vs. advisor edit trace not explicitly disclosed</td></tr><tr><td>HYU Life Design Center [12]</td><td>Pre-survey, tailored counseling, satisfaction &amp; follow-up</td><td>Structured human counseling workflow</td><td>Counseling workflow separated from AI-assisted modular curriculum logic</td></tr><tr><td>CMU Stellic [13]</td><td>Degree/plan audit, what-if program checks, advisor exceptions</td><td>Clear separation of plan draft, official audit, and advisor authority</td><td>Emphasizes authority boundaries, but lacks reflection-linked AI collaboration</td></tr><tr><td>OU Analyse [14]</td><td>ML-based at-risk prediction dashboard for course failure</td><td>Faculty and support staff review risk alerts for intervention</td><td>Focuses on risk detection rather than self-designed modular path co-design</td></tr><tr><td><strong>Proposed System</strong></td><td>Modular catalog audit, synthetic/live sync, collaborative advising flow</td><td>Separate events: AI proposal, faculty review, student final choice</td><td>Connects official rules, data provenance, fault-safe sync, and reflection</td></tr></tbody></table></div>
+<p class="body-p">Table 1이 보여 주듯 기존 사례들은 추천·학업계획, 상담 절차, 공식 판정 권한 분리, 위험 예측 등 각 영역의 강점을 지니지만, <strong>학생의 모듈 조합 및 목표 변화, 공식 규정 적용 범위, AI 제안의 근거, 교수자의 수정·유보 판단, 학생의 최종 선택과 선택적 성찰을 하나의 추적 가능한 사건 구조로 통합하는 설계</strong>는 공개 문서에서 충분히 정립되지 않았다.</p>
+<h3 class="sub-heading">2.3 설계·개발 연구 방법과 교육용 합성 데이터 기반 사전 검증</h3>
+<p class="body-p">국내·외 교육공학 및 학습분석 분야에서는 사례·요구분석, 설계 원리 도출, 래피드 프로토타이핑, 기술적 검증, 전문가 검토 및 현장 형성평가로 이어지는 설계·개발 연구 절차가 널리 적용되고 있다 [15-18]. 초등 수학 AI 코스웨어 교사 대시보드 [15]와 인지진단 기반 수학과 대시보드 ‘MathCoDi’ 연구 [16], 대학 성과지표 대시보드 래피드 프로토타입 연구 [17], 그리고 다중 LAD 공동설계·구현에 관한 설계기반연구 [18]는 모두 이해관계자 요구와 화면·데이터 구조 간의 추적 가능성을 강조한다.</p>
+<p class="body-p">한편 실제 학사 정보시스템(SIS) API 연동과 기관생명윤리위원회(IRB) 승인 및 개인정보 보호 절차가 완료되기 전 단계에서는, 실제 학생 개인정보를 노출하지 않으면서도 프로토타입의 데이터 계약, 계산 정확성, 예외 처리 및 인터페이스 일관성을 검증할 수 있는 <strong>교육용 합성 데이터(Synthetic Learner Data)</strong> 접근이 주목받고 있다. 최근 연구들은 프라이버시를 보존하는 고등교육 합성 학습자 데이터셋의 설계 가능성 [19]과 재현 가능한 학습분석을 위한 합성 데이터의 유용성 및 한계 [20]를 논의한다. 다만 합성 데이터는 데이터 파이프라인과 과업 흐름의 사전 검증 도구일 뿐, 실제 모집단의 요구나 교육적 효과를 대체할 수 없으므로 공식 교육과정 사실과 합성 이수 기록을 시스템 내·외부에서 명확히 분리 표시해야 한다.</p>
+<h2 class="sec-heading">3. 인간–AI 협업 어드바이징 시스템 설계</h2>
+<h3 class="sub-heading">3.1 핵심 설계 원리</h3>
+<p class="body-p">문헌 검토와 Table 1의 사례 비교를 종합하여 자기설계 모듈형 교육과정 어드바이징을 위한 4대 핵심 설계 원리를 도출하였다.</p>
+<ol class="body-ol"><li><strong>근거·출처 투명성(Provenance &amp; Scope Transparency):</strong> 시스템이 표시하는 이수율, 평점(GPA), 잔여 학점은 반드시 참조한 교육과정 연도, 적용 범위(단일 선택 모듈 vs. 전체 졸업 판정), 데이터 기준 시각 및 합성/실제 구분 표식과 함께 제시한다. 공개 가이드북만으로 확정할 수 없는 중복 인정·대체 이수·졸업 판정은 자동 확정하지 않고 ‘판단 유보’ 대상으로 명시한다.</li><li><strong>인간 주도 통제권과 사건 분리(Human-in-the-Loop Event Separation):</strong> 학점·이수 조건 계산은 결정론적 규칙 엔진이 담당하고, 향후 결합될 AI는 허용된 자료 요약·대안 비교·상담 질문 제안으로 역할을 한정한다. 특히 <strong>AI 제안 → 교수자 검토(채택·수정·기각·보류) → 학생의 최종 확정 선택</strong>을 서로 덮어쓰지 않는 독립 사건으로 분리하여, 교수자의 검토 저장이 학생의 학업 계획을 자동 변경하지 않도록 설계한다.</li><li><strong>자발적 성찰과 비처벌적 기록(Voluntary &amp; Non-Punitive Reflection):</strong> 학생의 목표 변경 이력과 성찰은 상담의 맥락을 복기하기 위한 자료로 연결하되, 기본 비공개와 공유 범위 선택을 지향한다. 성찰 미입력이나 ‘현재안 유지·보류·취소’를 학습 동기 저하나 상담상 불이익 지표로 환산하지 않는다.</li><li><strong>오류 내성 동기화와 교체 가능한 데이터 계약(Fault-Tolerant &amp; Swappable Contract):</strong> 학사 API 연동 전 단계에서도 외부 데이터 오류나 네트워크 장애가 발생하면 부분 오염을 방지하기 위해 신규 스냅샷 전체를 거부하고 마지막 정상 상태를 유지하며 오류 알림과 복구 경로를 제공한다. 또한 UI와 데이터 취득 계층을 공통 학생 계약으로 분리하여 향후 학교 SIS API로 무중단 교체가 가능하도록 한다.</li></ol>
+<h3 class="sub-heading">3.2 4계층 시스템 아키텍처</h3>
+<p class="body-p">위 설계 원리를 반영한 전체 시스템 아키텍처는 Figure 1과 같이 4개 계층으로 구성된다. Figure 1에서 실선 음영 블록은 현재 프로토타입에 구현·검증된 구성요소이며, 점선 블록은 설계 명세와 과업 시나리오가 정의되었으나 실자료·영속 저장·인증 확보 후 단계적으로 구현할 보류 범위를 구분하여 나타낸다.</p>
+<div class="figure-wrap"><div class="svg-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 356" width="760" height="356" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arrow-dashed" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="356" fill="#ffffff"/>
+
+  <!-- Legend -->
+  <rect x="468" y="4" width="280" height="22" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="478" y="10" width="12" height="10" rx="2" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="495" y="18.5" font-size="9.5" fill="#0f172a">Implemented in Prototype</text>
+  <rect x="615" y="10" width="12" height="10" rx="2" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="632" y="18.5" font-size="9.5" fill="#334155">Designed / Deferred</text>
+
+  <!-- Layer 4: Interface & Role Boundary Layer (y=32..100) -->
+  <rect x="12" y="32" width="736" height="68" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="22" y="47" font-size="10.5" font-weight="700" fill="#1e293b">Layer 4. Role-Separated Advising Interface &amp; Access Boundary</text>
+
+  <rect x="24" y="54" width="248" height="38" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.3"/>
+  <text x="148" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#0c4a6e">Faculty Advising Dashboard (Web / Mobile)</text>
+  <text x="148" y="83" text-anchor="middle" font-size="9" fill="#334155">KPI Overview, Search/Filter, Student Detail, Catalog</text>
+
+  <rect x="288" y="54" width="234" height="38" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="405" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">Student Self-Design &amp; Reflection View</text>
+  <text x="405" y="83" text-anchor="middle" font-size="9" fill="#475569">Goal Setting, Module Plan, Optional Reflection</text>
+
+  <rect x="538" y="54" width="198" height="38" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="637" y="69" text-anchor="middle" font-size="10" font-weight="700" fill="#334155">Auth &amp; Role Access Control</text>
+  <text x="637" y="83" text-anchor="middle" font-size="9" fill="#475569">Advisor Scope, Consent &amp; Audit Log</text>
+
+  <!-- Vertical Connectors between Layer 3 and Layer 4 (in gap y=100..120) -->
+  <line x1="148" y1="120" x2="148" y2="102" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <line x1="405" y1="120" x2="405" y2="102" stroke="#64748b" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arrow-dashed)"/>
+  <line x1="637" y1="120" x2="637" y2="102" stroke="#64748b" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arrow-dashed)"/>
+
+  <!-- Layer 3: Human-AI Collaborative Decision Layer (y=120..186) -->
+  <rect x="12" y="120" width="736" height="66" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="22" y="135" font-size="10.5" font-weight="700" fill="#1e293b">Layer 3. Human–AI Collaborative Event &amp; Provenance Layer (Separate Immutable Events)</text>
+
+  <rect x="24" y="143" width="152" height="34" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="100" y="157" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0c4a6e">Rule-Based Briefing</text>
+  <text x="100" y="170" text-anchor="middle" font-size="8.5" fill="#334155">Progress &amp; Status Cues</text>
+
+  <line x1="176" y1="160" x2="198" y2="160" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrow-dashed)"/>
+
+  <rect x="200" y="143" width="166" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="283" y="157" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">AI Advisory Proposal</text>
+  <text x="283" y="170" text-anchor="middle" font-size="8.5" fill="#475569">Evidence, Rule Ver., Uncertainty</text>
+
+  <line x1="366" y1="160" x2="388" y2="160" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrow-dashed)"/>
+
+  <rect x="390" y="143" width="166" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="473" y="157" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">Faculty Review Event</text>
+  <text x="473" y="170" text-anchor="middle" font-size="8.5" fill="#475569">Adopt / Edit / Reject / Defer</text>
+
+  <line x1="556" y1="160" x2="578" y2="160" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrow-dashed)"/>
+
+  <rect x="580" y="143" width="156" height="34" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="658" y="157" text-anchor="middle" font-size="9.5" font-weight="700" fill="#334155">Student Decision Log</text>
+  <text x="658" y="170" text-anchor="middle" font-size="8.5" fill="#475569">Confirm / Keep / Hold + Reflect</text>
+
+  <!-- Vertical Connectors between Layer 2 and Layer 3 (in gap y=186..206) -->
+  <line x1="148" y1="206" x2="148" y2="188" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <line x1="380" y1="206" x2="380" y2="188" stroke="#64748b" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arrow-dashed)"/>
+
+  <!-- Layer 2: Validation & Computation Engine (y=206..266) -->
+  <rect x="12" y="206" width="736" height="60" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="22" y="221" font-size="10.5" font-weight="700" fill="#1e293b">Layer 2. Data Adapter, Validation &amp; Deterministic Computation Engine (GET /api/students)</text>
+
+  <rect x="24" y="229" width="224" height="28" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="136" y="246.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#0c4a6e">Contract, FK, Grade &amp; Synthetic Validator</text>
+
+  <rect x="266" y="229" width="228" height="28" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="380" y="246.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#0c4a6e">Module Progress &amp; Weighted GPA Engine</text>
+
+  <rect x="512" y="229" width="224" height="28" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="624" y="246.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#0c4a6e">Atomic Snapshot Rejection &amp; Fallback</text>
+
+  <!-- Vertical Connectors between Layer 1 and Layer 2 (in gap y=266..286) -->
+  <line x1="141" y1="286" x2="141" y2="268" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <line x1="380" y1="286" x2="380" y2="268" stroke="#334155" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <line x1="636" y1="286" x2="636" y2="268" stroke="#64748b" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arrow-dashed)"/>
+
+  <!-- Layer 1: Curriculum & Data Source Layer (y=286..346) -->
+  <rect x="12" y="286" width="736" height="60" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="22" y="301" font-size="10.5" font-weight="700" fill="#1e293b">Layer 1. Official Curriculum Catalog &amp; Swappable Data Source Layer</text>
+
+  <rect x="24" y="309" width="234" height="28" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="141" y="326.5" text-anchor="middle" font-size="9.2" font-weight="600" fill="#0c4a6e">Official Catalog (4 Col, 24 Dept, 234 Mod)</text>
+
+  <rect x="274" y="309" width="246" height="28" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="397" y="326.5" text-anchor="middle" font-size="9.2" font-weight="600" fill="#0c4a6e">Synthetic Source (1,000 Stu / 3,789 Items)</text>
+
+  <rect x="536" y="309" width="200" height="28" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <text x="636" y="326.5" text-anchor="middle" font-size="9.2" font-weight="600" fill="#334155">Future SIS API &amp; Persistent Store</text>
+</svg>
+</div><div class="figure-caption">Figure 1. Overall Architecture of the Human–AI Collaborative Advising System.</div></div>
+<ul class="body-ul"><li><strong>Layer 1 (공식 교육과정 카탈로그 및 교체 가능 데이터 소스):</strong> 공개 모듈 가이드북에서 추출한 불변 카탈로그(단과대학·학과·모듈·교과목 로드맵)와 외부 편집 가능 학생/이수 원자료(현재 Google Sheets 읽기 전용 CSV, 향후 기관 SIS API 및 영속 DB)를 물리적으로 분리한다.</li><li><strong>Layer 2 (데이터 어댑터·검증 및 결정론적 계산 엔진):</strong> <code>GET /api/students</code> 서버 엔드포인트가 학생 및 이수 CSV를 동시에 읽어 스키마, 외래키, 상태–평점 정합성, 합성 표식을 검증한 뒤 공식 모듈 요구학점 기준으로 이수율과 학점가중 평점을 재계산한다. 오류 감지 시 스냅샷 전체를 원자적으로 거부하고 직전 정상 상태를 보존한다.</li><li><strong>Layer 3 (인간–AI 협업 사건 및 근거 추적 계층):</strong> 현재 구현된 조건 기반 상담 브리핑을 출발점으로, 향후 AI 제안(입력 근거·규칙 버전·불확실성 포함), 교수자 검토(채택/수정/기각/보류 사유), 학생 최종 결정 및 성찰 로그를 독립 사건으로 기록하도록 인터페이스를 정의한다.</li><li><strong>Layer 4 (역할 분리 인터페이스 및 접근 통제 계층):</strong> 현재 교수자용 웹·모바일 대시보드(전체 현황, 학생 검색·필터, 학생 상세, 모듈 카탈로그)를 구현하였으며, 향후 학생용 자기설계·성찰 화면과 역할 기반 접근 통제(RBAC)·감사 로그를 결합한다.</li></ul>
+<h3 class="sub-heading">3.3 설계 요구 후보(REQ-M01–M08)와 교수자 과업(T01–T08) 매핑</h3>
+<p class="body-p">실제 요구조사(교수자·학생 각 12쌍 중요도–현재 수준 문항 R01–R12)와 전문가 델파이·FGI 실시에 앞서, 질문·코딩 체계와 프로토타입 예외 시나리오의 누락을 사전 점검하기 위해 가상 전문가 프로필 9인(교육과정, 상담, 기술, UX, 정보보호, 측정 등 72개 모의 서면 응답)을 작성하여 8개 초기 범주와 8개 설계 요구 후보(REQ-M01–M08)를 도출하였다. 이 자료는 실제 전문가 합의나 요구 우선순위가 아니라 설계 가설 및 시험 명세 점검용 산출물이며, 각 요구 후보를 8개 교수자 대표 과업(T01–T08) 및 16개 정상·예외 시험 계획과 1:1 이상으로 연결하였다(Table 2).</p>
+<div class="table-wrap"><div class="table-caption">Table 2. Mapping of Design Requirement Candidates, Faculty Tasks (T01–T08), and Prototype Status.</div><table><thead><tr><th>Req. ID</th><th>Design Requirement Candidate (Hypothesis)</th><th>Linked Tasks</th><th>Prototype &amp; Verification Status</th></tr></thead><tbody><tr><td>REQ-M01</td><td>Display selected module progress with official source, version, and scope boundary (defer unconfirmed graduation rules)</td><td>T01, T02, T03</td><td>UI &amp; catalog implemented; user task eval pending</td></tr><tr><td>REQ-M02</td><td>Persist advising feedback, agreed follow-up actions, and timestamp across sessions without duplicates</td><td>T05</td><td>UI form exists; persistent write deferred (<code>not_run</code>)</td></tr><tr><td>REQ-M03</td><td>Track student goal changes, rationales, and voluntary reflections without penalizing non-entry</td><td>T04</td><td>Designed in model; persistence deferred (<code>not_run</code>)</td></tr><tr><td>REQ-M04</td><td>Attach evidence, rule/model version, and uncertainty to proposals; log faculty adopt/edit/defer actions</td><td>T06</td><td>Rule briefing only; AI &amp; review log deferred (<code>not_run</code>)</td></tr><tr><td>REQ-M05</td><td>Enforce data contract, sync timestamp, atomic rejection on invalid records, and clean recovery</td><td>T03, T07</td><td><strong>Implemented &amp; isolated T07 verified</strong> (2/16 cases)</td></tr><tr><td>REQ-M06</td><td>Enforce server-side role-based read/write scope and prevent direct API leakage of advising notes</td><td>T08</td><td>Auth/RBAC deferred for public demo (<code>not_run</code>)</td></tr><tr><td>REQ-M07</td><td>Maintain overview-to-detail hierarchy, mobile layout, focus, and state consistency during refresh</td><td>T01, T05, T07</td><td>Responsive UI &amp; ID-ref sync implemented; eval pending</td></tr><tr><td>REQ-M08</td><td>Separate synthetic fixtures from real empirical evidence across instruments, logs, and reporting</td><td>T01–T08</td><td>Automated plan validator passed (8/8 checks)</td></tr></tbody></table></div>
+<p class="body-p">Table 2의 16개 정상·예외 시험 계획은 자동 검증기(<code>validate-synthetic-test-plan.cjs</code>)와 8개 단위 테스트를 통해 요구 ID·근거 구절·과업 매핑 및 “합성 자료를 실제 참여자로 변조하거나 미실시 사례를 통과로 표기할 경우 거부”하는 무결성 규칙을 통과하였다. 아울러 실제 제품 소스 점검에서 상담 일지 작성 버튼에 영속 저장 핸들러가 아직 연결되지 않았음을 확인하여 T04–T06 및 T08의 통과 판정을 명시적으로 보류하였다.</p>
+<h2 class="sec-heading">4. 프로토타입 개발 및 기술적 검증</h2>
+<h3 class="sub-heading">4.1 2026 공식 모듈 교육과정 구조화와 합성 학생 매칭</h3>
+<p class="body-p">프로토타입이 임의의 가짜 과목이 아닌 실제 대학 교육과정의 복잡성을 반영하도록, 동명대학교 2026학년도 공식 모듈 가이드북 [2]에서 지정 4개 단과대학의 교육과정 사실을 추출·구조화하였다(원문 HTML SHA-256 해시로 기준본 고정). 추출 결과 보건복지교육대학(8학과·82모듈), 뷰티예술대학(4학과·34모듈), 건축·디자인대학(4학과·41모듈), ICT융합대학(8학과·77모듈) 등 총 <strong>4개 단과대학, 24개 학과, 234개 모듈, 907개 교과목 로드맵 항목</strong>을 카탈로그 JSON으로 정규화하였으며, 234개 전 모듈에서 로드맵 항목 학점 합계와 공개 요구학점의 100% 일치를 검증하였다. 이때 907개는 고유 교과목 수가 아니라 모듈별 로드맵 요구 항목 수이며, ‘복수 과목 중 택1’ 표기와 공식 모듈 유형(계열공통·전공공통·전공심화·탐색·융합·이음)을 원문 그대로 보존하였다.</p>
+<p class="body-p">이어 실제 학생 개인정보 없이 전 학과·전 모듈 연결 범위를 검증하기 위해 고정 시드(<code>20261025</code>) 기반 합성 학생 <strong>1,000명</strong>(단과대학별 균등 250명, 24개 학과·234개 모듈 100% 포함)과 합성 이수 항목 <strong>3,789건</strong>을 생성·매칭하였다(초기 20,000건·256명 fixture는 개발 이력으로 분리). 학교 규모에 맞춘 운영 데모 원자료는 편집 가능한 Google Sheets에 관계형 탭(<code>Colleges</code> 4행, <code>Departments</code> 24행, <code>Modules</code> 234행, <code>ModuleCourses</code> 907행, <code>Students</code> 1,000행·33열, <code>StudentCourses</code> 3,789행·13열, <code>Guide</code>)으로 구축하였다. 모든 합성 학생에는 가상 식별자(<code>SYN-</code>)와 합성 표식 플래그를 부여하여 공식 교육과정 사실과 가상 이수 기록의 경계를 명확히 하였다.</p>
+<h3 class="sub-heading">4.2 교수자용 웹 프로토타입 및 데이터 계약 구현</h3>
+<p class="body-p">기존 교수자용 초기 배포본의 클라이언트 코드를 사전 점검한 결과, 초기 버전에는 새로고침 시 학생·성적·관계가 무작위로 바뀌고 요약 KPI가 고정 수치로 표시되며 상담 입력이 저장되지 않는 문제가 확인되었다. 이에 따라 본 연구에서는 TypeScript, React, Vite 및 Vercel Serverless Function 기반으로 소스 구조를 정비하고(<code>TU-Professor-Assistant</code>, 기준 커밋 <code>f23d853</code>), 모든 대시보드 지표가 동일한 검증 스냅샷에서 계산되도록 재구축하였다.</p>
+<p class="body-p">구현된 주요 화면과 동작은 다음과 같다. 첫째, <strong>대시보드 및 학생 관리 화면</strong>에서는 지도학생 1,000명의 평균 이수율, 상담 상태별(<code>Good</code>, <code>Warning</code>, <code>Request</code>, <code>Waiting</code>) 집계, 단과대학·학과·모듈별 다중 필터 및 검색 기능을 제공한다. 둘째, <strong>학생 상세 및 상담 브리핑 모달</strong>은 객체 복사가 아닌 학생 ID 참조 방식으로 연결되어, 백그라운드 동기화가 일어나더라도 열려 있는 학생 상세의 취득학점·이수율·평점과 교과목별 이수 상태(<code>completed</code>, <code>failed</code>, <code>in-progress</code>, <code>planned</code>)가 즉시 갱신된다. 셋째, <strong>모듈 카탈로그 조회 화면</strong>은 234개 공식 모듈의 유형·요구학점·교과목 로드맵을 탐색할 수 있도록 하며, 모든 화면과 출력 영역에 합성 자료 출처와 선택 모듈 한정 계산(졸업 판정 아님)임을 명시한다.</p>
+<p class="body-p">데이터 동기화 경로는 Figure 2(a)와 같이 단방향 읽기 전용 파이프라인으로 구현하였다. 서버 함수 <code>GET /api/students</code>는 <code>Cache-Control: no-store</code> 정책으로 <code>Students</code>(33열)와 <code>StudentCourses</code>(13열) CSV를 읽고 외래키, 중복 키, 합성 플래그, 미래 학년 과목 완료 금지, 상태–평점 규칙(<code>completed</code>는 0 초과~4.5, <code>failed</code>는 0, <code>in-progress</code>/<code>planned</code>는 공란)을 검증한다. 계산식에서 이수율은 <code>completed 학점 / 공식 모듈 요구학점</code>, 평점은 <code>completed</code>와 <code>failed</code> 과목의 학점가중 평균으로 산출하며, 미채점 과목만 존재할 경우 ‘미산출’로 표기한다.</p>
+<div class="figure-wrap"><div class="svg-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 264" width="760" height="264" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#047857"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="264" fill="#ffffff"/>
+
+  <!-- Top Section: Data Pipeline -->
+  <text x="14" y="18" font-size="10.5" font-weight="700" fill="#1e293b">(a) Read-Only Relational Sync &amp; Validation Pipeline (Seed 20261025, 1,000 Synthetic Students)</text>
+
+  <!-- Source Box -->
+  <rect x="14" y="27" width="166" height="92" rx="5" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="97" y="43" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">Data Sources</text>
+  <rect x="22" y="51" width="150" height="28" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+  <text x="97" y="63" text-anchor="middle" font-size="8.5" font-weight="600" fill="#0c4a6e">TU 2026 Catalog (SHA-256)</text>
+  <text x="97" y="74" text-anchor="middle" font-size="8" fill="#334155">234 Modules / 907 Items</text>
+  <rect x="22" y="84" width="150" height="28" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+  <text x="97" y="96" text-anchor="middle" font-size="8.5" font-weight="600" fill="#0c4a6e">Google Sheets CSV (Read-Only)</text>
+  <text x="97" y="107" text-anchor="middle" font-size="8" fill="#334155">Students 33c / Courses 13c</text>
+
+  <line x1="180" y1="73" x2="208" y2="73" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- API Validation Box -->
+  <rect x="210" y="27" width="182" height="92" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="301" y="43" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e3a8a">GET /api/students (No-Store)</text>
+  <text x="220" y="58" font-size="8.4" fill="#1e293b">1. Schema &amp; FK Key Integrity Check</text>
+  <text x="220" y="71" font-size="8.4" fill="#1e293b">2. Status / Grade Rule (0-4.5, Fail=0)</text>
+  <text x="220" y="84" font-size="8.4" fill="#1e293b">3. Synthetic-Flag &amp; Credit Recompute</text>
+  <text x="220" y="97" font-size="8.4" fill="#1e293b">4. Snapshot Hash (SHA-256 Revision)</text>
+  <text x="220" y="110" font-size="8" fill="#475569">POST / Write Rejected (HTTP 405)</text>
+
+  <!-- Valid Path -->
+  <path d="M 392 52 L 434 52" stroke="#047857" stroke-width="1.4" marker-end="url(#arr-green)"/>
+  <text x="413" y="47" text-anchor="middle" font-size="8" font-weight="700" fill="#047857">200 OK</text>
+
+  <rect x="436" y="27" width="150" height="44" rx="4" fill="#ecfdf5" stroke="#047857" stroke-width="1.2"/>
+  <text x="511" y="42" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">Atomic State Update</text>
+  <text x="511" y="55" text-anchor="middle" font-size="8" fill="#064e3b">Refresh KPIs, Filters &amp; Detail</text>
+  <text x="511" y="66" text-anchor="middle" font-size="7.8" fill="#064e3b">(60s Polling / Manual Sync)</text>
+
+  <!-- Invalid Path -->
+  <path d="M 392 96 L 434 96" stroke="#b91c1c" stroke-width="1.4" marker-end="url(#arr-red)"/>
+  <text x="413" y="91" text-anchor="middle" font-size="8" font-weight="700" fill="#b91c1c">502 Err</text>
+
+  <rect x="436" y="77" width="150" height="42" rx="4" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="511" y="93" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">Reject Entire Snapshot</text>
+  <text x="511" y="107" text-anchor="middle" font-size="8" fill="#7f1d1d">Keep Last Valid Data + Alert</text>
+
+  <!-- UI Box -->
+  <line x1="586" y1="49" x2="612" y2="64" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+  <line x1="586" y1="98" x2="612" y2="83" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <rect x="614" y="27" width="132" height="92" rx="5" fill="#f8fafc" stroke="#0369a1" stroke-width="1.3"/>
+  <text x="680" y="45" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0c4a6e">React UI State</text>
+  <text x="680" y="61" text-anchor="middle" font-size="8.3" fill="#334155">ID-Ref Student Modal</text>
+  <text x="680" y="75" text-anchor="middle" font-size="8.3" fill="#334155">Provenance &amp; Badge</text>
+  <text x="680" y="89" text-anchor="middle" font-size="8.3" fill="#334155">Desktop 1440px</text>
+  <text x="680" y="103" text-anchor="middle" font-size="8.3" fill="#334155">Mobile 390px</text>
+
+  <!-- Divider -->
+  <line x1="14" y1="132" x2="746" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- Bottom Section: T07 5-Stage Trace -->
+  <text x="14" y="149" font-size="10.5" font-weight="700" fill="#1e293b">(b) Isolated T07 Fault-Injection &amp; Recovery Verification Sequence (SC-05-P / SC-05-N, 0 Page Errors)</text>
+
+  <!-- Stage 1 -->
+  <rect x="14" y="160" width="132" height="90" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="1.2"/>
+  <text x="80" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">1. initial (HTTP 200)</text>
+  <text x="80" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">All completed / GPA 3.0</text>
+  <line x1="24" y1="198" x2="136" y2="198" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="80" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#065f46">UI: 100% / GPA 3.0</text>
+  <text x="80" y="226" text-anchor="middle" font-size="8" fill="#334155">Revision R0 loaded</text>
+  <text x="80" y="240" text-anchor="middle" font-size="8" fill="#334155">No alert displayed</text>
+
+  <line x1="146" y1="205" x2="162" y2="205" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Stage 2 -->
+  <rect x="164" y="160" width="132" height="90" rx="5" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="230" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">2. invalid (HTTP 502)</text>
+  <text x="230" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">failed + grade 3.0</text>
+  <line x1="174" y1="198" x2="286" y2="198" stroke="#fecaca" stroke-width="1"/>
+  <text x="230" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#991b1b">UI Kept: 100% / 3.0</text>
+  <text x="230" y="226" text-anchor="middle" font-size="8" fill="#334155">Snapshot rejected</text>
+  <text x="230" y="240" text-anchor="middle" font-size="8" fill="#334155">role="alert" active</text>
+
+  <line x1="296" y1="205" x2="312" y2="205" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Stage 3 -->
+  <rect x="314" y="160" width="132" height="90" rx="5" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="380" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">3. unavailable (502)</text>
+  <text x="380" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">CSV fetch exception</text>
+  <line x1="324" y1="198" x2="436" y2="198" stroke="#fecaca" stroke-width="1"/>
+  <text x="380" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#991b1b">UI Kept: 100% / 3.0</text>
+  <text x="380" y="226" text-anchor="middle" font-size="8" fill="#334155">Zero data corruption</text>
+  <text x="380" y="240" text-anchor="middle" font-size="8" fill="#334155">role="alert" active</text>
+
+  <line x1="446" y1="205" x2="462" y2="205" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Stage 4 -->
+  <rect x="464" y="160" width="132" height="90" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="530" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#1e3a8a">4. changed (HTTP 200)</text>
+  <text x="530" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">failed + grade 0.0</text>
+  <line x1="474" y1="198" x2="586" y2="198" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="530" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#1e3a8a">UI: 87% / GPA 2.6</text>
+  <text x="530" y="226" text-anchor="middle" font-size="8" fill="#334155">Revision updated</text>
+  <text x="530" y="240" text-anchor="middle" font-size="8" fill="#334155">Alert cleared auto</text>
+
+  <line x1="596" y1="205" x2="612" y2="205" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Stage 5 -->
+  <rect x="614" y="160" width="132" height="90" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="1.2"/>
+  <text x="680" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">5. restored (HTTP 200)</text>
+  <text x="680" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">Baseline CSV re-applied</text>
+  <line x1="624" y1="198" x2="736" y2="198" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="680" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#065f46">UI: 100% / GPA 3.0</text>
+  <text x="680" y="226" text-anchor="middle" font-size="8" fill="#334155">Revision R0 restored</text>
+  <text x="680" y="240" text-anchor="middle" font-size="8" fill="#334155">0 overflow / 0 errors</text>
+</svg>
+</div><div class="figure-caption">Figure 2. Relational Data Pipeline and Isolated T07 Failure–Recovery Verification Flow.</div></div>
+<h3 class="sub-heading">4.3 통합 동기화 및 T07 격리 오류·복구 검증 결과</h3>
+<p class="body-p">구현된 프로토타입의 기술적 신뢰성은 자동 단위 테스트, 실제 시트 왕복 동기화 점검, 그리고 격리된 T07(SC-05-P/SC-05-N) 오류 주입·복구 시험의 세 층위에서 검증하였다(Table 3).</p>
+<p class="body-p">먼저 코드 수준의 데이터 변환·CSV 파싱·제약 검증·HTTP 메서드 제한에 대한 6개 초기 테스트와 TU 교육과정 매칭 9개 자동 테스트, TypeScript 타입 검사 및 Vite 프로덕션 빌드를 모두 통과하였다. 운영 API(<code>GET /api/students</code>)는 HTTP 200으로 학생 1,000명·이수 항목 3,789건·234개 모듈 전체를 반환하였고(응답 크기 약 1.81 MB), 실제 Google Sheets에서 첫 학생의 과목 상태를 <code>completed / 2.5</code>에서 <code>failed / 0</code>으로 변경했을 때 60초 갱신 경로를 통해 열린 학생 상세가 <code>3/15학점(20%)·GPA 3.17</code>에서 <code>1/15학점(7%)·GPA 1.50</code>으로 자동 갱신됨을 확인하였다. 이어 <code>failed / 3.0</code>의 잘못된 조합을 입력했을 때 API가 신규 스냅샷 전체를 거부하고 마지막 정상 화면을 유지했으며, 원상복원 시 초기 수치로 정상 회귀하였다.</p>
+<p class="body-p">더 나아가 운영 시트를 훼손하지 않는 재현 가능한 검증을 위해 Figure 2(b)의 5단계 격리 T07 시험을 수행하였다. 실제 <code>api/students.ts</code> 핸들러에 생성 CSV fixture만 주입하고, 반환된 응답을 배포 프런트엔드에 PC(1440px)와 모바일(390px) 뷰포트에서 순차 재생한 결과는 다음과 같다. ① <code>initial</code>(HTTP 200): 전 과목 완료·평점 3.0 입력 시 화면에 <code>100% / GPA 3.0</code> 표시, ② <code>invalid</code>(HTTP 502): <code>failed / 3.0</code> 불일치 입력 시 핸들러가 오류만 반환하고 UI는 <code>100% / GPA 3.0</code>을 보존하며 <code>role="alert"</code> 생성, ③ <code>unavailable</code>(HTTP 502): CSV fetch 예외 발생 시에도 기존 정상 데이터 보존 및 오류 알림 유지, ④ <code>changed</code>(HTTP 200): <code>failed / 0</code> 정상 변경 시 열린 상세가 <code>87% / GPA 2.6</code>으로 갱신되고 오류 알림 자동 해제, ⑤ <code>restored</code>(HTTP 200): 초기 CSV 재적용 시 <code>100% / GPA 3.0</code> 및 초기 revision 복원. 아울러 쓰기 요청(<code>POST</code>)은 HTTP 405로 차단되었으며, 두 뷰포트 모두에서 가로 넘침과 JavaScript 런타임 오류는 0건이었다.</p>
+<div class="table-wrap"><div class="table-caption">Table 3. Summary of Prototype Implementation and Technical Verification Results (Real Participants = 0).</div><table><thead><tr><th>Verification Scope</th><th>Target &amp; Data Scale</th><th>Observed Technical Outcome</th><th>Evidentiary Boundary</th></tr></thead><tbody><tr><td>Curriculum Structuring</td><td>4 Colleges, 24 Depts, 234 Modules, 907 Items (SHA-256)</td><td>100% match between roadmap sum and official required credits</td><td>Single-module catalog only; substitution/graduation rules excluded</td></tr><tr><td>Synthetic Matching</td><td>1,000 Students, 3,789 Enrollments (Seed <code>20261025</code>)</td><td>Full coverage of 24 depts &amp; 234 modules; synthetic flag enforced</td><td>Not real student distribution; 0 real human participants</td></tr><tr><td>Live Sheet Sync &amp; Build</td><td><code>GET /api/students</code> (33+13 CSV cols), TS/Vite build</td><td>HTTP 200 (1.81 MB), 9+6 automated tests passed, live edit/reject/restore OK</td><td>Read-only 1-way sync; throughput/concurrency load untested</td></tr><tr><td>Isolated T07 Validation</td><td>5-stage fixture (initial, invalid, unavailable, changed, restored)</td><td>HTTP 200 -&gt; 502 -&gt; 502 -&gt; 200 -&gt; 200, POST 405, 0 page errors (1440px/390px)</td><td>Isolated handler + replay test; alert inside modal needs UX check</td></tr><tr><td>Scenario Plan Integrity</td><td>8 Req. candidates × 2 (16 normal/exception cases)</td><td>8/8 validator tests passed; tampering with status/N rejected</td><td>Document validation only; product task execution = 0</td></tr></tbody></table></div>
+<h2 class="sec-heading">5. 논의 및 결론</h2>
+<p class="body-p">본 연구는 자기설계 모듈형 교육과정의 어드바이징을 단순 과목 추천이나 지표 나열이 아니라, 공식 교육과정 규칙, 데이터 출처 투명성, 오류 내성 동기화, 인간–AI 사건 분리가 결합된 협업 문제로 정식화하고 이를 프로토타입과 격리 기술 검증으로 구체화하였다. 학술적·실무적 의의는 세 가지로 요약된다. 첫째, 기존 LAD 및 대학 어드바이징 연구가 주로 성과 지표 시각화나 위험 예측에 집중했던 것과 달리 [8, 14], 모듈형 교육과정의 공식 카탈로그 정합성과 Human-in-the-loop 사건 분리(AI 제안–교수자 검토–학생 확정·성찰)를 4계층 아키텍처로 통합 제시하였다. 둘째, 실제 학생 개인정보를 사용하지 않고도 공식 교육과정 234개 모듈·907개 로드맵 항목과 1,000명의 합성 학생 데이터를 결합해 API 스키마 검증, 원자적 오류 거부, 모바일 반응형 일관성까지 사전 검증할 수 있는 재현 가능한 개발 프로토콜을 실증하였다 [19, 20]. 셋째, T07 격리 검증 과정에서 오류 알림(<code>role="alert"</code>)이 배경 동기화 패널에 위치해 열린 학생 상세 모달 내부에서의 즉각적 인지가 약화될 수 있다는 구체적 UX 개선 지점을 조기에 발견하였다.</p>
+<p class="body-p">본 연구에는 명확한 한계와 증거 경계가 존재한다. 첫째, 본 연구는 실제 교수자·학생·전문가 참여자가 0명인 설계 및 기술 검증 단계이므로, 도출된 8개 설계 요구 후보는 실증적으로 타당화된 우선순위가 아니며 사용성, 수용도, 상담의 질 및 학습 성과 향상 효과를 입증하지 않는다. 둘째, 현재 프로토타입은 단방향 읽기 전용 동기화와 규칙 기반 상담 브리핑에 머물러 있으며, 상담·목표·성찰의 영속 저장(T04–T05), 실제 생성형 AI 제안과 교수자 수정 이력 추적(T06), 서버 측 역할 권한 통제(T08)는 미구현 보류 상태이다. 셋째, 현재 계산은 단일 선택 모듈 기준으로 한정되어 다중 모듈 조합과 공식 졸업 판정을 포괄하지 못한다.</p>
+<p class="body-p">향후 연구에서는 첫째, 기관 승인 절차와 함께 교수자·학생 대상 12쌍 요구조사(대응표본 검정, Borich 요구도, Locus for Focus 분석)와 전문가 타당화(델파이/FGI)를 실시하여 설계 요구 후보를 실증적으로 수정·확정할 계획이다. 둘째, 영속 데이터베이스와 역할 기반 접근 통제, 모달 내부 출처·오류 요약 표시, 그리고 생성형 AI 제안–교수자 검토–학생 확정 사건 로그를 구현하여 T01–T08 전체 16개 과업 시나리오에 대한 실제 사용자 형성평가를 수행하고자 한다.</p>
+<div class="disclosure-box"><strong>생성형 AI 활용 및 연구윤리 공개 (Generative AI &amp; Ethics Disclosure):</strong> 본 연구의 프로토타입 사전 코드 점검, 합성 데이터·모의 시나리오 검증 스크립트 보조 및 원고 표현 교정 과정에 생성형 AI 도구가 보조적으로 활용되었으며, 모든 설계 결정, 사실 검증, 테스트 실행 결과 해석 및 최종 원고에 대한 학술적 책임은 연구자에게 있다. 아울러 본 연구는 실제 인간 대상자를 포함하지 않는 공개 교육과정 및 합성 데이터 기반 연구로서, 젠더혁신 정책상 생물학적 성(sex)과 사회문화적 젠더(gender) 보고는 향후 실증 연구 단계에서 적용한다.</div>
+<h2 class="sec-heading ref-heading">References</h2><div class="references">
+<p class="ref-item"><span class="ref-num">[1]</span><span class="ref-body">Kim, B., &amp; Lee, Y. (2025). Designing liberal-arts-based micro-degrees: Based on an analysis of K University's general education curriculum. <em>Korean Journal of General Education</em>, 19(6), 37-54. DOI : 10.46392/kjge.2025.19.6.37</span></p>
+<p class="ref-item"><span class="ref-num">[2]</span><span class="ref-body">Tongmyong University. (n.d.). <em>2026 Tongmyong University Module Guidebook</em> (2026학년도 동명대학교 모듈 가이드북). Retrieved October 25, 2026, from <span class="url">https://www.tu.ac.kr/web/module-guidebook.html</span></span></p>
+<p class="ref-item"><span class="ref-num">[3]</span><span class="ref-body">Lim, S. (2024). A study on the experience of utilizing instructor lecture support dashboards: Focusing on University A. <em>Journal of Teaching &amp; Learning Research</em>, 17(3), 33-56. DOI : 10.23122/kactl.2024.17.3.002</span></p>
+<p class="ref-item"><span class="ref-num">[4]</span><span class="ref-body">Han, H., &amp; Lee, D. (2025). Exploring elementary school teachers' perceptions of generative artificial intelligence and teacher collaboration in instructional design. <em>The Journal of Korean Association of Computer Education</em>, 28(10), 20-30. DOI : 10.32431/kace.2025.28.10.003</span></p>
+<p class="ref-item"><span class="ref-num">[5]</span><span class="ref-body">Choi, B., Jeon, S., Yang, H., &amp; Jung, G. (2025). A study on the development of general education micro-degree programs: Focusing on 'K' University. <em>Korean Journal of General Education</em>, 19(3), 157-176. DOI : 10.46392/kjge.2025.19.3.157</span></p>
+<p class="ref-item"><span class="ref-num">[6]</span><span class="ref-body">Jin, S.-H., &amp; Yoo, M. (2024). A systematic literature review on the educational use of generative AI: Focusing on self-regulated learning. <em>Journal of Educational Information and Media</em>, 30(6), 1613-1634. DOI : 10.15833/KAFEIAM.30.6.1613</span></p>
+<p class="ref-item"><span class="ref-num">[7]</span><span class="ref-body">Kim, K., &amp; Kim, J. (2025). The development of AI agent components and framework to support teaching and learning in the university metaverse environment. <em>Journal of Educational Technology</em>, 41(4), 1367-1420. DOI : 10.17232/KSET.41.4.1367</span></p>
+<p class="ref-item"><span class="ref-num">[8]</span><span class="ref-body">Kaliisa, R., Misiejuk, K., López-Pernas, S., Khalil, M., &amp; Saqr, M. (2024, March). Have learning analytics dashboards lived up to the hype? A systematic review of impact on students' achievement, motivation, participation and attitude. <em>Proceedings of the 14th Learning Analytics and Knowledge Conference</em>, Kyoto, Japan (295-304). DOI : 10.1145/3636555.3636884</span></p>
+<p class="ref-item"><span class="ref-num">[9]</span><span class="ref-body">Alfredo, R. D., Echeverria, V., Zhao, L., Lawrence, L., Fan, J. X., Yan, L., Li, X., Swiecki, Z., Gašević, D., &amp; Martinez-Maldonado, R. (2024). Designing a human-centred learning analytics dashboard in-use. <em>Journal of Learning Analytics</em>, 11(3), 62-81. DOI : 10.18608/jla.2024.8487</span></p>
+<p class="ref-item"><span class="ref-num">[10]</span><span class="ref-body">Karademir, O., Di Mitri, D., Schneider, J., Jivet, I., Allmang, J., Gombert, S., Kubsch, M., Neumann, K., &amp; Drachsler, H. (2024). I don't have time! But keep me in the loop: Co-designing requirements for a learning analytics cockpit with teachers. <em>Journal of Computer Assisted Learning</em>, 40(6), 2681-2699. DOI : 10.1111/jcal.12997</span></p>
+<p class="ref-item"><span class="ref-num">[11]</span><span class="ref-body">Chung-Ang University. (n.d.). <em>CAU e-Advisor System Introduction</em> (CAU e-Advisor 시스템 소개). Retrieved November 8, 2026, from <span class="url">https://eadvisor.cau.ac.kr/main/popup/introducePop.do</span></span></p>
+<p class="ref-item"><span class="ref-num">[12]</span><span class="ref-body">Hanyang University YK Intercollege. (n.d.). <em>Life Design Center</em> (라이프디자인센터). Retrieved November 8, 2026, from <span class="url">https://intercollege.hanyang.ac.kr/01_intro/intro10.html</span></span></p>
+<p class="ref-item"><span class="ref-num">[13]</span><span class="ref-body">Carnegie Mellon University. (n.d.). <em>Stellic Frequently Asked Questions</em>. Retrieved November 8, 2026, from <span class="url">https://www.cmu.edu/es/stellic/faqs.html</span></span></p>
+<p class="ref-item"><span class="ref-num">[14]</span><span class="ref-body">The Open University. (n.d.). <em>OU Analyse</em>. Retrieved November 8, 2026, from <span class="url">https://research.stem.open.ac.uk/ouanalyse/</span></span></p>
+<p class="ref-item"><span class="ref-num">[15]</span><span class="ref-body">Lim, C., Lim, E., Eom, T., Lee, E., Jeong, Y., &amp; Lim, M. (2024). Developing a teacher facing dashboard prototype of AI courseware for supporting instructional design: Focused on elementary mathematics. <em>Journal of Educational Information and Media</em>, 30(3), 907-932. DOI : 10.15833/KAFEIAM.30.3.907</span></p>
+<p class="ref-item"><span class="ref-num">[16]</span><span class="ref-body">Lim, E., Wang, H., Park, J., Ko, J., Lim, C., &amp; Yoo, Y. (2025). Designing a mathematics dashboard for data-driven personalized instruction: Focusing on the cognitive diagnostic assessment platform 'MathCoDi'. <em>Journal of Educational Technology</em>, 41(2), 509-546. DOI : 10.17232/KSET.41.2.509</span></p>
+<p class="ref-item"><span class="ref-num">[17]</span><span class="ref-body">Na, E. (2026). Development of a university performance indicator dashboard applying the rapid prototyping model: Focusing on the use of Google Data Studio at H University. <em>Journal of Educational Information and Media</em>, 32(4), 2261-2288. DOI : 10.15833/kaeim.2026.32.4.016</span></p>
+<p class="ref-item"><span class="ref-num">[18]</span><span class="ref-body">Mohseni, Z. A., &amp; Masiello, I. (2026). Co-designing, developing, and implementing multiple learning analytics dashboards for data-driven decision-making in education: A design-based research approach. <em>Educational Technology Research and Development</em>, 74, 517-548. DOI : 10.1007/s11423-025-10577-9</span></p>
+<p class="ref-item"><span class="ref-num">[19]</span><span class="ref-body">Agal, S. (2026). A privacy preserving synthetic learner dataset for learning analytics in technology enhanced higher education. <em>Scientific Reports</em>, 16, Article 14772. DOI : 10.1038/s41598-026-44990-8</span></p>
+<p class="ref-item"><span class="ref-num">[20]</span><span class="ref-body">Tiukhova, E., Meller, G., Van Landuyt, D., De Laet, T., Baesens, B., &amp; Snoeck, M. (2026). Real enough to matter? Implications of synthetic data for reproducible learning analytics. <em>Proceedings of the 19th International Conference on Educational Data Mining</em> (243-255). DOI : 10.5281/zenodo.21039709</span></p>
+</div><div class="author-bio-box"><strong>[최종 게재 확정 시 기재 · 심사 시 삭제] 저자 소개 (Author Biography) 및 사사 (Acknowledgement)</strong>  <br/>- <strong>사사:</strong> 본 연구는 2026년도 교육부 및 한국연구재단 인문사회학술연구교수(B유형) 지원사업의 지원을 받아 수행된 연구임(과제번호: 최종본 기재).  <br/>- <strong>제1저자 / 교신저자:</strong> (성명, 사진, 학력, 주요 경력, 관심 분야, E-mail, ORCID — 최종 게재 확정 시 학회 공식 HWP 양식에 맞춰 작성)</div>
+  </main>
+</body>
+</html>

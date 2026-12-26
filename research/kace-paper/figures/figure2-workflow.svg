@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 264" width="760" height="264" font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#047857"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="264" fill="#ffffff"/>
+
+  <!-- Top Section: Data Pipeline -->
+  <text x="14" y="18" font-size="10.5" font-weight="700" fill="#1e293b">(a) Read-Only Relational Sync &amp; Validation Pipeline (Seed 20261025, 1,000 Synthetic Students)</text>
+
+  <!-- Source Box -->
+  <rect x="14" y="27" width="166" height="92" rx="5" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="97" y="43" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">Data Sources</text>
+  <rect x="22" y="51" width="150" height="28" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+  <text x="97" y="63" text-anchor="middle" font-size="8.5" font-weight="600" fill="#0c4a6e">TU 2026 Catalog (SHA-256)</text>
+  <text x="97" y="74" text-anchor="middle" font-size="8" fill="#334155">234 Modules / 907 Items</text>
+  <rect x="22" y="84" width="150" height="28" rx="3" fill="#e0f2fe" stroke="#0369a1" stroke-width="1"/>
+  <text x="97" y="96" text-anchor="middle" font-size="8.5" font-weight="600" fill="#0c4a6e">Google Sheets CSV (Read-Only)</text>
+  <text x="97" y="107" text-anchor="middle" font-size="8" fill="#334155">Students 33c / Courses 13c</text>
+
+  <line x1="180" y1="73" x2="208" y2="73" stroke="#334155" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- API Validation Box -->
+  <rect x="210" y="27" width="182" height="92" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.3"/>
+  <text x="301" y="43" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e3a8a">GET /api/students (No-Store)</text>
+  <text x="220" y="58" font-size="8.4" fill="#1e293b">1. Schema &amp; FK Key Integrity Check</text>
+  <text x="220" y="71" font-size="8.4" fill="#1e293b">2. Status / Grade Rule (0-4.5, Fail=0)</text>
+  <text x="220" y="84" font-size="8.4" fill="#1e293b">3. Synthetic-Flag &amp; Credit Recompute</text>
+  <text x="220" y="97" font-size="8.4" fill="#1e293b">4. Snapshot Hash (SHA-256 Revision)</text>
+  <text x="220" y="110" font-size="8" fill="#475569">POST / Write Rejected (HTTP 405)</text>
+
+  <!-- Valid Path -->
+  <path d="M 392 52 L 434 52" stroke="#047857" stroke-width="1.4" marker-end="url(#arr-green)"/>
+  <text x="413" y="47" text-anchor="middle" font-size="8" font-weight="700" fill="#047857">200 OK</text>
+
+  <rect x="436" y="27" width="150" height="44" rx="4" fill="#ecfdf5" stroke="#047857" stroke-width="1.2"/>
+  <text x="511" y="42" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">Atomic State Update</text>
+  <text x="511" y="55" text-anchor="middle" font-size="8" fill="#064e3b">Refresh KPIs, Filters &amp; Detail</text>
+  <text x="511" y="66" text-anchor="middle" font-size="7.8" fill="#064e3b">(60s Polling / Manual Sync)</text>
+
+  <!-- Invalid Path -->
+  <path d="M 392 96 L 434 96" stroke="#b91c1c" stroke-width="1.4" marker-end="url(#arr-red)"/>
+  <text x="413" y="91" text-anchor="middle" font-size="8" font-weight="700" fill="#b91c1c">502 Err</text>
+
+  <rect x="436" y="77" width="150" height="42" rx="4" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="511" y="93" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">Reject Entire Snapshot</text>
+  <text x="511" y="107" text-anchor="middle" font-size="8" fill="#7f1d1d">Keep Last Valid Data + Alert</text>
+
+  <!-- UI Box -->
+  <line x1="586" y1="49" x2="612" y2="64" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+  <line x1="586" y1="98" x2="612" y2="83" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <rect x="614" y="27" width="132" height="92" rx="5" fill="#f8fafc" stroke="#0369a1" stroke-width="1.3"/>
+  <text x="680" y="45" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0c4a6e">React UI State</text>
+  <text x="680" y="61" text-anchor="middle" font-size="8.3" fill="#334155">ID-Ref Student Modal</text>
+  <text x="680" y="75" text-anchor="middle" font-size="8.3" fill="#334155">Provenance &amp; Badge</text>
+  <text x="680" y="89" text-anchor="middle" font-size="8.3" fill="#334155">Desktop 1440px</text>
+  <text x="680" y="103" text-anchor="middle" font-size="8.3" fill="#334155">Mobile 390px</text>
+
+  <!-- Divider -->
+  <line x1="14" y1="132" x2="746" y2="132" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- Bottom Section: T07 5-Stage Trace -->
+  <text x="14" y="149" font-size="10.5" font-weight="700" fill="#1e293b">(b) Isolated T07 Fault-Injection &amp; Recovery Verification Sequence (SC-05-P / SC-05-N, 0 Page Errors)</text>
+
+  <!-- Stage 1 -->
+  <rect x="14" y="160" width="132" height="90" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="1.2"/>
+  <text x="80" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">1. initial (HTTP 200)</text>
+  <text x="80" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">All completed / GPA 3.0</text>
+  <line x1="24" y1="198" x2="136" y2="198" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="80" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#065f46">UI: 100% / GPA 3.0</text>
+  <text x="80" y="226" text-anchor="middle" font-size="8" fill="#334155">Revision R0 loaded</text>
+  <text x="80" y="240" text-anchor="middle" font-size="8" fill="#334155">No alert displayed</text>
+
+  <line x1="146" y1="205" x2="162" y2="205" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Stage 2 -->
+  <rect x="164" y="160" width="132" height="90" rx="5" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="230" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">2. invalid (HTTP 502)</text>
+  <text x="230" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">failed + grade 3.0</text>
+  <line x1="174" y1="198" x2="286" y2="198" stroke="#fecaca" stroke-width="1"/>
+  <text x="230" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#991b1b">UI Kept: 100% / 3.0</text>
+  <text x="230" y="226" text-anchor="middle" font-size="8" fill="#334155">Snapshot rejected</text>
+  <text x="230" y="240" text-anchor="middle" font-size="8" fill="#334155">role="alert" active</text>
+
+  <line x1="296" y1="205" x2="312" y2="205" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Stage 3 -->
+  <rect x="314" y="160" width="132" height="90" rx="5" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.2"/>
+  <text x="380" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#991b1b">3. unavailable (502)</text>
+  <text x="380" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">CSV fetch exception</text>
+  <line x1="324" y1="198" x2="436" y2="198" stroke="#fecaca" stroke-width="1"/>
+  <text x="380" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#991b1b">UI Kept: 100% / 3.0</text>
+  <text x="380" y="226" text-anchor="middle" font-size="8" fill="#334155">Zero data corruption</text>
+  <text x="380" y="240" text-anchor="middle" font-size="8" fill="#334155">role="alert" active</text>
+
+  <line x1="446" y1="205" x2="462" y2="205" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Stage 4 -->
+  <rect x="464" y="160" width="132" height="90" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="530" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#1e3a8a">4. changed (HTTP 200)</text>
+  <text x="530" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">failed + grade 0.0</text>
+  <line x1="474" y1="198" x2="586" y2="198" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="530" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#1e3a8a">UI: 87% / GPA 2.6</text>
+  <text x="530" y="226" text-anchor="middle" font-size="8" fill="#334155">Revision updated</text>
+  <text x="530" y="240" text-anchor="middle" font-size="8" fill="#334155">Alert cleared auto</text>
+
+  <line x1="596" y1="205" x2="612" y2="205" stroke="#334155" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- Stage 5 -->
+  <rect x="614" y="160" width="132" height="90" rx="5" fill="#ecfdf5" stroke="#047857" stroke-width="1.2"/>
+  <text x="680" y="175" text-anchor="middle" font-size="9" font-weight="700" fill="#065f46">5. restored (HTTP 200)</text>
+  <text x="680" y="190" text-anchor="middle" font-size="8.3" fill="#1e293b">Baseline CSV re-applied</text>
+  <line x1="624" y1="198" x2="736" y2="198" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="680" y="212" text-anchor="middle" font-size="8.5" font-weight="600" fill="#065f46">UI: 100% / GPA 3.0</text>
+  <text x="680" y="226" text-anchor="middle" font-size="8" fill="#334155">Revision R0 restored</text>
+  <text x="680" y="240" text-anchor="middle" font-size="8" fill="#334155">0 overflow / 0 errors</text>
+</svg>

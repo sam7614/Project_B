@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 285" width="760" height="285">
+  <defs>
+    <style>
+      .font { font-family: "Malgun Gothic", "Noto Sans KR", Arial, sans-serif; }
+      .hdr { font-size: 10px; font-weight: 700; fill: #ffffff; }
+      .title { font-size: 9.8px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 8.3px; fill: #334155; }
+      .tiny { font-size: 7.7px; fill: #475569; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 7.8px; fill: #1e3a8a; }
+    </style>
+    <marker id="ar2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="ar2g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="285" fill="#ffffff"/>
+
+  <!-- Left Panel: Prototype UI Structure (Wireframe) -->
+  <rect x="10" y="10" width="405" height="265" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="10" y="10" width="405" height="24" rx="8" fill="#1e293b"/>
+  <rect x="10" y="26" width="405" height="8" fill="#1e293b"/>
+  <text x="22" y="26" class="font hdr">TU-Professor-Assistant (commit f23d853) — PC 1440px / 모바일 390px</text>
+
+  <!-- Top Sync Bar -->
+  <rect x="20" y="42" width="385" height="26" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="26" y="48" width="92" height="14" rx="3" fill="#dbeafe"/>
+  <text x="72" y="58" text-anchor="middle" class="font tiny" style="font-weight:700;fill:#1e40af;">출처: 합성 시트(1,000)</text>
+  <rect x="124" y="48" width="66" height="14" rx="3" fill="#0f766e"/>
+  <text x="157" y="58" text-anchor="middle" class="font tiny" style="font-weight:700;fill:#ffffff;">지금 동기화</text>
+  <text x="197" y="58" class="font tiny">60초 활성탭 폴링 | 최근 반영시각</text>
+  <rect x="330" y="48" width="69" height="14" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="0.7"/>
+  <text x="364" y="58" text-anchor="middle" class="font tiny" style="font-weight:700;fill:#b91c1c;">role="alert"</text>
+
+  <!-- KPI Row -->
+  <rect x="20" y="75" width="91" height="36" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="65" y="89" text-anchor="middle" class="font tiny">전체 합성 학생</text>
+  <text x="65" y="103" text-anchor="middle" class="font title">1,000명</text>
+
+  <rect x="118" y="75" width="91" height="36" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="163" y="89" text-anchor="middle" class="font tiny">연계 모듈 수</text>
+  <text x="163" y="103" text-anchor="middle" class="font title">234모듈</text>
+
+  <rect x="216" y="75" width="91" height="36" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="261" y="89" text-anchor="middle" class="font tiny">이수 원자료</text>
+  <text x="261" y="103" text-anchor="middle" class="font title">3,789건</text>
+
+  <rect x="314" y="75" width="91" height="36" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="359" y="89" text-anchor="middle" class="font tiny">교과목 로드맵</text>
+  <text x="359" y="103" text-anchor="middle" class="font title">907항목</text>
+
+  <!-- Student Table + Filters -->
+  <rect x="20" y="118" width="184" height="148" rx="5" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="28" y="132" class="font title">학생 관리 / 모듈 카탈로그</text>
+  <text x="28" y="145" class="font tiny">단과대(250) · 학과(간호 32) · 모듈(ICT 77)</text>
+  <line x1="26" y1="151" x2="198" y2="151" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="26" y="156" width="172" height="22" rx="3" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="32" y="170" class="font tiny" style="font-weight:700;fill:#1e3a8a;">SYN-0000001 | 간호학과 | 정신간호</text>
+  <rect x="26" y="182" width="172" height="18" rx="3" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="32" y="194" class="font tiny">SYN-0000002 | 뷰티케어 | 메이크업…</text>
+  <rect x="26" y="204" width="172" height="18" rx="3" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="32" y="216" class="font tiny">SYN-0000003 | 건축학과 | 친환경…</text>
+  <rect x="26" y="226" width="172" height="18" rx="3" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="32" y="238" class="font tiny">SYN-0000004 | 게임공학 | 게임AI…</text>
+  <text x="112" y="259" text-anchor="middle" class="font tiny" style="fill:#64748b;">모바일 390px: 메뉴 토글·가로 넘침 0</text>
+
+  <!-- Open Student Detail Modal -->
+  <rect x="212" y="118" width="193" height="148" rx="5" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+  <rect x="212" y="118" width="193" height="20" rx="5" fill="#1d4ed8"/>
+  <rect x="212" y="130" width="193" height="8" fill="#1d4ed8"/>
+  <text x="220" y="132" class="font hdr" style="font-size:8.5px;">학생 상세 모달 (selectedStudentId)</text>
+  <text x="220" y="151" class="font title" style="font-size:8.8px;">정신간호 모듈 (요구 15학점)</text>
+  <text x="220" y="164" class="font sub">취득: <tspan font-weight="700" fill="#1d4ed8">3/15학점 (20%)</tspan> | GPA: <tspan font-weight="700" fill="#1d4ed8">3.17</tspan></text>
+  <line x1="218" y1="170" x2="399" y2="170" stroke="#e2e8f0"/>
+  <text x="220" y="182" class="mono">H2/I2: completed | 2.5 (2학점)</text>
+  <text x="220" y="194" class="mono">기타 완료과목 | completed | 4.5</text>
+  <text x="220" y="206" class="mono">수강중 과목   | in-progress | -</text>
+  <text x="220" y="218" class="mono">계획 과목     | planned     | -</text>
+  <rect x="218" y="226" width="181" height="33" rx="3" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="308" y="239" text-anchor="middle" class="font tiny" style="font-weight:700;fill:#92400e;">* 선택 모듈 수록 과목 한정 계산</text>
+  <text x="308" y="252" text-anchor="middle" class="font tiny" style="fill:#92400e;">(배경 오류 알림 → 모달 내 요약 개선 예정)</text>
+
+  <!-- Right Panel: ID-Referenced State Sync Mechanism -->
+  <rect x="430" y="10" width="320" height="265" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="430" y="10" width="320" height="24" rx="8" fill="#0f766e"/>
+  <rect x="430" y="26" width="320" height="8" fill="#0f766e"/>
+  <text x="590" y="26" text-anchor="middle" class="font hdr">ID 참조 기반 상태 동기화 및 장애 보존 흐름</text>
+
+  <!-- Sync Triggers -->
+  <rect x="442" y="44" width="296" height="36" rx="5" fill="#ffffff" stroke="#0f766e" stroke-width="1.1"/>
+  <text x="590" y="58" text-anchor="middle" class="font title">동기화 트리거 (GET /api/students, no-store)</text>
+  <text x="590" y="72" text-anchor="middle" class="font sub">① 앱 최초 접속  ② 지금 동기화(수동)  ③ 활성 탭 60초 폴링(숨김 시 중지)</text>
+
+  <line x1="590" y1="80" x2="590" y2="96" stroke="#334155" stroke-width="1.3" marker-end="url(#ar2g)"/>
+
+  <!-- Decision Diamond-like Box -->
+  <rect x="442" y="99" width="296" height="26" rx="5" fill="#e2e8f0" stroke="#475569" stroke-width="1"/>
+  <text x="590" y="116" text-anchor="middle" class="font title">서버 응답 판정: HTTP 200 (검증 통과) vs HTTP 502 (오류)</text>
+
+  <!-- Branch Left: HTTP 200 -->
+  <path d="M 515 125 L 515 142" stroke="#1d4ed8" stroke-width="1.4" marker-end="url(#ar2)"/>
+  <rect x="442" y="145" width="142" height="72" rx="5" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.2"/>
+  <text x="513" y="160" text-anchor="middle" class="font title" style="fill:#1e3a8a;">HTTP 200 정상 갱신</text>
+  <text x="449" y="174" class="font sub">• 스냅샷·revision 교체</text>
+  <text x="449" y="187" class="font sub">• ID 조회로 열린 모달</text>
+  <text x="456" y="198" class="font sub">수치 즉시 재계산 반영</text>
+  <text x="449" y="211" class="font sub">• 오류 alert 자동 소거</text>
+
+  <!-- Branch Right: HTTP 502 -->
+  <path d="M 665 125 L 665 142" stroke="#dc2626" stroke-width="1.4" marker-end="url(#ar2g)"/>
+  <rect x="596" y="145" width="142" height="72" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="667" y="160" text-anchor="middle" class="font title" style="fill:#991b1b;">HTTP 502 오류 보존</text>
+  <text x="603" y="174" class="font sub">• 새 스냅샷 전체 거부</text>
+  <text x="603" y="187" class="font sub">• 마지막 정상 화면·모달</text>
+  <text x="610" y="198" class="font sub">데이터 그대로 유지</text>
+  <text x="603" y="211" class="font sub">• role="alert" 상태 생성</text>
+
+  <!-- Bottom Edge Case Box -->
+  <rect x="442" y="227" width="296" height="39" rx="5" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+  <text x="590" y="242" text-anchor="middle" class="font title">객체 복사 → ID 참조 전환 효과</text>
+  <text x="590" y="256" text-anchor="middle" class="font sub">열린 모달 실시간 정합성 보장 · 삭제/비활성 학생 감지 시 모달 자동 닫힘</text>
+
+  <!-- Connecting Arrow from ID Modal to Sync Panel -->
+  <path d="M 405 180 L 440 180" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="4,2" marker-end="url(#ar2)"/>
+</svg>
