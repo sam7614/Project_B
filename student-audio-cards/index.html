@@ -41,7 +41,7 @@
 </div>
 <div class="actions" id="actions"><a class="action" href="https://docs.google.com/forms/d/e/1FAIpQLSfyT2UcxrzUyrkl4B_iBz48eEh3ZmmpCfZAz75WqTiGPYnfdg/viewform?usp=header" target="_blank" rel="noopener noreferrer">설문 참여하기</a><a class="action alt" href="https://tu-student-ai-assistant-2.vercel.app/" target="_blank" rel="noopener noreferrer">학생용 시스템 체험하기 (선택)</a></div>
 <div class="phone-nav"><div class="navigation"><button id="prev" class="nav" aria-label="이전 카드"><svg class="chev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg> 이전</button><button id="next" class="nav next" aria-label="다음 카드">다음 <svg class="chev" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
-<p class="help">좌우 버튼을 누르면 카드가 바뀌고 해당 음성이 재생됩니다. 내 속도에 맞춰 다음 카드로 이동할 수 있습니다.</p><p class="desktop-tip">키보드의 좌우 방향키로도 이동할 수 있습니다.</p>
+<p class="help">처음 한 번 재생을 누르면 음성이 끝날 때마다 다음 카드로 자동 이동합니다. 이전·다음 버튼으로 직접 이동하거나 음성을 일시정지할 수 있습니다.</p><p class="desktop-tip">키보드의 좌우 방향키로도 이동할 수 있습니다.</p>
 </section>
 </main>
 <audio id="audio" preload="metadata" playsinline></audio>
@@ -55,7 +55,18 @@ cards.forEach((card,i)=>{const b=document.createElement('button');b.className='d
 function refreshAudio(){const isPlaying=!audio.paused&&!audio.ended;play.textContent=isPlaying?'❚❚':'▶';play.setAttribute('aria-label',isPlaying?'음성 일시정지':'음성 재생');let p=audio.duration?Math.min(100,100*audio.currentTime/audio.duration):0;bar.style.width=p+'%';el('track').setAttribute('aria-valuenow',Math.round(p))}
 function start(){const r=revision;if(audio.ended)audio.currentTime=0;status.textContent='안내 음성을 재생합니다.';audio.play().catch(()=>{if(revision===r)status.textContent='재생 버튼을 눌러 안내를 들어주세요.'});}
 function go(i,autoplay=false){if(i<0||i>=cards.length)return;current=i;revision++;audio.pause();const c=cards[i];img.src=c.img;img.alt=c.title;el('cardTitle').textContent=c.title;el('caption').textContent=c.caption;el('step').textContent=(i+1)+' / '+cards.length;el('progress').style.width=100*(i+1)/cards.length+'%';[...el('dots').children].forEach((d,j)=>{d.classList.toggle('active',j===i);d.setAttribute('aria-current',j===i?'step':'false')});prev.disabled=i===0;next.disabled=i===cards.length-1;el('actions').classList.toggle('visible',i===cards.length-1);audio.src=c.audio;audio.load();refreshAudio();status.textContent='재생 버튼을 눌러 안내를 들어주세요.';if(autoplay)start();if(window.innerWidth<=700)window.scrollTo({top:0,behavior:'instant'});}
-prev.onclick=()=>go(current-1,true);next.onclick=()=>go(current+1,true);play.onclick=()=>{if(audio.paused||audio.ended)start();else{audio.pause();status.textContent='일시정지됨';}};el('replay').onclick=()=>{audio.currentTime=0;start()};audio.addEventListener('play',()=>{status.textContent='안내 음성 재생 중';refreshAudio()});audio.addEventListener('pause',refreshAudio);audio.addEventListener('timeupdate',refreshAudio);audio.addEventListener('ended',()=>{refreshAudio();status.textContent=current===cards.length-1?'안내가 끝났습니다. 설문에 참여해 주세요.':'안내가 끝났습니다. 다음 카드로 이동하세요.'});audio.addEventListener('error',()=>{status.textContent='음성을 불러오지 못했습니다. 다시 듣기를 눌러 주세요.'});
+prev.onclick=()=>go(current-1,true);next.onclick=()=>go(current+1,true);play.onclick=()=>{if(audio.paused||audio.ended)start();else{audio.pause();status.textContent='일시정지됨';}};el('replay').onclick=()=>{audio.currentTime=0;start()};audio.addEventListener('play',()=>{status.textContent='안내 음성 재생 중';refreshAudio()});audio.addEventListener('pause',refreshAudio);audio.addEventListener('timeupdate',refreshAudio);audio.addEventListener('ended',()=>{
+  refreshAudio();
+  if (current===cards.length-1) {
+    status.textContent='안내가 끝났습니다. 설문에 참여해 주세요.';
+    return;
+  }
+  if (document.hidden) {
+    status.textContent='안내가 끝났습니다. 다음 카드로 이동하세요.';
+    return;
+  }
+  go(current+1,true);
+});audio.addEventListener('error',()=>{status.textContent='음성을 불러오지 못했습니다. 다시 듣기를 눌러 주세요.'});
 document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowRight'){e.preventDefault();go(current+1,true)}else if(e.key==='ArrowLeft'){e.preventDefault();go(current-1,true)}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&!audio.paused){audio.pause();status.textContent='일시정지됨';}});
 go(0);cards.slice(1).forEach(c=>{const im=new Image();im.src=c.img});
